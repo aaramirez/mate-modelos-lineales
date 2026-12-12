@@ -1,0 +1,11 @@
+# Modelos lineales
+
+> La regresión vista como una proyección: mínimos cuadrados, el teorema de Gauss-Markov, el teorema de Cochran, la hipótesis lineal general, comparaciones múltiples, diagnóstico, selección de variables, regresión logística y modelos lineales generalizados, efectos aleatorios y el modelo lineal multivariante.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-modelos-lineales/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-modelos-lineales/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-modelos-lineales/temario.md)
