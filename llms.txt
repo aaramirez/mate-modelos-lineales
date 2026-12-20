@@ -9,3 +9,29 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-modelos-lineales/temario.md)
+
+## Parte 1 · La geometría de los mínimos cuadrados
+
+- [01. Regresión simple](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.md)
+- [02. El modelo como proyección](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.md)
+- [03. La normal en Rⁿ](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.md)
+
+## Parte 2 · Inferencia en el modelo lineal
+
+- [04. Gauss-Markov](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.md)
+- [05. Hipótesis lineal general](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.md)
+- [06. Comparaciones múltiples](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.md)
+
+## Parte 3 · Cuando los supuestos fallan
+
+- [07. Diagnóstico](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.md)
+- [08. Varianza y correlación del error](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.md)
+- [09. Multicolinealidad y selección](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.md)
+
+## Parte 4 · Más allá del modelo clásico
+
+- [10. Variables cualitativas](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.md)
+- [11. Regresión logística y GLM](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.md)
+- [12. Efectos aleatorios](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.md)
+- [13. Superficies de regresión](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.md)
+- [14. Modelo lineal multivariante](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.md)

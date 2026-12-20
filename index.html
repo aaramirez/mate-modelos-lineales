@@ -39,7 +39,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section>
   <h2>Cómo usar este curso</h2>
   <div class="prose">
-    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 14 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Estado.</b> Curso completo: los 14 capítulos tienen sus laboratorios, diagramas y prácticas. Empieza por la <a href="temario.html">tabla de contenido</a> o por el primer capítulo.</p>
     <p><b>Para quién es.</b> Para estudiantes de estadística, matemática, actuaría y economía, y para quien ajusta regresiones y quiere entender qué hay debajo. Conviene haber leído Inferencia estadística (máxima verosimilitud, intervalos, la razón de verosimilitudes) y Álgebra lineal avanzada (producto interno, proyecciones ortogonales, valores propios, formas cuadráticas y la pseudoinversa). La normal multivariante y las distribuciones χ², t y F están en Probabilidad.</p>
     <p><b>Cómo está hecho.</b> Un mismo conjunto de datos recorre el curso: el precio de unas mil viviendas de una ciudad, con su área, habitaciones, edad, barrio y si se vendieron o no en tres meses. Cada capítulo agrega una variable o rompe un supuesto, y lo resuelve con un teorema. Los laboratorios muestran en tres dimensiones el vector de respuestas, el plano de las variables y su proyección, y las prácticas lo comprueban en Python (NumPy, `statsmodels`) o en R (`lm`, `glm`). El curso es la base de Diseño de experimentos, Análisis multivariante, Estadística bayesiana y Econometría.</p>
   </div>
@@ -54,35 +54,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> La geometría de los mínimos cuadrados</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="regresion-simple"><span class="n">01</span><b>El modelo de regresión lineal simple</b><p>La recta de mínimos cuadrados, su relación con la correlación y la inferencia sobre sus coeficientes.</p></div>
-    <div class="mod soon" data-id="modelo-lineal-como-proyeccion"><span class="n">02</span><b>El modelo lineal general como proyección ortogonal</b><p>Con muchas variables, ajustar es proyectar el vector de respuestas sobre el espacio columna de la matriz de diseño.</p></div>
-    <div class="mod soon" data-id="normal-en-rn-y-cochran"><span class="n">03</span><b>La distribución normal en Rⁿ y el teorema de Cochran</b><p>Proyectar un vector normal isótropo da partes independientes con distribuciones χ²: el origen de toda prueba F.</p></div>
+    <a class="mod" data-id="regresion-simple" href="01-regresion-simple.html"><span class="n">01</span><b>El modelo de regresión lineal simple</b><p>La recta de mínimos cuadrados, su relación con la correlación y la inferencia sobre sus coeficientes.</p></a>
+    <a class="mod" data-id="modelo-lineal-como-proyeccion" href="02-modelo-lineal-como-proyeccion.html"><span class="n">02</span><b>El modelo lineal general como proyección ortogonal</b><p>Con muchas variables, ajustar es proyectar el vector de respuestas sobre el espacio columna de la matriz de diseño.</p></a>
+    <a class="mod" data-id="normal-en-rn-y-cochran" href="03-normal-en-rn-y-cochran.html"><span class="n">03</span><b>La distribución normal en Rⁿ y el teorema de Cochran</b><p>Proyectar un vector normal isótropo da partes independientes con distribuciones χ²: el origen de toda prueba F.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> Inferencia en el modelo lineal</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="gauss-markov"><span class="n">04</span><b>Los supuestos de Gauss-Markov y de Laplace-Gauss</b><p>Sin suponer normalidad, mínimos cuadrados es el mejor estimador lineal insesgado; con normalidad, todo tiene distribución exacta.</p></div>
-    <div class="mod soon" data-id="hipotesis-lineal-general"><span class="n">05</span><b>La hipótesis lineal general y el análisis de la varianza</b><p>Toda pregunta lineal sobre los coeficientes se contrasta comparando el modelo completo con el reducido.</p></div>
-    <div class="mod soon" data-id="comparaciones-multiples"><span class="n">06</span><b>Contrastes y comparaciones múltiples</b><p>Cuando se hacen muchas pruebas a la vez, el error de tipo I se acumula: Bonferroni, Tukey y Scheffé lo controlan.</p></div>
+    <a class="mod" data-id="gauss-markov" href="04-gauss-markov.html"><span class="n">04</span><b>Los supuestos de Gauss-Markov y de Laplace-Gauss</b><p>Sin suponer normalidad, mínimos cuadrados es el mejor estimador lineal insesgado; con normalidad, todo tiene distribución exacta.</p></a>
+    <a class="mod" data-id="hipotesis-lineal-general" href="05-hipotesis-lineal-general.html"><span class="n">05</span><b>La hipótesis lineal general y el análisis de la varianza</b><p>Toda pregunta lineal sobre los coeficientes se contrasta comparando el modelo completo con el reducido.</p></a>
+    <a class="mod" data-id="comparaciones-multiples" href="06-comparaciones-multiples.html"><span class="n">06</span><b>Contrastes y comparaciones múltiples</b><p>Cuando se hacen muchas pruebas a la vez, el error de tipo I se acumula: Bonferroni, Tukey y Scheffé lo controlan.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Cuando los supuestos fallan</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="diagnostico"><span class="n">07</span><b>Diagnóstico: residuos, puntos atípicos e influyentes</b><p>Leer los residuos para encontrar lo que el modelo no explica y los datos que lo dominan.</p></div>
-    <div class="mod soon" data-id="heterocedasticidad-y-autocorrelacion"><span class="n">08</span><b>Heterocedasticidad, autocorrelación y mínimos cuadrados generalizados</b><p>Cuando la varianza del error cambia o los errores se correlacionan, se pondera o se transforma.</p></div>
-    <div class="mod soon" data-id="multicolinealidad-y-seleccion"><span class="n">09</span><b>Multicolinealidad y la búsqueda de la mejor ecuación</b><p>Variables que dicen lo mismo inflan las varianzas, y elegir qué variables entran es otro problema de inferencia.</p></div>
+    <a class="mod" data-id="diagnostico" href="07-diagnostico.html"><span class="n">07</span><b>Diagnóstico: residuos, puntos atípicos e influyentes</b><p>Leer los residuos para encontrar lo que el modelo no explica y los datos que lo dominan.</p></a>
+    <a class="mod" data-id="heterocedasticidad-y-autocorrelacion" href="08-heterocedasticidad-y-autocorrelacion.html"><span class="n">08</span><b>Heterocedasticidad, autocorrelación y mínimos cuadrados generalizados</b><p>Cuando la varianza del error cambia o los errores se correlacionan, se pondera o se transforma.</p></a>
+    <a class="mod" data-id="multicolinealidad-y-seleccion" href="09-multicolinealidad-y-seleccion.html"><span class="n">09</span><b>Multicolinealidad y la búsqueda de la mejor ecuación</b><p>Variables que dicen lo mismo inflan las varianzas, y elegir qué variables entran es otro problema de inferencia.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Más allá del modelo clásico</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="variables-cualitativas"><span class="n">10</span><b>Regresión con variables explicativas cualitativas</b><p>Barrios y categorías como variables indicadoras, interacciones y la prueba de Chow.</p></div>
-    <div class="mod soon" data-id="regresion-logistica-y-glm"><span class="n">11</span><b>Regresión logística y modelos lineales generalizados</b><p>Cuando la respuesta es sí o no, o un conteo, el modelo lineal se aplica a una transformación de la media.</p></div>
-    <div class="mod soon" data-id="efectos-aleatorios"><span class="n">12</span><b>Modelos de efectos aleatorios y componentes de la varianza</b><p>Cuando los grupos son una muestra de muchos posibles, su efecto es una variable aleatoria con su propia varianza.</p></div>
-    <div class="mod soon" data-id="superficies-de-regresion"><span class="n">13</span><b>Estimación paramétrica de superficies de regresión</b><p>Polinomios en dos variables para ajustar superficies curvas en R³, sin salir del modelo lineal.</p></div>
-    <div class="mod soon" data-id="modelo-lineal-multivariante"><span class="n">14</span><b>El modelo lineal multivariante</b><p>Varias respuestas a la vez: la distribución de Wishart, la T² de Hotelling y las pruebas MANOVA.</p></div>
+    <a class="mod" data-id="variables-cualitativas" href="10-variables-cualitativas.html"><span class="n">10</span><b>Regresión con variables explicativas cualitativas</b><p>Barrios y categorías como variables indicadoras, interacciones y la prueba de Chow.</p></a>
+    <a class="mod" data-id="regresion-logistica-y-glm" href="11-regresion-logistica-y-glm.html"><span class="n">11</span><b>Regresión logística y modelos lineales generalizados</b><p>Cuando la respuesta es sí o no, o un conteo, el modelo lineal se aplica a una transformación de la media.</p></a>
+    <a class="mod" data-id="efectos-aleatorios" href="12-efectos-aleatorios.html"><span class="n">12</span><b>Modelos de efectos aleatorios y componentes de la varianza</b><p>Cuando los grupos son una muestra de muchos posibles, su efecto es una variable aleatoria con su propia varianza.</p></a>
+    <a class="mod" data-id="superficies-de-regresion" href="13-superficies-de-regresion.html"><span class="n">13</span><b>Estimación paramétrica de superficies de regresión</b><p>Polinomios en dos variables para ajustar superficies curvas en R³, sin salir del modelo lineal.</p></a>
+    <a class="mod" data-id="modelo-lineal-multivariante" href="14-modelo-lineal-multivariante.html"><span class="n">14</span><b>El modelo lineal multivariante</b><p>Varias respuestas a la vez: la distribución de Wishart, la T² de Hotelling y las pruebas MANOVA.</p></a>
   </div>
 </details>
 
