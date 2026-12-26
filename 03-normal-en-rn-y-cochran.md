@@ -9,7 +9,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # La distribución normal en Rⁿ y el teorema de Cochran
 
-*El [cap. 2](02-modelo-lineal-como-proyeccion.html) partió el vector de los mil precios en dos piezas perpendiculares: los ajustados, en el espacio de las variables, y los residuos, fuera de él. Para decir si una variable importa hace falta saber cómo se reparte el azar entre esas piezas. Si el error es una **normal isótropa**, igual en todas las direcciones, la respuesta es geométrica: las proyecciones sobre subespacios perpendiculares son independientes y sus normas al cuadrado son χ² con tantos grados de libertad como dimensiones. Este capítulo demuestra que la dirección de la normal isótropa es uniforme en la esfera e independiente de su norma, demuestra el **teorema de Cochran** con una base ortonormal, calcula la distribución del ángulo con un subespacio, trata las **normales singulares**, que es como viven los residuos, y muestra que toda prueba F es un cociente de proyecciones.*
+*El [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html) partió el vector de los mil precios en dos piezas perpendiculares: los ajustados, en el espacio de las variables, y los residuos, fuera de él. Para decir si una variable importa hace falta saber cómo se reparte el azar entre esas piezas. Si el error es una **normal isótropa**, igual en todas las direcciones, la respuesta es geométrica: las proyecciones sobre subespacios perpendiculares son independientes y sus normas al cuadrado son χ² con tantos grados de libertad como dimensiones. Este capítulo demuestra que la dirección de la normal isótropa es uniforme en la esfera e independiente de su norma, demuestra el **teorema de Cochran** con una base ortonormal, calcula la distribución del ángulo con un subespacio, trata las **normales singulares**, que es como viven los residuos, y muestra que toda prueba F es un cociente de proyecciones.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html.
 
@@ -37,7 +37,7 @@ La propiedad que hace todo el trabajo es que la normal isótropa no tiene direcc
 
 **Proposición 3.3** (invarianza por rotaciones). Si $Z\sim N_n(\mu,\sigma^2I)$ y $Q$ es una matriz ortogonal de $n\times n$ ($Q^\top Q=I$), entonces $Q^\top Z\sim N_n(Q^\top\mu,\sigma^2I)$. En particular, si $\mu=0$, $Q^\top Z$ tiene la misma distribución que $Z$.
 
-**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion).** Una transformación lineal de un vector normal es normal, con media y covarianza transformadas ([Probabilidad cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)): $Q^\top Z\sim N_n(Q^\top\mu,\,Q^\top(\sigma^2I)Q)$. Como $Q^\top Q=I$, la covarianza es $\sigma^2I$. $\blacksquare$
+**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion).** Una transformación lineal de un vector normal es normal, con media y covarianza transformadas ([Probabilidad cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)): $Q^\top Z\sim N_n(Q^\top\mu,\,Q^\top(\sigma^2I)Q)$. Como $Q^\top Q=I$, la covarianza es $\sigma^2I$.
 
 ∎
 
@@ -69,7 +69,7 @@ $$
 P(R\in A,\ U\in B)=\int_A(2\pi)^{-n/2}e^{-r^2/2}r^{n-1}\,dr\cdot\sigma_{n-1}(B)=c\int_Ae^{-r^2/2}r^{n-1}\,dr\cdot\frac{\sigma_{n-1}(B)}{\sigma_{n-1}(S^{n-1})},
 $$
 
-con $c=(2\pi)^{-n/2}\sigma_{n-1}(S^{n-1})$. Con $B=S^{n-1}$ sale $P(R\in A)=c\int_Ae^{-r^2/2}r^{n-1}dr$, y con $A=(0,\infty)$, $P(U\in B)=\sigma_{n-1}(B)/\sigma_{n-1}(S^{n-1})$, porque la primera integral vale $1/c$ (es la probabilidad total). Entonces $P(R\in A,U\in B)=P(R\in A)\,P(U\in B)$ para todos los rectángulos medibles, que generan la σ-álgebra producto: $R$ y $U$ son independientes y $U$ es uniforme. Por último, $R^2=Z_1^2+\cdots+Z_n^2$ es suma de $n$ cuadrados de normales estándar independientes, es decir, $\chi^2_n$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)). $\blacksquare$
+con $c=(2\pi)^{-n/2}\sigma_{n-1}(S^{n-1})$. Con $B=S^{n-1}$ sale $P(R\in A)=c\int_Ae^{-r^2/2}r^{n-1}dr$, y con $A=(0,\infty)$, $P(U\in B)=\sigma_{n-1}(B)/\sigma_{n-1}(S^{n-1})$, porque la primera integral vale $1/c$ (es la probabilidad total). Entonces $P(R\in A,U\in B)=P(R\in A)\,P(U\in B)$ para todos los rectángulos medibles, que generan la σ-álgebra producto: $R$ y $U$ son independientes y $U$ es uniforme. Por último, $R^2=Z_1^2+\cdots+Z_n^2$ es suma de $n$ cuadrados de normales estándar independientes, es decir, $\chi^2_n$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)).
 
 ∎
 
@@ -97,7 +97,7 @@ $$
 \|P_VY\|^2=Y^\top Q_kQ_k^\top Q_kQ_k^\top Y=\|Q_k^\top Y\|^2=\sum_{j=1}^k(q_j^\top Y)^2 .
 $$
 
-Completa $q_1,\dots,q_k$ a una base ortonormal de $\mathbb R^n$. Por la [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion), las coordenadas $q_j^\top Y$ son independientes y $q_j^\top Y\sim N(q_j^\top\mu,\sigma^2)$. Divididas por $\sigma$ son $N(\delta_j,1)$ con $\delta_j=q_j^\top\mu/\sigma$, y $\sum_{j\le k}\delta_j^2=\|Q_k^\top\mu\|^2/\sigma^2=\|P_V\mu\|^2/\sigma^2$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc) queda [(3.2)](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#eq:glm03-proy). Si $\mu\perp V$, $P_V\mu=0$. $\blacksquare$
+Completa $q_1,\dots,q_k$ a una base ortonormal de $\mathbb R^n$. Por la [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion), las coordenadas $q_j^\top Y$ son independientes y $q_j^\top Y\sim N(q_j^\top\mu,\sigma^2)$. Divididas por $\sigma$ son $N(\delta_j,1)$ con $\delta_j=q_j^\top\mu/\sigma$, y $\sum_{j\le k}\delta_j^2=\|Q_k^\top\mu\|^2/\sigma^2=\|P_V\mu\|^2/\sigma^2$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc) queda [(3.2)](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#eq:glm03-proy). Si $\mu\perp V$, $P_V\mu=0$.
 
 ∎
 
@@ -148,7 +148,7 @@ La idea: en una base ortonormal hecha con bases de cada $V_i$, las coordenadas d
 
 **Independencia.** $P_{V_i}Y=Q_iQ_i^\top Y=Q_iW_{(i)}$ es función solo del bloque $W_{(i)}$. Los bloques son conjuntos disjuntos de variables independientes, así que son independientes, y funciones medibles de bloques independientes también lo son.
 
-**Distribución.** $\|P_{V_i}Y\|^2=W_{(i)}^\top Q_i^\top Q_iW_{(i)}=\|W_{(i)}\|^2$ es la suma de los cuadrados de las $r_i$ coordenadas del bloque, cada una $N(q^\top\mu,\sigma^2)$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc), $\|W_{(i)}\|^2/\sigma^2\sim\chi^2_{r_i}(\lambda_i)$ con $\lambda_i=\|Q_i^\top\mu\|^2/\sigma^2=\|P_{V_i}\mu\|^2/\sigma^2$. Si $\mu\perp V_i$, $P_{V_i}\mu=0$. $\blacksquare$
+**Distribución.** $\|P_{V_i}Y\|^2=W_{(i)}^\top Q_i^\top Q_iW_{(i)}=\|W_{(i)}\|^2$ es la suma de los cuadrados de las $r_i$ coordenadas del bloque, cada una $N(q^\top\mu,\sigma^2)$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc), $\|W_{(i)}\|^2/\sigma^2\sim\chi^2_{r_i}(\lambda_i)$ con $\lambda_i=\|Q_i^\top\mu\|^2/\sigma^2=\|P_{V_i}\mu\|^2/\sigma^2$. Si $\mu\perp V_i$, $P_{V_i}\mu=0$.
 
 ∎
 
@@ -160,7 +160,7 @@ El caso que más se usa tiene subespacios encajados.
 
 **Corolario 3.12** (subespacios encajados). Si $V_0\subset V\subset\mathbb R^n$ y $Y\sim N_n(\mu,\sigma^2I)$, los vectores $P_{V_0}Y$, $P_VY-P_{V_0}Y$ y $Y-P_VY$ son independientes, y $\|P_VY-P_{V_0}Y\|^2/\sigma^2\sim\chi^2_{\dim V-\dim V_0}(\|P_V\mu-P_{V_0}\mu\|^2/\sigma^2)$.
 
-**Demostración · [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados).** Sea $V\ominus V_0=V\cap V_0^\perp$ el complemento de $V_0$ dentro de $V$. Entonces $\mathbb R^n=V_0\oplus(V\ominus V_0)\oplus V^\perp$ es una suma directa ortogonal de dimensiones $\dim V_0$, $\dim V-\dim V_0$ y $n-\dim V$, y $P_{V\ominus V_0}=P_V-P_{V_0}$ (las dos proyecciones conmutan porque $V_0\subset V$, y su diferencia es simétrica, idempotente y con imagen $V\ominus V_0$). Se aplica el [Teorema 3.11](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-cochran) con $m=3$. $\blacksquare$
+**Demostración · [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados).** Sea $V\ominus V_0=V\cap V_0^\perp$ el complemento de $V_0$ dentro de $V$. Entonces $\mathbb R^n=V_0\oplus(V\ominus V_0)\oplus V^\perp$ es una suma directa ortogonal de dimensiones $\dim V_0$, $\dim V-\dim V_0$ y $n-\dim V$, y $P_{V\ominus V_0}=P_V-P_{V_0}$ (las dos proyecciones conmutan porque $V_0\subset V$, y su diferencia es simétrica, idempotente y con imagen $V\ominus V_0$). Se aplica el [Teorema 3.11](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-cochran) con $m=3$.
 
 ∎
 
@@ -277,7 +277,7 @@ $$
 t^{k/2-1}(1-t)^{(n-k)/2-1}\cdot s^{n/2-1}e^{-s/2},\qquad s>0,\ 0<t<1 .
 $$
 
-Se factoriza: $t=\cos^2\theta$ tiene densidad proporcional a $t^{k/2-1}(1-t)^{(n-k)/2-1}$, la de la $\text{Beta}(k/2,(n-k)/2)$, y es independiente de $s=\|Z\|^2/\sigma^2$. La media de la $\text{Beta}(a,b)$ es $a/(a+b)=k/n$. $\blacksquare$
+Se factoriza: $t=\cos^2\theta$ tiene densidad proporcional a $t^{k/2-1}(1-t)^{(n-k)/2-1}$, la de la $\text{Beta}(k/2,(n-k)/2)$, y es independiente de $s=\|Z\|^2/\sigma^2$. La media de la $\text{Beta}(a,b)$ es $a/(a+b)=k/n$.
 
 ∎
 
@@ -285,7 +285,7 @@ La media $k/n$ dice algo que la intuición de tres dimensiones no prepara: en di
 
 **Corolario 3.16** (R² bajo la hipótesis nula). En el modelo $Y=X\beta+\varepsilon$ con término constante, $\varepsilon\sim N_n(0,\sigma^2I)$ y $X$ de rango $p$, si todas las pendientes son cero, entonces $R^2\sim\text{Beta}\bigl((p-1)/2,(n-p)/2\bigr)$.
 
-**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-r2).** Con $V_0=\operatorname{span}(\mathbf 1)$ y $V=\operatorname{col}(X)$, $R^2=\text{SCR}/\text{SCT}=\|P_{V\ominus V_0}Y\|^2/\|P_{V_0^\perp}Y\|^2$. Si las pendientes son cero, $\mu=\beta_0\mathbf 1\in V_0$ y $P_{V_0^\perp}Y=P_{V_0^\perp}\varepsilon$. Toma una base ortonormal adaptada a $V_0^\perp=(V\ominus V_0)\oplus V^\perp$, de dimensiones $p-1$ y $n-p$: en ella, el vector $P_{V_0^\perp}\varepsilon$ tiene $n-1$ coordenadas normales independientes de varianza $\sigma^2$, una normal isótropa en $\mathbb R^{n-1}$, y $R^2$ es el coseno al cuadrado de su ángulo con un subespacio de dimensión $p-1$. Se aplica el [Teorema 3.15](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-angulo) con $n-1$ en lugar de $n$ y $k=p-1$. $\blacksquare$
+**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-r2).** Con $V_0=\operatorname{span}(\mathbf 1)$ y $V=\operatorname{col}(X)$, $R^2=\text{SCR}/\text{SCT}=\|P_{V\ominus V_0}Y\|^2/\|P_{V_0^\perp}Y\|^2$. Si las pendientes son cero, $\mu=\beta_0\mathbf 1\in V_0$ y $P_{V_0^\perp}Y=P_{V_0^\perp}\varepsilon$. Toma una base ortonormal adaptada a $V_0^\perp=(V\ominus V_0)\oplus V^\perp$, de dimensiones $p-1$ y $n-p$: en ella, el vector $P_{V_0^\perp}\varepsilon$ tiene $n-1$ coordenadas normales independientes de varianza $\sigma^2$, una normal isótropa en $\mathbb R^{n-1}$, y $R^2$ es el coseno al cuadrado de su ángulo con un subespacio de dimensión $p-1$. Se aplica el [Teorema 3.15](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-angulo) con $n-1$ en lugar de $n$ y $k=p-1$.
 
 ∎
 
@@ -311,7 +311,7 @@ Es la definición de [Probabilidad cap. 14](https://aaramirez.github.io/mate-pro
 
 (2) $W$ es una transformación lineal de un vector normal, con media cero y covarianza $\Lambda_r^{-1/2}Q_r^\top\Sigma Q_r\Lambda_r^{-1/2}=\Lambda_r^{-1/2}\Lambda_r\Lambda_r^{-1/2}=I_r$. Además $Q_rQ_r^\top$ es la proyección sobre $\operatorname{col}(\Sigma)$, que deja fijo a $X-\mu$ por (1): $X-\mu=Q_rQ_r^\top(X-\mu)=Q_r\Lambda_r^{1/2}W$.
 
-(3) Si $r<n$, el plano afín $\mu+\operatorname{col}(\Sigma)$ tiene medida de Lebesgue cero en $\mathbb R^n$ y probabilidad 1, así que $X$ no puede tener densidad. $W\sim N_r(0,I_r)$ sí la tiene. $\blacksquare$
+(3) Si $r<n$, el plano afín $\mu+\operatorname{col}(\Sigma)$ tiene medida de Lebesgue cero en $\mathbb R^n$ y probabilidad 1, así que $X$ no puede tener densidad. $W\sim N_r(0,I_r)$ sí la tiene.
 
 ∎
 
@@ -325,7 +325,7 @@ $$
 (X-\mu)^\top\Sigma^+(X-\mu)=W^\top\Lambda_r^{1/2}Q_r^\top Q_r\Lambda_r^{-1}Q_r^\top Q_r\Lambda_r^{1/2}W=W^\top W\sim\chi^2_r,
 $$
 
-porque $Q_r^\top Q_r=I_r$. $\blacksquare$
+porque $Q_r^\top Q_r=I_r$.
 
 ∎
 
@@ -353,7 +353,7 @@ $$
 
 tiene distribución F no central con $p-p_0$ y $n-p$ grados de libertad y no centralidad $\lambda=\|\mu-P_{V_0}\mu\|^2/\sigma^2$. Si $H_0:\mu\in V_0$ es cierta, $F\sim F_{p-p_0,\,n-p}$.
 
-**Demostración · [Teorema 3.22](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-f).** Por el [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados), el numerador y el denominador son independientes, $\|P_VY-P_{V_0}Y\|^2/\sigma^2\sim\chi^2_{p-p_0}(\lambda)$ con $\lambda=\|P_V\mu-P_{V_0}\mu\|^2/\sigma^2=\|\mu-P_{V_0}\mu\|^2/\sigma^2$ (porque $\mu\in V$) y $\|Y-P_VY\|^2/\sigma^2\sim\chi^2_{n-p}$, central porque $P_{V^\perp}\mu=0$. El cociente de una χ² no central y una central independientes, cada una dividida por sus grados de libertad, es por definición una F no central; los $\sigma^2$ se cancelan. Si $\mu\in V_0$, $\lambda=0$ y el cociente de dos χ² centrales independientes divididas por sus grados de libertad es $F_{p-p_0,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)). $\blacksquare$
+**Demostración · [Teorema 3.22](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-f).** Por el [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados), el numerador y el denominador son independientes, $\|P_VY-P_{V_0}Y\|^2/\sigma^2\sim\chi^2_{p-p_0}(\lambda)$ con $\lambda=\|P_V\mu-P_{V_0}\mu\|^2/\sigma^2=\|\mu-P_{V_0}\mu\|^2/\sigma^2$ (porque $\mu\in V$) y $\|Y-P_VY\|^2/\sigma^2\sim\chi^2_{n-p}$, central porque $P_{V^\perp}\mu=0$. El cociente de una χ² no central y una central independientes, cada una dividida por sus grados de libertad, es por definición una F no central; los $\sigma^2$ se cancelan. Si $\mu\in V_0$, $\lambda=0$ y el cociente de dos χ² centrales independientes divididas por sus grados de libertad es $F_{p-p_0,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)).
 
 ∎
 

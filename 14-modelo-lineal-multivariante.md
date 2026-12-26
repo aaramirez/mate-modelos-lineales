@@ -57,7 +57,7 @@ $$
 
 porque la densidad de la fila $i$ tiene exponente $-\frac12\varepsilon_i^\top\Sigma^{-1}\varepsilon_i$ y $\sum_i\varepsilon_i^\top\Sigma^{-1}\varepsilon_i=\operatorname{tr}(\Sigma^{-1}\mathcal E^\top\mathcal E)$. Por el punto 1, $\operatorname{tr}(\Sigma^{-1}(E+D^\top X^\top XD))=\operatorname{tr}(\Sigma^{-1}E)+\operatorname{tr}(\Sigma^{-1}D^\top X^\top XD)$, y el segundo sumando es $\ge0$ (traza del producto de dos semidefinidas): para cada $\Sigma$, el máximo en $B$ está en $\hat B$. Falta maximizar $g(\Sigma)=-n\log|\Sigma|-\operatorname{tr}(\Sigma^{-1}E)$. Con $E$ definida positiva, sean $\ell_1,\dots,\ell_m>0$ los valores propios de $E^{1/2}\Sigma^{-1}E^{1/2}$; entonces $\operatorname{tr}(\Sigma^{-1}E)=\sum\ell_i$ y $|\Sigma|^{-1}=\prod\ell_i/|E|$, así que $g=-n\log|E|+\sum_i(n\log\ell_i-\ell_i)$. Cada sumando $n\log\ell-\ell$ tiene su máximo en $\ell=n$, y todos los $\ell_i=n$ significa $E^{1/2}\Sigma^{-1}E^{1/2}=nI$, es decir $\Sigma=E/n$.
 
-**3.** $\hat B=(X^\top X)^{-1}X^\top(XB+\mathcal E)=B+(X^\top X)^{-1}X^\top\mathcal E$, de media $B$. Para las columnas $j$ y $k$, $\operatorname{Cov}(\hat\beta_{(j)},\hat\beta_{(k)})=(X^\top X)^{-1}X^\top(\sigma_{jk}I)X(X^\top X)^{-1}=\sigma_{jk}(X^\top X)^{-1}$, que es el bloque $(j,k)$ de $\Sigma\otimes(X^\top X)^{-1}$. El insesgamiento de $E/(n-p)$ sale del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e): $E\sim W_m(\Sigma,n-p)$ y la media de una Wishart es los grados de libertad por $\Sigma$. $\blacksquare$
+**3.** $\hat B=(X^\top X)^{-1}X^\top(XB+\mathcal E)=B+(X^\top X)^{-1}X^\top\mathcal E$, de media $B$. Para las columnas $j$ y $k$, $\operatorname{Cov}(\hat\beta_{(j)},\hat\beta_{(k)})=(X^\top X)^{-1}X^\top(\sigma_{jk}I)X(X^\top X)^{-1}=\sigma_{jk}(X^\top X)^{-1}$, que es el bloque $(j,k)$ de $\Sigma\otimes(X^\top X)^{-1}$. El insesgamiento de $E/(n-p)$ sale del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e): $E\sim W_m(\Sigma,n-p)$ y la media de una Wishart es los grados de libertad por $\Sigma$.
 
 ∎
 
@@ -112,7 +112,7 @@ John Wishart la obtuvo en 1928 como la distribución de la matriz de sumas de cu
 3. Si $W_1\sim W_m(\Sigma,k_1)$ y $W_2\sim W_m(\Sigma,k_2)$ son independientes, $W_1+W_2\sim W_m(\Sigma,k_1+k_2)$.
 4. Si $k\ge m$ y $\Sigma$ es definida positiva, $W$ es invertible con probabilidad 1.
 
-**Demostración · [Proposición 14.6](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-prop).** **1.** $E\,z_iz_i^\top=\operatorname{Var}z_i=\Sigma$, porque la media es cero; se suman $k$. **2.** $AWA^\top=\sum(Az_i)(Az_i)^\top$, y los $Az_i$ son independientes $N_q(0,A\Sigma A^\top)$. Con $A=a^\top$, $a^\top Wa=\sum(a^\top z_i)^2$ con $a^\top z_i\sim N(0,a^\top\Sigma a)$ independientes: $(a^\top\Sigma a)\chi^2_k$. **3.** Se concatenan las dos listas de vectores. **4.** $W=Z^\top Z$ con $Z$ de $k\times m$ de filas $z_i^\top$, y $W$ es invertible si y solo si $Z$ tiene rango $m$. Las filas $z_1,\dots,z_m$ son linealmente dependientes solo si alguna cae en el subespacio que generan las otras, que tiene dimensión $\le m-1$ y medida cero para la normal con $\Sigma$ definida positiva; así que con probabilidad 1 hay $m$ filas independientes. $\blacksquare$
+**Demostración · [Proposición 14.6](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-prop).** **1.** $E\,z_iz_i^\top=\operatorname{Var}z_i=\Sigma$, porque la media es cero; se suman $k$. **2.** $AWA^\top=\sum(Az_i)(Az_i)^\top$, y los $Az_i$ son independientes $N_q(0,A\Sigma A^\top)$. Con $A=a^\top$, $a^\top Wa=\sum(a^\top z_i)^2$ con $a^\top z_i\sim N(0,a^\top\Sigma a)$ independientes: $(a^\top\Sigma a)\chi^2_k$. **3.** Se concatenan las dos listas de vectores. **4.** $W=Z^\top Z$ con $Z$ de $k\times m$ de filas $z_i^\top$, y $W$ es invertible si y solo si $Z$ tiene rango $m$. Las filas $z_1,\dots,z_m$ son linealmente dependientes solo si alguna cae en el subespacio que generan las otras, que tiene dimensión $\le m-1$ y medida cero para la normal con $\Sigma$ definida positiva; así que con probabilidad 1 hay $m$ filas independientes.
 
 ∎
 
@@ -134,7 +134,7 @@ $$
 E=\mathcal E^\top(I-H)\mathcal E=\sum_{j>p}\mathcal E^\top u_ju_j^\top\mathcal E=\sum_{j>p}Z_jZ_j^\top\sim W_m(\Sigma,n-p).
 $$
 
-Por otro lado, $\hat B-B=(X^\top X)^{-1}X^\top\mathcal E=(X^\top X)^{-1}X^\top H\mathcal E$ y $H\mathcal E=\sum_{j\le p}u_jZ_j^\top$ depende solo de $Z_1,\dots,Z_p$. Como $E$ depende solo de $Z_{p+1},\dots,Z_n$, son independientes. $\blacksquare$
+Por otro lado, $\hat B-B=(X^\top X)^{-1}X^\top\mathcal E=(X^\top X)^{-1}X^\top H\mathcal E$ y $H\mathcal E=\sum_{j\le p}u_jZ_j^\top$ depende solo de $Z_1,\dots,Z_p$. Como $E$ depende solo de $Z_{p+1},\dots,Z_n$, son independientes.
 
 ∎
 
@@ -174,7 +174,7 @@ $$
 \frac1{[W^{-1}]_{11}}=z_1^\top z_1-z_1^\top Z_2(Z_2^\top Z_2)^{-1}Z_2^\top z_1=z_1^\top(I-P_{Z_2})z_1=\|(I-P_{Z_2})z_1\|^2,
 $$
 
-el cuadrado del residuo de proyectar $z_1$ sobre $\operatorname{col}(Z_2)$. Condicionado a $Z_2$, $z_1\sim N_k(0,I)$ (es independiente de $Z_2$) y $I-P_{Z_2}$ es la proyección sobre un subespacio fijo de dimensión $k-m+1$; por el teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), $\|(I-P_{Z_2})z_1\|^2\sim\chi^2_{k-m+1}$. Como esa ley condicional no depende de $Z_2$, es también la ley sin condicionar. $\blacksquare$
+el cuadrado del residuo de proyectar $z_1$ sobre $\operatorname{col}(Z_2)$. Condicionado a $Z_2$, $z_1\sim N_k(0,I)$ (es independiente de $Z_2$) y $I-P_{Z_2}$ es la proyección sobre un subespacio fijo de dimensión $k-m+1$; por el teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), $\|(I-P_{Z_2})z_1\|^2\sim\chi^2_{k-m+1}$. Como esa ley condicional no depende de $Z_2$, es también la ley sin condicionar.
 
 ∎
 
@@ -194,7 +194,7 @@ La idea: girar el espacio para que $d$ apunte al primer eje; entonces $d^\top W^
 
 **El lema.** Condicionado a $y$, $\|y\|^2/(y^\top V^{-1}y)=1/[(QVQ^\top)^{-1}]_{11}\sim\chi^2_{k-m+1}$ por el [Lema 14.9](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-schur). Como esa ley no depende de $y$, la variable $U=\|y\|^2/(y^\top V^{-1}y)$ es $\chi^2_{k-m+1}$ e independiente de $y$, y por lo tanto de $\|y\|^2\sim\chi^2_m$.
 
-**Cociente.** $d^\top W^{-1}d=\|y\|^2/U$, y $\frac{k-m+1}{m}\cdot\frac{\|y\|^2}U=\frac{\|y\|^2/m}{U/(k-m+1)}\sim F_{m,k-m+1}$. Para una muestra, $d=\sqrt n(\bar X-\mu_0)$ y $W=(n-1)S\sim W_m(\Sigma,n-1)$, independiente de $\bar X$ por el [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $X=\mathbf 1$; entonces $T^2=k\,d^\top W^{-1}d$ con $k=n-1$, y $k-m+1=n-m$. Para dos, $d=\sqrt{n_1n_2/(n_1+n_2)}(\bar X_1-\bar X_2)$ y $k=n_1+n_2-2$. $\blacksquare$
+**Cociente.** $d^\top W^{-1}d=\|y\|^2/U$, y $\frac{k-m+1}{m}\cdot\frac{\|y\|^2}U=\frac{\|y\|^2/m}{U/(k-m+1)}\sim F_{m,k-m+1}$. Para una muestra, $d=\sqrt n(\bar X-\mu_0)$ y $W=(n-1)S\sim W_m(\Sigma,n-1)$, independiente de $\bar X$ por el [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $X=\mathbf 1$; entonces $T^2=k\,d^\top W^{-1}d$ con $k=n-1$, y $k-m+1=n-m$. Para dos, $d=\sqrt{n_1n_2/(n_1+n_2)}(\bar X_1-\bar X_2)$ y $k=n_1+n_2-2$.
 
 ∎
 
@@ -204,7 +204,7 @@ La T² tiene otra lectura, que explica para qué sirve: es la peor prueba $t$ de
 
 **Proposición 14.11** (la T² como unión de pruebas t). Para $a\in\mathbb R^m$, $a\ne0$, sea $t(a)=\sqrt n\,a^\top(\bar X-\mu_0)/\sqrt{a^\top Sa}$ la prueba $t$ de la combinación $a^\top X$. Entonces $T^2=\max_{a\ne0}t(a)^2$, y el máximo se alcanza en $a\propto S^{-1}(\bar X-\mu_0)$.
 
-**Demostración · [Proposición 14.11](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-union).** Con $v=\bar X-\mu_0$ y $b=S^{1/2}a$, $t(a)^2=n(b^\top S^{-1/2}v)^2/(b^\top b)\le n\|S^{-1/2}v\|^2=nv^\top S^{-1}v=T^2$ por Cauchy-Schwarz, con igualdad si $b\propto S^{-1/2}v$, es decir $a\propto S^{-1}v$. $\blacksquare$
+**Demostración · [Proposición 14.11](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-union).** Con $v=\bar X-\mu_0$ y $b=S^{1/2}a$, $t(a)^2=n(b^\top S^{-1/2}v)^2/(b^\top b)\le n\|S^{-1/2}v\|^2=nv^\top S^{-1}v=T^2$ por Cauchy-Schwarz, con igualdad si $b\propto S^{-1/2}v$, es decir $a\propto S^{-1}v$.
 
 ∎
 
@@ -236,7 +236,7 @@ Con más de dos grupos, o con covariables, la pregunta es una hipótesis lineal 
 
 **Teorema 14.14** (H y E bajo la hipótesis nula). Si $XB\in\operatorname{col}(X_0)$ columna por columna (la hipótesis nula), entonces $H\sim W_m(\Sigma,q)$, $E\sim W_m(\Sigma,n-p)$, y $H$ y $E$ son independientes.
 
-**Demostración · [Teorema 14.14](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-h-wishart).** Toma la base ortonormal del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $u_1,\dots,u_{p-q}$ base de $\operatorname{col}(X_0)$ y $u_1,\dots,u_p$ base de $\operatorname{col}(X)$. Entonces $P_X-P_0=\sum_{p-q<j\le p}u_ju_j^\top$ e $I-P_X=\sum_{j>p}u_ju_j^\top$. Bajo $H_0$, $(P_X-P_0)XB=0$, así que $(P_X-P_0)Y=(P_X-P_0)\mathcal E$ y $H=\sum_{p-q<j\le p}Z_jZ_j^\top$; y $E=\sum_{j>p}Z_jZ_j^\top$. Las $Z_j$ son independientes $N_m(0,\Sigma)$, y las dos sumas usan índices disjuntos. $\blacksquare$
+**Demostración · [Teorema 14.14](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-h-wishart).** Toma la base ortonormal del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $u_1,\dots,u_{p-q}$ base de $\operatorname{col}(X_0)$ y $u_1,\dots,u_p$ base de $\operatorname{col}(X)$. Entonces $P_X-P_0=\sum_{p-q<j\le p}u_ju_j^\top$ e $I-P_X=\sum_{j>p}u_ju_j^\top$. Bajo $H_0$, $(P_X-P_0)XB=0$, así que $(P_X-P_0)Y=(P_X-P_0)\mathcal E$ y $H=\sum_{p-q<j\le p}Z_jZ_j^\top$; y $E=\sum_{j>p}Z_jZ_j^\top$. Las $Z_j$ son independientes $N_m(0,\Sigma)$, y las dos sumas usan índices disjuntos.
 
 ∎
 
@@ -260,7 +260,7 @@ Las igualdades con los valores propios salen de que $|E+H|/|E|=|I+E^{-1}H|=\prod
 
 **Proposición 14.16** (la lambda de Wilks es la razón de verosimilitudes). La razón de verosimilitudes generalizada para $H_0$ es $\Lambda^{n/2}$.
 
-**Demostración · [Proposición 14.16](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wilks-rv).** Por el [Teorema 14.3](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-estimacion), el máximo de la log-verosimilitud del modelo completo se alcanza en $\hat\Sigma_{\text{MV}}=E/n$ y vale $-\frac n2\log|E/n|-\frac12\operatorname{tr}(nI_m)+c=-\frac n2\log|E/n|-\frac{nm}2+c$. El modelo reducido es otro modelo lineal multivariante, con $X_0$, y su máximo es el mismo con $E_0=E+H$. La razón de los dos máximos es $\exp\bigl(-\frac n2\log|E_0/n|+\frac n2\log|E/n|\bigr)=(|E|/|E+H|)^{n/2}$. $\blacksquare$
+**Demostración · [Proposición 14.16](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wilks-rv).** Por el [Teorema 14.3](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-estimacion), el máximo de la log-verosimilitud del modelo completo se alcanza en $\hat\Sigma_{\text{MV}}=E/n$ y vale $-\frac n2\log|E/n|-\frac12\operatorname{tr}(nI_m)+c=-\frac n2\log|E/n|-\frac{nm}2+c$. El modelo reducido es otro modelo lineal multivariante, con $X_0$, y su máximo es el mismo con $E_0=E+H$. La razón de los dos máximos es $\exp\bigl(-\frac n2\log|E_0/n|+\frac n2\log|E/n|\bigr)=(|E|/|E+H|)^{n/2}$.
 
 ∎
 
@@ -268,7 +268,7 @@ Por el teorema de Wilks de [Inferencia estadística](https://aaramirez.github.io
 
 **Proposición 14.17** (con un solo grado de libertad, las cuatro coinciden). Si $q=1$, $H$ tiene rango 1, hay un solo $\lambda_1$ no nulo, y $\Lambda=1/(1+\lambda_1)$, $V=\lambda_1/(1+\lambda_1)$, $U=\theta=\lambda_1$. Bajo $H_0$, $\frac{n-p-m+1}m\lambda_1\sim F_{m,n-p-m+1}$ exactamente.
 
-**Demostración · [Proposición 14.17](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-s1).** Con $q=1$, $H=Z_pZ_p^\top$ con $Z_p\sim N_m(0,\Sigma)$ independiente de $E\sim W_m(\Sigma,n-p)$. El único valor propio no nulo de $E^{-1}Z_pZ_p^\top$ es $Z_p^\top E^{-1}Z_p$ (con vector propio $E^{-1}Z_p$), y las cuatro fórmulas dan funciones crecientes de él (decreciente, la de Wilks). Por el [Teorema 14.10](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-t2-f) con $d=Z_p$, $W=E$ y $k=n-p$, $\frac{k-m+1}m\lambda_1\sim F_{m,k-m+1}$. $\blacksquare$
+**Demostración · [Proposición 14.17](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-s1).** Con $q=1$, $H=Z_pZ_p^\top$ con $Z_p\sim N_m(0,\Sigma)$ independiente de $E\sim W_m(\Sigma,n-p)$. El único valor propio no nulo de $E^{-1}Z_pZ_p^\top$ es $Z_p^\top E^{-1}Z_p$ (con vector propio $E^{-1}Z_p$), y las cuatro fórmulas dan funciones crecientes de él (decreciente, la de Wilks). Por el [Teorema 14.10](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-t2-f) con $d=Z_p$, $W=E$ y $k=n-p$, $\frac{k-m+1}m\lambda_1\sim F_{m,k-m+1}$.
 
 ∎
 

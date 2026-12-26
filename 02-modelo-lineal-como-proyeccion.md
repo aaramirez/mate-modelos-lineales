@@ -75,7 +75,7 @@ $$
 
 con igualdad si y solo si $X(\hat\beta-b)=0$, es decir, $b=\hat\beta$ por el rango.
 
-**Proyección.** $\hat y=X\hat\beta\in\operatorname{col}(X)$, y $X^\top e=0$ dice que $e$ es ortogonal a cada columna de $X$, luego a todo $\operatorname{col}(X)$. Un punto del subespacio cuyo residuo es ortogonal al subespacio es, por definición, la proyección ortogonal. $\blacksquare$
+**Proyección.** $\hat y=X\hat\beta\in\operatorname{col}(X)$, y $X^\top e=0$ dice que $e$ es ortogonal a cada columna de $X$, luego a todo $\operatorname{col}(X)$. Un punto del subespacio cuyo residuo es ortogonal al subespacio es, por definición, la proyección ortogonal.
 
 ∎
 
@@ -97,7 +97,7 @@ Sustituyendo [(2.2)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo
 
 **Proposición 2.7** (propiedades de H). $H$ es simétrica e idempotente ($H^2=H$), cumple $HX=X$, tiene traza y rango $p$, y $0\le h_{ii}\le1$. La matriz $I-H$ también es simétrica e idempotente, con traza $n-p$, y $H(I-H)=0$.
 
-**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-h-prop).** $H^\top=X\bigl((X^\top X)^{-1}\bigr)^\top X^\top=H$, porque $X^\top X$ es simétrica y su inversa también. $H^2=X(X^\top X)^{-1}X^\top X(X^\top X)^{-1}X^\top=X(X^\top X)^{-1}X^\top=H$, y $HX=X(X^\top X)^{-1}X^\top X=X$. Por la propiedad cíclica de la traza, $\operatorname{tr}H=\operatorname{tr}\bigl((X^\top X)^{-1}X^\top X\bigr)=\operatorname{tr}I_p=p$. Una matriz idempotente tiene valores propios 0 o 1 (si $Hv=\lambda v$, entonces $\lambda v=H^2v=\lambda^2v$), y la simétrica se diagonaliza, así que su rango es el número de unos, que es su traza: $p$. Por simetría e idempotencia, $h_{ii}=(H^2)_{ii}=\sum_jh_{ij}^2\ge h_{ii}^2$, de donde $0\le h_{ii}\le1$. Para $I-H$: $(I-H)^2=I-2H+H^2=I-H$, su traza es $n-p$ y $H(I-H)=H-H^2=0$. $\blacksquare$
+**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-h-prop).** $H^\top=X\bigl((X^\top X)^{-1}\bigr)^\top X^\top=H$, porque $X^\top X$ es simétrica y su inversa también. $H^2=X(X^\top X)^{-1}X^\top X(X^\top X)^{-1}X^\top=X(X^\top X)^{-1}X^\top=H$, y $HX=X(X^\top X)^{-1}X^\top X=X$. Por la propiedad cíclica de la traza, $\operatorname{tr}H=\operatorname{tr}\bigl((X^\top X)^{-1}X^\top X\bigr)=\operatorname{tr}I_p=p$. Una matriz idempotente tiene valores propios 0 o 1 (si $Hv=\lambda v$, entonces $\lambda v=H^2v=\lambda^2v$), y la simétrica se diagonaliza, así que su rango es el número de unos, que es su traza: $p$. Por simetría e idempotencia, $h_{ii}=(H^2)_{ii}=\sum_jh_{ij}^2\ge h_{ii}^2$, de donde $0\le h_{ii}\le1$. Para $I-H$: $(I-H)^2=I-2H+H^2=I-H$, su traza es $n-p$ y $H(I-H)=H-H^2=0$.
 
 ∎
 
@@ -211,7 +211,7 @@ $$
 y-\bar y\mathbf 1=(\hat y-\bar y\mathbf 1)+e .
 $$
 
-El primer sumando está en $\operatorname{col}(X)$, porque $\hat y$ y $\mathbf 1$ lo están, y el segundo es ortogonal a $\operatorname{col}(X)$. Por Pitágoras, $\|y-\bar y\mathbf 1\|^2=\|\hat y-\bar y\mathbf 1\|^2+\|e\|^2$. $\blacksquare$
+El primer sumando está en $\operatorname{col}(X)$, porque $\hat y$ y $\mathbf 1$ lo están, y el segundo es ortogonal a $\operatorname{col}(X)$. Por Pitágoras, $\|y-\bar y\mathbf 1\|^2=\|\hat y-\bar y\mathbf 1\|^2+\|e\|^2$.
 
 ∎
 
@@ -237,7 +237,7 @@ En el modelo de referencia, $R^2=112{,}089/143{,}281=0{,}7823$: las variables ex
 
 **Proposición 2.14** (R² nunca baja al agregar columnas). Si $\operatorname{col}(X_1)\subseteq\operatorname{col}(X_2)$, con $\mathbf 1\in\operatorname{col}(X_1)$, entonces $\text{SCE}_2\le\text{SCE}_1$ y $R^2_2\ge R^2_1$.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-r2-sube).** $\text{SCE}_k=\min_{v\in\operatorname{col}(X_k)}\|y-v\|^2$, y el mínimo sobre un conjunto más grande no puede ser mayor. La SCT no depende del modelo. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-r2-sube).** $\text{SCE}_k=\min_{v\in\operatorname{col}(X_k)}\|y-v\|^2$, y el mínimo sobre un conjunto más grande no puede ser mayor. La SCT no depende del modelo.
 
 ∎
 
@@ -257,7 +257,7 @@ $$
 
 Con una sola columna nueva, $F=t^2$, y el ajustado sube si y solo si $|t|>1$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-aj-f).** $\bar R^2$ sube si y solo si baja $s^2$, porque $\text{SCT}/(n-1)$ es fija: $\text{SCE}_2/(n-p-q)<\text{SCE}_1/(n-p)$. Multiplicando, $(n-p)\,\text{SCE}_2<(n-p-q)\,\text{SCE}_1$, es decir, $q\,\text{SCE}_2<(n-p-q)(\text{SCE}_1-\text{SCE}_2)$, que es $F>1$. Que $F=t^2$ con $q=1$ se ve en el [cap. 5](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html). $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-aj-f).** $\bar R^2$ sube si y solo si baja $s^2$, porque $\text{SCT}/(n-1)$ es fija: $\text{SCE}_2/(n-p-q)<\text{SCE}_1/(n-p)$. Multiplicando, $(n-p)\,\text{SCE}_2<(n-p-q)\,\text{SCE}_1$, es decir, $q\,\text{SCE}_2<(n-p-q)(\text{SCE}_1-\text{SCE}_2)$, que es $F>1$. Que $F=t^2$ con $q=1$ se ve en el [cap. 5](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html).
 
 ∎
 
@@ -288,7 +288,7 @@ En el [cap. 1](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-si
 
 **Proposición 2.18** (R² es la correlación múltiple al cuadrado). Si $\mathbf 1\in\operatorname{col}(X)$, entonces $R^2=\operatorname{corr}(y,\hat y)^2$, y $\hat y$ es, entre todas las combinaciones lineales $Xb$ de las columnas, la que tiene mayor correlación con $y$.
 
-**Demostración · [Proposición 2.18](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-rmult-prop).** Sea $V=\operatorname{col}(X)\cap\mathbf 1^\perp$ y $\tilde y=y-\bar y\mathbf 1$. Los vectores centrados de la forma $Xb-\overline{Xb}\,\mathbf 1$ recorren $V$, y la correlación de $y$ con $Xb$ es $\langle\tilde y,z\rangle/(\|\tilde y\|\|z\|)$ con $z\in V$ el centrado de $Xb$. Como $\tilde y=(\hat y-\bar y\mathbf 1)+e$, con $\hat y-\bar y\mathbf 1=P_V\tilde y\in V$ y $e\perp V$, se tiene $\langle\tilde y,z\rangle=\langle P_V\tilde y,z\rangle\le\|P_V\tilde y\|\,\|z\|$ por Cauchy-Schwarz, con igualdad si $z$ es un múltiplo positivo de $P_V\tilde y$, es decir, si $Xb=\hat y$ salvo escala y traslación. El máximo vale $\|P_V\tilde y\|/\|\tilde y\|=\sqrt{\text{SCR}/\text{SCT}}=\sqrt{R^2}$. $\blacksquare$
+**Demostración · [Proposición 2.18](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-rmult-prop).** Sea $V=\operatorname{col}(X)\cap\mathbf 1^\perp$ y $\tilde y=y-\bar y\mathbf 1$. Los vectores centrados de la forma $Xb-\overline{Xb}\,\mathbf 1$ recorren $V$, y la correlación de $y$ con $Xb$ es $\langle\tilde y,z\rangle/(\|\tilde y\|\|z\|)$ con $z\in V$ el centrado de $Xb$. Como $\tilde y=(\hat y-\bar y\mathbf 1)+e$, con $\hat y-\bar y\mathbf 1=P_V\tilde y\in V$ y $e\perp V$, se tiene $\langle\tilde y,z\rangle=\langle P_V\tilde y,z\rangle\le\|P_V\tilde y\|\,\|z\|$ por Cauchy-Schwarz, con igualdad si $z$ es un múltiplo positivo de $P_V\tilde y$, es decir, si $Xb=\hat y$ salvo escala y traslación. El máximo vale $\|P_V\tilde y\|/\|\tilde y\|=\sqrt{\text{SCR}/\text{SCT}}=\sqrt{R^2}$.
 
 ∎
 
@@ -336,7 +336,7 @@ $$
 M_2y=(M_2X_1)\hat\beta_1+e .
 $$
 
-El vector $(M_2X_1)\hat\beta_1$ está en $\operatorname{col}(M_2X_1)$, y $e$ es ortogonal a ese espacio: $(M_2X_1)^\top e=X_1^\top M_2e=X_1^\top e=0$. Por la caracterización de la proyección del [Teorema 2.5](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-normales), $(M_2X_1)\hat\beta_1$ es la proyección de $M_2y$ sobre $\operatorname{col}(M_2X_1)$, y $e$ su residuo. Falta ver que $M_2X_1$ tiene rango completo, para que el coeficiente sea único: si $M_2X_1v=0$, entonces $X_1v=P_{X_2}X_1v\in\operatorname{col}(X_2)$, es decir, $X_1v=X_2w$ para algún $w$, y como las columnas de $X$ son independientes, $v=0$. Las ecuaciones normales de esa regresión, con $M_2$ simétrica e idempotente, son $X_1^\top M_2X_1\hat\beta_1=X_1^\top M_2y$, que es [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl). $\blacksquare$
+El vector $(M_2X_1)\hat\beta_1$ está en $\operatorname{col}(M_2X_1)$, y $e$ es ortogonal a ese espacio: $(M_2X_1)^\top e=X_1^\top M_2e=X_1^\top e=0$. Por la caracterización de la proyección del [Teorema 2.5](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-normales), $(M_2X_1)\hat\beta_1$ es la proyección de $M_2y$ sobre $\operatorname{col}(M_2X_1)$, y $e$ su residuo. Falta ver que $M_2X_1$ tiene rango completo, para que el coeficiente sea único: si $M_2X_1v=0$, entonces $X_1v=P_{X_2}X_1v\in\operatorname{col}(X_2)$, es decir, $X_1v=X_2w$ para algún $w$, y como las columnas de $X$ son independientes, $v=0$. Las ecuaciones normales de esa regresión, con $M_2$ simétrica e idempotente, son $X_1^\top M_2X_1\hat\beta_1=X_1^\top M_2y$, que es [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl).
 
 ∎
 
@@ -348,7 +348,7 @@ Como $\tilde x$ es ortogonal a $\operatorname{col}(Z)$, $\langle\tilde x,\tilde 
 
 **Corolario 2.23** (el elemento diagonal de la inversa). Con $X_1=x$ una sola columna y $\tilde x=M_2x$, el elemento de $(X^\top X)^{-1}$ que corresponde a $x$ es $1/\|\tilde x\|^2$.
 
-**Demostración · [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var).** $\hat\beta_x$ es una función lineal de $y$ de dos maneras: por [(2.2)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-beta), $\hat\beta_x=c^\top y$ con $c=X(X^\top X)^{-1}u$, donde $u$ es el vector canónico de la columna $x$; por [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl), $\hat\beta_x=\tilde x^\top y/\|\tilde x\|^2$. Como valen para todo $y$, $c=\tilde x/\|\tilde x\|^2$. Entonces $\|c\|^2=u^\top(X^\top X)^{-1}X^\top X(X^\top X)^{-1}u=u^\top(X^\top X)^{-1}u$, y también $\|c\|^2=1/\|\tilde x\|^2$. $\blacksquare$
+**Demostración · [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var).** $\hat\beta_x$ es una función lineal de $y$ de dos maneras: por [(2.2)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-beta), $\hat\beta_x=c^\top y$ con $c=X(X^\top X)^{-1}u$, donde $u$ es el vector canónico de la columna $x$; por [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl), $\hat\beta_x=\tilde x^\top y/\|\tilde x\|^2$. Como valen para todo $y$, $c=\tilde x/\|\tilde x\|^2$. Entonces $\|c\|^2=u^\top(X^\top X)^{-1}X^\top X(X^\top X)^{-1}u=u^\top(X^\top X)^{-1}u$, y también $\|c\|^2=1/\|\tilde x\|^2$.
 
 ∎
 
@@ -362,7 +362,7 @@ $$
 \text{SCE}=\|\tilde y\|^2-\frac{\langle\tilde x,\tilde y\rangle^2}{\|\tilde x\|^2}=\|\tilde y\|^2(1-r^2).
 $$
 
-Por el [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var), $t^2=\hat\beta_x^2\|\tilde x\|^2/s^2=\dfrac{\langle\tilde x,\tilde y\rangle^2}{\|\tilde x\|^2}\cdot\dfrac{n-p}{\text{SCE}}=\dfrac{(n-p)\,r^2}{1-r^2}$. Despejando, $r^2=t^2/(t^2+n-p)$, y $t$ y $r$ tienen el signo de $\langle\tilde x,\tilde y\rangle$. $\blacksquare$
+Por el [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var), $t^2=\hat\beta_x^2\|\tilde x\|^2/s^2=\dfrac{\langle\tilde x,\tilde y\rangle^2}{\|\tilde x\|^2}\cdot\dfrac{n-p}{\text{SCE}}=\dfrac{(n-p)\,r^2}{1-r^2}$. Despejando, $r^2=t^2/(t^2+n-p)$, y $t$ y $r$ tienen el signo de $\langle\tilde x,\tilde y\rangle$.
 
 ∎
 
@@ -404,7 +404,7 @@ $$
 \operatorname{Var}(Y-b^\top X)=\sigma_{yy}-\sigma_{xy}^\top\Sigma_{xx}^{-1}\sigma_{xy}+(b-b^*)^\top\Sigma_{xx}(b-b^*),
 $$
 
-y el último término es positivo salvo en $b=b^*$, porque $\Sigma_{xx}$ es definida positiva (una matriz de covarianzas semidefinida e invertible). Por último, $\operatorname{Cov}(X,Y-b^{*\top}X)=\sigma_{xy}-\Sigma_{xx}b^*=0$. $\blacksquare$
+y el último término es positivo salvo en $b=b^*$, porque $\Sigma_{xx}$ es definida positiva (una matriz de covarianzas semidefinida e invertible). Por último, $\operatorname{Cov}(X,Y-b^{*\top}X)=\sigma_{xy}-\Sigma_{xx}b^*=0$.
 
 ∎
 
@@ -412,7 +412,7 @@ Las ecuaciones $\Sigma_{xx}b=\sigma_{xy}$ son las ecuaciones normales de la pobl
 
 **Proposición 2.26** (con las covarianzas muestrales salen los MCO). Sean $S_{xx}$ y $s_{xy}$ las covarianzas muestrales de las variables y de la respuesta, con $S_{xx}$ invertible. Las pendientes de mínimos cuadrados del modelo con término constante son $\hat b=S_{xx}^{-1}s_{xy}$ y el intercepto es $\bar y-\bar x^\top\hat b$, se divida entre $n$ o entre $n-1$.
 
-**Demostración · [Proposición 2.26](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-cov-mco).** Aplica el [Teorema 2.25](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-mplin) a la distribución empírica, la que pone masa $1/n$ en cada vivienda $(x_i,y_i)$. Para ella, $E(Y-a-b^\top X)^2=\frac1n\sum_i(y_i-a-b^\top x_i)^2=\frac1nS(a,b)$, así que el mejor predictor lineal es el de mínimos cuadrados. Sus medias son $\bar x$ e $\bar y$ y su operador de covarianza es la covarianza muestral con divisor $n$; cambiar el divisor a $n-1$ multiplica $S_{xx}$ y $s_{xy}$ por el mismo número, que se cancela en $S_{xx}^{-1}s_{xy}$. $\blacksquare$
+**Demostración · [Proposición 2.26](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-cov-mco).** Aplica el [Teorema 2.25](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-mplin) a la distribución empírica, la que pone masa $1/n$ en cada vivienda $(x_i,y_i)$. Para ella, $E(Y-a-b^\top X)^2=\frac1n\sum_i(y_i-a-b^\top x_i)^2=\frac1nS(a,b)$, así que el mejor predictor lineal es el de mínimos cuadrados. Sus medias son $\bar x$ e $\bar y$ y su operador de covarianza es la covarianza muestral con divisor $n$; cambiar el divisor a $n-1$ multiplica $S_{xx}$ y $s_{xy}$ por el mismo número, que se cancela en $S_{xx}^{-1}s_{xy}$.
 
 ∎
 

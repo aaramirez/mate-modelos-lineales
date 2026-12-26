@@ -87,7 +87,7 @@ $$
 Q(a,b)=\text{SCE}+n\,c^2+S_{xx}\,(b-\hat\beta_1)^2,\tag{1.4}
 $$
 
-que es mayor que SCE salvo si $c=0$ y $b=\hat\beta_1$, es decir, salvo en $(\hat\beta_0,\hat\beta_1)$. $\blacksquare$
+que es mayor que SCE salvo si $c=0$ y $b=\hat\beta_1$, es decir, salvo en $(\hat\beta_0,\hat\beta_1)$.
 
 ∎
 
@@ -133,7 +133,7 @@ $$
 
 En unidades estándar, la recta tiene pendiente $r$.
 
-**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-pendiente-r).** $s_x=\sqrt{S_{xx}/(n-1)}$ y $s_y=\sqrt{S_{yy}/(n-1)}$, así que $r\,s_y/s_x=\dfrac{S_{xy}}{\sqrt{S_{xx}S_{yy}}}\sqrt{\dfrac{S_{yy}}{S_{xx}}}=\dfrac{S_{xy}}{S_{xx}}=\hat\beta_1$. La segunda fórmula es $\hat y=\bar y+\hat\beta_1(x-\bar x)$ dividida por $s_y$. $\blacksquare$
+**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-pendiente-r).** $s_x=\sqrt{S_{xx}/(n-1)}$ y $s_y=\sqrt{S_{yy}/(n-1)}$, así que $r\,s_y/s_x=\dfrac{S_{xy}}{\sqrt{S_{xx}S_{yy}}}\sqrt{\dfrac{S_{yy}}{S_{xx}}}=\dfrac{S_{xy}}{S_{xx}}=\hat\beta_1$. La segunda fórmula es $\hat y=\bar y+\hat\beta_1(x-\bar x)$ dividida por $s_y$.
 
 ∎
 
@@ -149,7 +149,7 @@ $$
 \text{SCT}=\text{SCR}+\text{SCE},\qquad R^2=\frac{\text{SCR}}{\text{SCT}}=1-\frac{\text{SCE}}{\text{SCT}}=r^2 .\tag{1.6}
 $$
 
-**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp).** $y_i-\bar y=(\hat y_i-\bar y)+e_i$. Al elevar y sumar, el término cruzado es $2\sum(\hat y_i-\bar y)e_i=2\hat\beta_1\sum(x_i-\bar x)e_i=2\hat\beta_1\bigl(\sum x_ie_i-\bar x\sum e_i\bigr)=0$ por las ecuaciones normales. Además $\hat y_i-\bar y=\hat\beta_1(x_i-\bar x)$, así que $\text{SCR}=\hat\beta_1^2S_{xx}=S_{xy}^2/S_{xx}$ y $\text{SCR}/\text{SCT}=S_{xy}^2/(S_{xx}S_{yy})=r^2$. $\blacksquare$
+**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp).** $y_i-\bar y=(\hat y_i-\bar y)+e_i$. Al elevar y sumar, el término cruzado es $2\sum(\hat y_i-\bar y)e_i=2\hat\beta_1\sum(x_i-\bar x)e_i=2\hat\beta_1\bigl(\sum x_ie_i-\bar x\sum e_i\bigr)=0$ por las ecuaciones normales. Además $\hat y_i-\bar y=\hat\beta_1(x_i-\bar x)$, así que $\text{SCR}=\hat\beta_1^2S_{xx}=S_{xy}^2/S_{xx}$ y $\text{SCR}/\text{SCT}=S_{xy}^2/(S_{xx}S_{yy})=r^2$.
 
 ∎
 
@@ -167,7 +167,7 @@ $$
 \operatorname{Var}\hat\beta_1=\frac{\sigma^2}{S_{xx}},\qquad \operatorname{Var}\hat\beta_0=\sigma^2\Bigl(\frac1n+\frac{\bar x^2}{S_{xx}}\Bigr),\qquad \operatorname{Cov}(\hat\beta_0,\hat\beta_1)=-\frac{\bar x\,\sigma^2}{S_{xx}}.\tag{1.7}
 $$
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos).** Como $\sum(x_i-\bar x)\bar Y=0$, $\hat\beta_1=\sum c_iY_i$ con $c_i=(x_i-\bar x)/S_{xx}$, y los pesos cumplen $\sum c_i=0$, $\sum c_ix_i=1$ y $\sum c_i^2=1/S_{xx}$. Entonces $E\hat\beta_1=\sum c_i(\beta_0+\beta_1x_i)=\beta_1$ y, por la falta de correlación de los errores, $\operatorname{Var}\hat\beta_1=\sigma^2\sum c_i^2=\sigma^2/S_{xx}$. También $\operatorname{Cov}(\bar Y,\hat\beta_1)=\sigma^2\sum\frac1nc_i=0$. Luego $E\hat\beta_0=E\bar Y-\bar xE\hat\beta_1=\beta_0+\beta_1\bar x-\bar x\beta_1=\beta_0$, $\operatorname{Var}\hat\beta_0=\operatorname{Var}\bar Y+\bar x^2\operatorname{Var}\hat\beta_1=\sigma^2/n+\bar x^2\sigma^2/S_{xx}$ y $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Cov}(\bar Y,\hat\beta_1)-\bar x\operatorname{Var}\hat\beta_1=-\bar x\sigma^2/S_{xx}$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos).** Como $\sum(x_i-\bar x)\bar Y=0$, $\hat\beta_1=\sum c_iY_i$ con $c_i=(x_i-\bar x)/S_{xx}$, y los pesos cumplen $\sum c_i=0$, $\sum c_ix_i=1$ y $\sum c_i^2=1/S_{xx}$. Entonces $E\hat\beta_1=\sum c_i(\beta_0+\beta_1x_i)=\beta_1$ y, por la falta de correlación de los errores, $\operatorname{Var}\hat\beta_1=\sigma^2\sum c_i^2=\sigma^2/S_{xx}$. También $\operatorname{Cov}(\bar Y,\hat\beta_1)=\sigma^2\sum\frac1nc_i=0$. Luego $E\hat\beta_0=E\bar Y-\bar xE\hat\beta_1=\beta_0+\beta_1\bar x-\bar x\beta_1=\beta_0$, $\operatorname{Var}\hat\beta_0=\operatorname{Var}\bar Y+\bar x^2\operatorname{Var}\hat\beta_1=\sigma^2/n+\bar x^2\sigma^2/S_{xx}$ y $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Cov}(\bar Y,\hat\beta_1)-\bar x\operatorname{Var}\hat\beta_1=-\bar x\sigma^2/S_{xx}$.
 
 ∎
 
@@ -175,7 +175,7 @@ La varianza de la pendiente baja con $S_{xx}$: áreas muy dispersas fijan mejor 
 
 **Teorema 1.9** (la varianza residual es insesgada). Bajo [(1.2)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-modelo), $E\,\text{SCE}=(n-2)\sigma^2$; por lo tanto $s^2=\text{SCE}/(n-2)$ es un estimador insesgado de $\sigma^2$.
 
-**Demostración · [Teorema 1.9](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-sce).** Por [(1.6)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-sct) y la demostración de [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp), $\text{SCE}=S_{YY}-\hat\beta_1^2S_{xx}$. Para el primer término, $Y_i-\bar Y=\beta_1(x_i-\bar x)+(\varepsilon_i-\bar\varepsilon)$, así que $E\,S_{YY}=\beta_1^2S_{xx}+E\sum(\varepsilon_i-\bar\varepsilon)^2=\beta_1^2S_{xx}+(n-1)\sigma^2$ (el término cruzado tiene media 0 y $\sum(\varepsilon_i-\bar\varepsilon)^2$ tiene media $(n-1)\sigma^2$, como la varianza muestral). Para el segundo, $E\hat\beta_1^2=\operatorname{Var}\hat\beta_1+\beta_1^2=\sigma^2/S_{xx}+\beta_1^2$. Restando, $E\,\text{SCE}=(n-1)\sigma^2-\sigma^2=(n-2)\sigma^2$. $\blacksquare$
+**Demostración · [Teorema 1.9](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-sce).** Por [(1.6)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-sct) y la demostración de [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp), $\text{SCE}=S_{YY}-\hat\beta_1^2S_{xx}$. Para el primer término, $Y_i-\bar Y=\beta_1(x_i-\bar x)+(\varepsilon_i-\bar\varepsilon)$, así que $E\,S_{YY}=\beta_1^2S_{xx}+E\sum(\varepsilon_i-\bar\varepsilon)^2=\beta_1^2S_{xx}+(n-1)\sigma^2$ (el término cruzado tiene media 0 y $\sum(\varepsilon_i-\bar\varepsilon)^2$ tiene media $(n-1)\sigma^2$, como la varianza muestral). Para el segundo, $E\hat\beta_1^2=\operatorname{Var}\hat\beta_1+\beta_1^2=\sigma^2/S_{xx}+\beta_1^2$. Restando, $E\,\text{SCE}=(n-1)\sigma^2-\sigma^2=(n-2)\sigma^2$.
 
 ∎
 
@@ -379,7 +379,7 @@ $$
 
 Con errores normales, $\hat Y_0\pm t_{n-2;\alpha/2}\,s\sqrt{1/n+(x_0-\bar x)^2/S_{xx}}$ es un intervalo de confianza para la media en $x_0$, y $\hat Y_0\pm t_{n-2;\alpha/2}\,s\sqrt{1+1/n+(x_0-\bar x)^2/S_{xx}}$ es un **intervalo de predicción** (*prediction interval*) para $Y_0$.
 
-**Demostración · [Proposición 1.12](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-bandas).** $\hat Y_0=\bar Y+\hat\beta_1(x_0-\bar x)$, y en la demostración de [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos) se vio que $\operatorname{Cov}(\bar Y,\hat\beta_1)=0$; luego $\operatorname{Var}\hat Y_0=\sigma^2/n+(x_0-\bar x)^2\sigma^2/S_{xx}$. Como $Y_0$ es independiente de $\hat Y_0$, $\operatorname{Var}(Y_0-\hat Y_0)=\sigma^2+\operatorname{Var}\hat Y_0$. Para los intervalos: $\hat Y_0-E\hat Y_0$ y $Y_0-\hat Y_0$ son normales de media 0 (combinaciones lineales de normales independientes) e independientes de SCE, porque $\hat Y_0$ es función de $(\hat\beta_0,\hat\beta_1)$ y $\varepsilon_0$ es independiente de todo; divididas por su desviación estimada con $s$ son $t_{n-2}$ por [Teorema 1.10](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-t). $\blacksquare$
+**Demostración · [Proposición 1.12](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-bandas).** $\hat Y_0=\bar Y+\hat\beta_1(x_0-\bar x)$, y en la demostración de [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos) se vio que $\operatorname{Cov}(\bar Y,\hat\beta_1)=0$; luego $\operatorname{Var}\hat Y_0=\sigma^2/n+(x_0-\bar x)^2\sigma^2/S_{xx}$. Como $Y_0$ es independiente de $\hat Y_0$, $\operatorname{Var}(Y_0-\hat Y_0)=\sigma^2+\operatorname{Var}\hat Y_0$. Para los intervalos: $\hat Y_0-E\hat Y_0$ y $Y_0-\hat Y_0$ son normales de media 0 (combinaciones lineales de normales independientes) e independientes de SCE, porque $\hat Y_0$ es función de $(\hat\beta_0,\hat\beta_1)$ y $\varepsilon_0$ es independiente de todo; divididas por su desviación estimada con $s$ son $t_{n-2}$ por [Teorema 1.10](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-t).
 
 ∎
 
@@ -431,7 +431,7 @@ cumple $\sqrt n\,(z-\operatorname{atanh}\rho)\xrightarrow{d}N(0,1)$: su varianza
 
 La primera parte se enuncia: es el teorema central del límite aplicado a las medias de $X_iY_i$, $X_i^2$, $Y_i^2$ y el método delta ([Probabilidades avanzadas, cap. 8](https://aaramirez.github.io/mate-probabilidades-avanzadas/08-teorema-central-del-limite.html)); la cuenta del cuarto momento de la normal bivariada da $(1-\rho^2)^2$. La segunda parte es la búsqueda de una transformación que **estabilice la varianza** (*variance-stabilizing transformation*), y se demuestra.
 
-**Demostración · [Teorema 1.14](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-fisher).** Por el método delta, si $\sqrt n(r-\rho)\xrightarrow{d}N(0,v(\rho))$ y $g$ es derivable en $\rho$, entonces $\sqrt n\bigl(g(r)-g(\rho)\bigr)\xrightarrow{d}N\bigl(0,g'(\rho)^2v(\rho)\bigr)$. Para que la varianza límite sea 1 para todo $\rho$ hace falta $g'(\rho)=1/\sqrt{v(\rho)}=1/(1-\rho^2)$. Integrando con $g(0)=0$, por fracciones simples $\frac1{1-\rho^2}=\frac12\bigl(\frac1{1+\rho}+\frac1{1-\rho}\bigr)$, sale $g(\rho)=\frac12\log\frac{1+\rho}{1-\rho}=\operatorname{atanh}\rho$. $\blacksquare$
+**Demostración · [Teorema 1.14](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-fisher).** Por el método delta, si $\sqrt n(r-\rho)\xrightarrow{d}N(0,v(\rho))$ y $g$ es derivable en $\rho$, entonces $\sqrt n\bigl(g(r)-g(\rho)\bigr)\xrightarrow{d}N\bigl(0,g'(\rho)^2v(\rho)\bigr)$. Para que la varianza límite sea 1 para todo $\rho$ hace falta $g'(\rho)=1/\sqrt{v(\rho)}=1/(1-\rho^2)$. Integrando con $g(0)=0$, por fracciones simples $\frac1{1-\rho^2}=\frac12\bigl(\frac1{1+\rho}+\frac1{1-\rho}\bigr)$, sale $g(\rho)=\frac12\log\frac{1+\rho}{1-\rho}=\operatorname{atanh}\rho$.
 
 ∎
 
@@ -467,7 +467,7 @@ $$
 
 con $\sum_ih_{ii}=2$.
 
-**Demostración · [Proposición 1.16](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-residuos).** Las dos primeras son las ecuaciones normales, y la tercera sale de ellas porque $\hat y_i=\hat\beta_0+\hat\beta_1x_i$. Para la varianza, $e_i=Y_i-\hat Y_i$ con $\hat Y_i=\bar Y+\hat\beta_1(x_i-\bar x)=\sum_j\bigl(\frac1n+(x_i-\bar x)c_j\bigr)Y_j$, de modo que $\operatorname{Cov}(Y_i,\hat Y_i)=\sigma^2\bigl(\frac1n+(x_i-\bar x)c_i\bigr)=\sigma^2h_{ii}$ y $\operatorname{Var}\hat Y_i=\sigma^2h_{ii}$ por [(1.9)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-bandas) con $x_0=x_i$. Entonces $\operatorname{Var}e_i=\sigma^2-2\sigma^2h_{ii}+\sigma^2h_{ii}=\sigma^2(1-h_{ii})$, y $Ee_i=E Y_i-E\hat Y_i=0$ porque $\hat Y_i$ es insesgado. Por último, $\sum h_{ii}=1+S_{xx}/S_{xx}=2$. $\blacksquare$
+**Demostración · [Proposición 1.16](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-residuos).** Las dos primeras son las ecuaciones normales, y la tercera sale de ellas porque $\hat y_i=\hat\beta_0+\hat\beta_1x_i$. Para la varianza, $e_i=Y_i-\hat Y_i$ con $\hat Y_i=\bar Y+\hat\beta_1(x_i-\bar x)=\sum_j\bigl(\frac1n+(x_i-\bar x)c_j\bigr)Y_j$, de modo que $\operatorname{Cov}(Y_i,\hat Y_i)=\sigma^2\bigl(\frac1n+(x_i-\bar x)c_i\bigr)=\sigma^2h_{ii}$ y $\operatorname{Var}\hat Y_i=\sigma^2h_{ii}$ por [(1.9)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-bandas) con $x_0=x_i$. Entonces $\operatorname{Var}e_i=\sigma^2-2\sigma^2h_{ii}+\sigma^2h_{ii}=\sigma^2(1-h_{ii})$, y $Ee_i=E Y_i-E\hat Y_i=0$ porque $\hat Y_i$ es insesgado. Por último, $\sum h_{ii}=1+S_{xx}/S_{xx}=2$.
 
 ∎
 

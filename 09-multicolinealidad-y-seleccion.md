@@ -41,7 +41,7 @@ $$
 
 la correlación entre $\hat\beta_1$ y $\hat\beta_2$ es $-r$, y los ejes de la elipse de confianza siguen las direcciones $(1,1)$ y $(1,-1)$, con varianzas $\sigma^2/[(n-1)(1+r)]$ y $\sigma^2/[(n-1)(1-r)]$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos).** Con $X=[\mathbf 1\;Z]$ y $Z=[z_1\;z_2]$, la inversa por bloques de $X^\top X$ da como bloque de las pendientes la inversa del complemento de Schur $Z^\top Z-Z^\top\mathbf 1(\mathbf 1^\top\mathbf 1)^{-1}\mathbf 1^\top Z$. Como las columnas tienen media cero, $Z^\top\mathbf 1=0$ y el complemento es $Z^\top Z=(n-1)\begin{pmatrix}1&r\\r&1\end{pmatrix}$, porque $z_j^\top z_j=(n-1)s_j^2=n-1$ y $z_1^\top z_2=(n-1)r$. Su inversa es la matriz de [(9.1)](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#eq:glm09-dos) dividida por $\sigma^2$, y $\operatorname{Var}\hat\beta=\sigma^2(X^\top X)^{-1}$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). La correlación es $-r/\sqrt{1\cdot1}=-r$. La matriz $\begin{pmatrix}1&-r\\-r&1\end{pmatrix}$ tiene vector propio $(1,1)$ con valor $1-r$ y $(1,-1)$ con valor $1+r$; al dividir por $1-r^2=(1-r)(1+r)$ quedan las dos varianzas del enunciado. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos).** Con $X=[\mathbf 1\;Z]$ y $Z=[z_1\;z_2]$, la inversa por bloques de $X^\top X$ da como bloque de las pendientes la inversa del complemento de Schur $Z^\top Z-Z^\top\mathbf 1(\mathbf 1^\top\mathbf 1)^{-1}\mathbf 1^\top Z$. Como las columnas tienen media cero, $Z^\top\mathbf 1=0$ y el complemento es $Z^\top Z=(n-1)\begin{pmatrix}1&r\\r&1\end{pmatrix}$, porque $z_j^\top z_j=(n-1)s_j^2=n-1$ y $z_1^\top z_2=(n-1)r$. Su inversa es la matriz de [(9.1)](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#eq:glm09-dos) dividida por $\sigma^2$, y $\operatorname{Var}\hat\beta=\sigma^2(X^\top X)^{-1}$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). La correlación es $-r/\sqrt{1\cdot1}=-r$. La matriz $\begin{pmatrix}1&-r\\-r&1\end{pmatrix}$ tiene vector propio $(1,1)$ con valor $1-r$ y $(1,-1)$ con valor $1+r$; al dividir por $1-r^2=(1-r)(1+r)$ quedan las dos varianzas del enunciado.
 
 ∎
 
@@ -75,7 +75,7 @@ $$
 \operatorname{Var}\hat\beta_j=\frac{\tilde x_j^\top(\sigma^2I)\tilde x_j}{(\tilde x_j^\top\tilde x_j)^2}=\frac{\sigma^2}{\|\tilde x_j\|^2}.
 $$
 
-Ahora, $\|\tilde x_j\|^2$ es la suma de cuadrados residual (*residual sum of squares*, SCE) de la regresión auxiliar de $x_j$ contra $X_{(j)}$, que tiene intercepto. Por la definición de $R^2$ del [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html), $\text{SCE}_j=(1-R_j^2)\,\text{SCT}_j$, con la suma de cuadrados total (*total sum of squares*, SCT), y $\text{SCT}_j=\sum_i(x_{ij}-\bar x_j)^2=(n-1)s_j^2$. $\blacksquare$
+Ahora, $\|\tilde x_j\|^2$ es la suma de cuadrados residual (*residual sum of squares*, SCE) de la regresión auxiliar de $x_j$ contra $X_{(j)}$, que tiene intercepto. Por la definición de $R^2$ del [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html), $\text{SCE}_j=(1-R_j^2)\,\text{SCT}_j$, con la suma de cuadrados total (*total sum of squares*, SCT), y $\text{SCT}_j=\sum_i(x_{ij}-\bar x_j)^2=(n-1)s_j^2$.
 
 ∎
 
@@ -103,7 +103,7 @@ $$
 
 Además, $\lambda_1=\min_{\|c\|=1}\|Zc\|^2/(n-1)$: el valor propio más chico es cero si y solo si hay multicolinealidad exacta.
 
-**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-espectral).** Por la [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos) generalizada (el mismo complemento de Schur con $m$ columnas centradas), $\operatorname{Var}\hat\beta=\sigma^2[(n-1)R]^{-1}$, y $R^{-1}=\sum_k\lambda_k^{-1}v_kv_k^\top$. Entonces $\operatorname{Var}(v_k^\top\hat\beta)=v_k^\top\operatorname{Var}(\hat\beta)v_k=\sigma^2/[(n-1)\lambda_k]$ por la ortonormalidad. La suma de los VIF es la traza de $R^{-1}$, porque $\text{VIF}_j=(R^{-1})_{jj}$, y la traza es la suma de los valores propios $1/\lambda_k$. Por último, $\|Zc\|^2=(n-1)\,c^\top Rc$ y el mínimo del cociente de Rayleigh $c^\top Rc$ sobre $\|c\|=1$ es $\lambda_1$, alcanzado en $v_1$; es cero si y solo si $Zv_1=0$. $\blacksquare$
+**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-espectral).** Por la [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos) generalizada (el mismo complemento de Schur con $m$ columnas centradas), $\operatorname{Var}\hat\beta=\sigma^2[(n-1)R]^{-1}$, y $R^{-1}=\sum_k\lambda_k^{-1}v_kv_k^\top$. Entonces $\operatorname{Var}(v_k^\top\hat\beta)=v_k^\top\operatorname{Var}(\hat\beta)v_k=\sigma^2/[(n-1)\lambda_k]$ por la ortonormalidad. La suma de los VIF es la traza de $R^{-1}$, porque $\text{VIF}_j=(R^{-1})_{jj}$, y la traza es la suma de los valores propios $1/\lambda_k$. Por último, $\|Zc\|^2=(n-1)\,c^\top Rc$ y el mínimo del cociente de Rayleigh $c^\top Rc$ sobre $\|c\|=1$ es $\lambda_1$, alcanzado en $v_1$; es cero si y solo si $Zv_1=0$.
 
 ∎
 
@@ -168,7 +168,7 @@ $$
 
 así que $\Gamma_p=E\,\text{SCE}_p/\sigma^2-n+2p$, y $C_p$ es su estimador al reemplazar $\sigma^2$ por $s^2$. Un submodelo sin sesgo tiene $\Gamma_p=p$.
 
-**Demostración · [Proposición 9.13](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-cp-sesgo).** Para un vector aleatorio con media $\mu$ y varianza $\sigma^2I$, $E(Y^\top AY)=\sigma^2\operatorname{tr}A+\mu^\top A\mu$ ([Probabilidad, cap. 12](https://aaramirez.github.io/mate-probabilidad/12-momentos-de-vectores.html)). Con $A=I-H_p$, simétrica e idempotente de traza $n-p$, $\text{SCE}_p=Y^\top(I-H_p)Y$ tiene media $(n-p)\sigma^2+\mu^\top(I-H_p)\mu=(n-p)\sigma^2+\|(I-H_p)\mu\|^2$. Para $\Gamma_p$, $\hat Y-\mu=H_pY-\mu=H_p\varepsilon-(I-H_p)\mu$, con $\varepsilon=Y-\mu$. El término cruzado tiene media cero, así que $E\|\hat Y-\mu\|^2=E(\varepsilon^\top H_p\varepsilon)+\|(I-H_p)\mu\|^2=p\sigma^2+\|(I-H_p)\mu\|^2$. Restando, $\Gamma_p-E\,\text{SCE}_p/\sigma^2=p-(n-p)=2p-n$. $\blacksquare$
+**Demostración · [Proposición 9.13](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-cp-sesgo).** Para un vector aleatorio con media $\mu$ y varianza $\sigma^2I$, $E(Y^\top AY)=\sigma^2\operatorname{tr}A+\mu^\top A\mu$ ([Probabilidad, cap. 12](https://aaramirez.github.io/mate-probabilidad/12-momentos-de-vectores.html)). Con $A=I-H_p$, simétrica e idempotente de traza $n-p$, $\text{SCE}_p=Y^\top(I-H_p)Y$ tiene media $(n-p)\sigma^2+\mu^\top(I-H_p)\mu=(n-p)\sigma^2+\|(I-H_p)\mu\|^2$. Para $\Gamma_p$, $\hat Y-\mu=H_pY-\mu=H_p\varepsilon-(I-H_p)\mu$, con $\varepsilon=Y-\mu$. El término cruzado tiene media cero, así que $E\|\hat Y-\mu\|^2=E(\varepsilon^\top H_p\varepsilon)+\|(I-H_p)\mu\|^2=p\sigma^2+\|(I-H_p)\mu\|^2$. Restando, $\Gamma_p-E\,\text{SCE}_p/\sigma^2=p-(n-p)=2p-n$.
 
 ∎
 
@@ -317,7 +317,7 @@ Las pruebas t y F de los capítulos anteriores suponen que el modelo se fijó an
 
 **Proposición 9.15** (el nivel de la mejor de k). Si $z_1,\dots,z_k$ son estadísticos $N(0,1)$ independientes bajo $H_0$ (por ejemplo, las pruebas de $k$ candidatas ortogonales con $\sigma$ conocida) y se prueba solo la de mayor $|z_j|$ al nivel $\alpha$, la probabilidad de rechazar es $1-(1-\alpha)^k$.
 
-**Demostración · [Proposición 9.15](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-maximo).** Se rechaza si $\max_j|z_j|>z_{\alpha/2}$, y $P(\max_j|z_j|\le z_{\alpha/2})=\prod_jP(|z_j|\le z_{\alpha/2})=(1-\alpha)^k$ por la independencia. $\blacksquare$
+**Demostración · [Proposición 9.15](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-maximo).** Se rechaza si $\max_j|z_j|>z_{\alpha/2}$, y $P(\max_j|z_j|\le z_{\alpha/2})=\prod_jP(|z_j|\le z_{\alpha/2})=(1-\alpha)^k$ por la independencia.
 
 ∎
 

@@ -33,7 +33,7 @@ $$
 
 y $E\,s^2=\operatorname{tr}\bigl((I-H)\Sigma\bigr)/(n-p)$. En general, $s^2(X^\top X)^{-1}$ no estima bien la [(8.1)](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#eq:glm08-sandwich).
 
-**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-consec).** $\hat\beta=\beta+(X^\top X)^{-1}X^\top\varepsilon$, de media $\beta$. Con $A=(X^\top X)^{-1}X^\top$, $\operatorname{Var}\hat\beta=A\Sigma A^\top$, que es la fórmula. Para $s^2$, $\text{SCE}=\varepsilon^\top(I-H)\varepsilon$ y $E\,\varepsilon^\top M\varepsilon=\operatorname{tr}(M\Sigma)$ para cualquier $M$ fija. $\blacksquare$
+**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-consec).** $\hat\beta=\beta+(X^\top X)^{-1}X^\top\varepsilon$, de media $\beta$. Con $A=(X^\top X)^{-1}X^\top$, $\operatorname{Var}\hat\beta=A\Sigma A^\top$, que es la fórmula. Para $s^2$, $\text{SCE}=\varepsilon^\top(I-H)\varepsilon$ y $E\,\varepsilon^\top M\varepsilon=\operatorname{tr}(M\Sigma)$ para cualquier $M$ fija.
 
 ∎
 
@@ -119,7 +119,7 @@ $$
 (\tilde X^\top\tilde X)^{-1}\tilde X^\top\tilde Y=(X^\top P^\top PX)^{-1}X^\top P^\top PY=(X^\top V^{-1}X)^{-1}X^\top V^{-1}Y,
 $$
 
-con varianza $\sigma^2(\tilde X^\top\tilde X)^{-1}=\sigma^2(X^\top V^{-1}X)^{-1}$. Falta ver que la clase de estimadores es la misma: un estimador es lineal en $Y$, $CY$, si y solo si es lineal en $\tilde Y$, $CY=(CP^{-1})\tilde Y$, y la condición de insesgadez, $CX=I$, no depende de cómo se escriba. Entonces el MELI entre los lineales en $\tilde Y$ es el MELI entre los lineales en $Y$. Por último, el $s^2$ del modelo transformado es insesgado ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), y $\|\tilde Y-\tilde X\hat\beta\|^2=(Y-X\hat\beta)^\top P^\top P(Y-X\hat\beta)$, que es el numerador de $s^2_{\text{MCG}}$. $\blacksquare$
+con varianza $\sigma^2(\tilde X^\top\tilde X)^{-1}=\sigma^2(X^\top V^{-1}X)^{-1}$. Falta ver que la clase de estimadores es la misma: un estimador es lineal en $Y$, $CY$, si y solo si es lineal en $\tilde Y$, $CY=(CP^{-1})\tilde Y$, y la condición de insesgadez, $CX=I$, no depende de cómo se escriba. Entonces el MELI entre los lineales en $\tilde Y$ es el MELI entre los lineales en $Y$. Por último, el $s^2$ del modelo transformado es insesgado ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), y $\|\tilde Y-\tilde X\hat\beta\|^2=(Y-X\hat\beta)^\top P^\top P(Y-X\hat\beta)$, que es el numerador de $s^2_{\text{MCG}}$.
 
 ∎
 
@@ -272,7 +272,7 @@ $$
 
 En particular, $d\approx2(1-r_1)$ y $0\le d\le4$ salvo el término de los bordes: $d$ cerca de 2 indica que no hay autocorrelación, cerca de 0, autocorrelación positiva, y cerca de 4, negativa.
 
-**Demostración · [Proposición 8.12](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-dw-r).** Al desarrollar el cuadrado, $\sum_{t=2}^n(e_t-e_{t-1})^2=\sum_{t=2}^ne_t^2+\sum_{t=1}^{n-1}e_t^2-2\sum_{t=2}^ne_te_{t-1}=\bigl(2\sum_{t=1}^ne_t^2-e_1^2-e_n^2\bigr)-2\sum_{t=2}^ne_te_{t-1}$. Al dividir por $\sum e_t^2$ queda la fórmula. $\blacksquare$
+**Demostración · [Proposición 8.12](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-dw-r).** Al desarrollar el cuadrado, $\sum_{t=2}^n(e_t-e_{t-1})^2=\sum_{t=2}^ne_t^2+\sum_{t=1}^{n-1}e_t^2-2\sum_{t=2}^ne_te_{t-1}=\bigl(2\sum_{t=1}^ne_t^2-e_1^2-e_n^2\bigr)-2\sum_{t=2}^ne_te_{t-1}$. Al dividir por $\sum e_t^2$ queda la fórmula.
 
 ∎
 

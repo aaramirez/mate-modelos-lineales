@@ -27,7 +27,7 @@ El **residuo** (*residual*) es $e=(I-H)Y$, la parte de $Y$ perpendicular a $\ope
 
 **Proposición 7.2** (momentos de los residuos). Si $E\varepsilon=0$ y $\operatorname{Cov}\varepsilon=\sigma^2I$, entonces $Ee=0$, $\operatorname{Cov}e=\sigma^2(I-H)$ y $\operatorname{Cov}(e,\hat Y)=0$. En particular, $\operatorname{Var}e_i=\sigma^2(1-h_{ii})$.
 
-**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-var-e).** Como $(I-H)X=0$, $e=(I-H)(X\beta+\varepsilon)=(I-H)\varepsilon$, de media cero. Con $I-H$ simétrica e idempotente ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)), $\operatorname{Cov}e=(I-H)\sigma^2I(I-H)^\top=\sigma^2(I-H)$. Además $\hat Y=HY$, y $\operatorname{Cov}(e,\hat Y)=(I-H)\sigma^2I\,H=\sigma^2(H-H^2)=0$. $\blacksquare$
+**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-var-e).** Como $(I-H)X=0$, $e=(I-H)(X\beta+\varepsilon)=(I-H)\varepsilon$, de media cero. Con $I-H$ simétrica e idempotente ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)), $\operatorname{Cov}e=(I-H)\sigma^2I(I-H)^\top=\sigma^2(I-H)$. Además $\hat Y=HY$, y $\operatorname{Cov}(e,\hat Y)=(I-H)\sigma^2I\,H=\sigma^2(H-H^2)=0$.
 
 ∎
 
@@ -47,7 +47,7 @@ Para calcular $s_{(i)}$ no hace falta reajustar el modelo $n$ veces. Todo sale d
 
 **Lema 7.4** (Sherman-Morrison). Si $A$ es invertible y $1-u^\top A^{-1}u\ne0$, entonces $(A-uu^\top)^{-1}=A^{-1}+\dfrac{A^{-1}uu^\top A^{-1}}{1-u^\top A^{-1}u}$.
 
-**Demostración · [Lema 7.4](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sm).** Con $c=u^\top A^{-1}u$, multiplica: $(A-uu^\top)\bigl(A^{-1}+\frac{A^{-1}uu^\top A^{-1}}{1-c}\bigr)=I+\frac{uu^\top A^{-1}}{1-c}-uu^\top A^{-1}-\frac{u\,c\,u^\top A^{-1}}{1-c}=I+uu^\top A^{-1}\,\frac{1-(1-c)-c}{1-c}=I$. $\blacksquare$
+**Demostración · [Lema 7.4](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sm).** Con $c=u^\top A^{-1}u$, multiplica: $(A-uu^\top)\bigl(A^{-1}+\frac{A^{-1}uu^\top A^{-1}}{1-c}\bigr)=I+\frac{uu^\top A^{-1}}{1-c}-uu^\top A^{-1}-\frac{u\,c\,u^\top A^{-1}}{1-c}=I+uu^\top A^{-1}\,\frac{1-(1-c)-c}{1-c}=I$.
 
 ∎
 
@@ -70,7 +70,7 @@ y como $-y_i(1-h_{ii})+\hat y_i-h_{ii}y_i=-(y_i-\hat y_i)=-e_i$, queda la primer
 Para la tercera, si $j\ne i$, $y_j-x_j^\top\hat\beta_{(i)}=e_j+h_{ji}e_i/(1-h_{ii})$. Al sumar los cuadrados sobre $j\ne i$ se usan dos hechos: $\sum_jh_{ji}e_j=(He)_i=0$, así que $\sum_{j\ne i}h_{ji}e_j=-h_{ii}e_i$; y $\sum_jh_{ji}^2=(H^2)_{ii}=h_{ii}$, así que $\sum_{j\ne i}h_{ji}^2=h_{ii}-h_{ii}^2$. Entonces
 
 $$
-\text{SCE}_{(i)}=(\text{SCE}-e_i^2)-\frac{2h_{ii}e_i^2}{1-h_{ii}}+\frac{e_i^2\,h_{ii}(1-h_{ii})}{(1-h_{ii})^2}=\text{SCE}-e_i^2\Bigl(1+\frac{h_{ii}}{1-h_{ii}}\Bigr)=\text{SCE}-\frac{e_i^2}{1-h_{ii}}.\qquad\blacksquare
+\text{SCE}_{(i)}=(\text{SCE}-e_i^2)-\frac{2h_{ii}e_i^2}{1-h_{ii}}+\frac{e_i^2\,h_{ii}(1-h_{ii})}{(1-h_{ii})^2}=\text{SCE}-e_i^2\Bigl(1+\frac{h_{ii}}{1-h_{ii}}\Bigr)=\text{SCE}-\frac{e_i^2}{1-h_{ii}}.
 $$
 
 ∎
@@ -85,7 +85,7 @@ $$
 \frac{(y_i-x_i^\top\hat\beta_{(i)})\sqrt{1-h_{ii}}/\sigma}{s_{(i)}/\sigma}\sim t_{n-p-1},
 $$
 
-y por la [Proposición 7.5](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sin-i) el numerador es $e_i/\sqrt{1-h_{ii}}$: el cociente es $t_i$. $\blacksquare$
+y por la [Proposición 7.5](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sin-i) el numerador es $e_i/\sqrt{1-h_{ii}}$: el cociente es $t_i$.
 
 ∎
 
@@ -113,7 +113,7 @@ Con varias variables, el gráfico contra una $x_j$ mezcla su efecto con el de la
 
 **Proposición 7.8** (la pendiente del gráfico de residuos parciales). Si el modelo tiene intercepto, la recta de mínimos cuadrados de $e+\hat\beta_jx_j$ contra $x_j$ tiene pendiente exactamente $\hat\beta_j$.
 
-**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-parcial).** La pendiente es $\sum(x_{ij}-\bar x_j)(e_i+\hat\beta_jx_{ij})\big/\sum(x_{ij}-\bar x_j)^2$. Como $x_j$ y $\mathbf 1$ están en $\operatorname{col}(X)$ y $e$ es perpendicular a ese espacio, $\sum(x_{ij}-\bar x_j)e_i=0$, y queda $\hat\beta_j\sum(x_{ij}-\bar x_j)x_{ij}/\sum(x_{ij}-\bar x_j)^2=\hat\beta_j$. $\blacksquare$
+**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-parcial).** La pendiente es $\sum(x_{ij}-\bar x_j)(e_i+\hat\beta_jx_{ij})\big/\sum(x_{ij}-\bar x_j)^2$. Como $x_j$ y $\mathbf 1$ están en $\operatorname{col}(X)$ y $e$ es perpendicular a ese espacio, $\sum(x_{ij}-\bar x_j)e_i=0$, y queda $\hat\beta_j\sum(x_{ij}-\bar x_j)x_{ij}/\sum(x_{ij}-\bar x_j)^2=\hat\beta_j$.
 
 ∎
 
@@ -147,7 +147,7 @@ $$
 \ell(\beta,\sigma^2,\lambda)=-\frac n2\log(2\pi\sigma^2)-\frac{\|y^{(\lambda)}-X\beta\|^2}{2\sigma^2}+(\lambda-1)\sum\log y_i.
 $$
 
-Con $\lambda$ fijo, el máximo en $\beta$ es el de mínimos cuadrados y el máximo en $\sigma^2$ es $\text{SCE}(\lambda)/n$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). Al sustituir, el segundo término vale $-n/2$, una constante. $\blacksquare$
+Con $\lambda$ fijo, el máximo en $\beta$ es el de mínimos cuadrados y el máximo en $\sigma^2$ es $\text{SCE}(\lambda)/n$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). Al sustituir, el segundo término vale $-n/2$, una constante.
 
 ∎
 
@@ -199,7 +199,7 @@ Un **atípico** (*outlier*) es una observación con un residuo inusual: su $y$ n
 
 (b) Sea $J=\frac1n\mathbf 1\mathbf 1^\top$, la proyección sobre $\mathbf 1\in\operatorname{col}(X)$. Entonces $HJ=JH=J$ y $H-J$ es simétrica e idempotente: $(H-J)^2=H-J-J+J=H-J$. Su diagonal es no negativa por (a), y $h_{ii}-1/n\ge0$.
 
-(c) Con $X=[\mathbf 1\;x]$, $\operatorname{col}(X)$ tiene la base ortogonal $\mathbf 1$ y $x-\bar x\mathbf 1$, y $H$ es la suma de las proyecciones sobre cada una: $H=J+(x-\bar x\mathbf 1)(x-\bar x\mathbf 1)^\top/S_{xx}$. Su elemento $(i,i)$ es la fórmula. $\blacksquare$
+(c) Con $X=[\mathbf 1\;x]$, $\operatorname{col}(X)$ tiene la base ortogonal $\mathbf 1$ y $x-\bar x\mathbf 1$, y $H$ es la suma de las proyecciones sobre cada una: $H=J+(x-\bar x\mathbf 1)(x-\bar x\mathbf 1)^\top/S_{xx}$. Su elemento $(i,i)$ es la fórmula.
 
 ∎
 
@@ -237,7 +237,7 @@ $$
 (\hat\beta-\hat\beta_{(i)})^\top X^\top X(\hat\beta-\hat\beta_{(i)})=\frac{e_i^2}{(1-h_{ii})^2}\,x_i^\top(X^\top X)^{-1}X^\top X(X^\top X)^{-1}x_i=\frac{e_i^2\,h_{ii}}{(1-h_{ii})^2}.
 $$
 
-Al dividir por $p\,s^2$ y usar $r_i^2=e_i^2/\bigl(s^2(1-h_{ii})\bigr)$ queda la fórmula. $\blacksquare$
+Al dividir por $p\,s^2$ y usar $r_i^2=e_i^2/\bigl(s^2(1-h_{ii})\bigr)$ queda la fórmula.
 
 ∎
 
@@ -373,7 +373,7 @@ La idea: lo que $X_2$ hace sobre $Y$ no desaparece; la parte de $X_2$ que se par
 
 **Demostración · [Teorema 7.19](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-omitida).** $E\,b_1=(X_1^\top X_1)^{-1}X_1^\top(X_1\beta_1+X_2\beta_2)=\beta_1+\Delta\beta_2$. La varianza es la de siempre, porque $b_1$ es lineal en $Y$ con $\operatorname{Cov}Y=\sigma^2I$. En el modelo completo, Frisch-Waugh-Lovell ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)) da $\hat\beta_1=(X_1^\top M_2X_1)^{-1}X_1^\top M_2Y$ con $M_2=I-H_2$, de varianza $\sigma^2(X_1^\top M_2X_1)^{-1}$. Como $X_1^\top X_1-X_1^\top M_2X_1=X_1^\top H_2X_1=(H_2X_1)^\top(H_2X_1)\succeq0$, y la inversión invierte el orden entre matrices definidas positivas, $(X_1^\top X_1)^{-1}\preceq(X_1^\top M_2X_1)^{-1}$.
 
-Para la SCE, $\text{SCE}_1=Y^\top(I-H_1)Y$ y $E\,Y^\top AY=\operatorname{tr}(A\operatorname{Cov}Y)+(EY)^\top A\,EY$. Con $A=I-H_1$, la traza da $\sigma^2(n-p_1)$, y como $(I-H_1)X_1=0$, el término de la media es $\beta_2^\top X_2^\top(I-H_1)X_2\beta_2\ge0$. $\blacksquare$
+Para la SCE, $\text{SCE}_1=Y^\top(I-H_1)Y$ y $E\,Y^\top AY=\operatorname{tr}(A\operatorname{Cov}Y)+(EY)^\top A\,EY$. Con $A=I-H_1$, la traza da $\sigma^2(n-p_1)$, y como $(I-H_1)X_1=0$, el término de la media es $\beta_2^\top X_2^\top(I-H_1)X_2\beta_2\ge0$.
 
 ∎
 

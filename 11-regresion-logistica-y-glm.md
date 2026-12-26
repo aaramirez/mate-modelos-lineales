@@ -37,7 +37,7 @@ Un riesgo de $0{,}5$ es una ventaja de 1 («uno a uno»); un riesgo de $0{,}2$, 
 
 **Proposición 11.4** (la razón de ventajas exagera el riesgo relativo). $\mathrm{OR}=\mathrm{RR}\cdot\dfrac{1-p_0}{1-p_1}$. En consecuencia, si $p_1<p_0$ entonces $\mathrm{OR}<\mathrm{RR}<1$; si $p_1>p_0$, $\mathrm{OR}>\mathrm{RR}>1$; y si $p_0,p_1\to0$ con $\mathrm{RR}$ fijo, $\mathrm{OR}\to\mathrm{RR}$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-or-rr).** La identidad es reordenar [(11.1)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-rr-or): $\mathrm{OR}=\frac{p_1}{p_0}\cdot\frac{1-p_0}{1-p_1}$. Si $p_1<p_0$, entonces $1-p_0<1-p_1$ y el factor $(1-p_0)/(1-p_1)$ es menor que 1, así que $\mathrm{OR}<\mathrm{RR}$, y $\mathrm{RR}<1$ por hipótesis. El caso $p_1>p_0$ es simétrico. Con $\mathrm{RR}$ fijo y $p_0\to0$, también $p_1=\mathrm{RR}\,p_0\to0$, y el factor tiende a $1/1=1$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-or-rr).** La identidad es reordenar [(11.1)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-rr-or): $\mathrm{OR}=\frac{p_1}{p_0}\cdot\frac{1-p_0}{1-p_1}$. Si $p_1<p_0$, entonces $1-p_0<1-p_1$ y el factor $(1-p_0)/(1-p_1)$ es menor que 1, así que $\mathrm{OR}<\mathrm{RR}$, y $\mathrm{RR}<1$ por hipótesis. El caso $p_1>p_0$ es simétrico. Con $\mathrm{RR}$ fijo y $p_0\to0$, también $p_1=\mathrm{RR}\,p_0\to0$, y el factor tiende a $1/1=1$.
 
 ∎
 
@@ -77,7 +77,7 @@ $$
 
 que nunca supera $|\beta_j|/4$ en valor absoluto.
 
-**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-interpretacion).** La ventaja es $p/(1-p)=e^{x^\top\beta}$. Al cambiar $x_j$ por $x_j+1$, el exponente sube $\beta_j$ y la ventaja queda multiplicada por $e^{\beta_j}$, sin importar el valor de las demás variables. Para la derivada, $\sigma'(\eta)=e^{-\eta}/(1+e^{-\eta})^2=\sigma(\eta)\bigl(1-\sigma(\eta)\bigr)$, y por la regla de la cadena $\partial p_i/\partial x_{ij}=\sigma'(\eta_i)\beta_j$. Como $p(1-p)\le\frac14$, con igualdad en $p=\frac12$, la cota sigue. $\blacksquare$
+**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-interpretacion).** La ventaja es $p/(1-p)=e^{x^\top\beta}$. Al cambiar $x_j$ por $x_j+1$, el exponente sube $\beta_j$ y la ventaja queda multiplicada por $e^{\beta_j}$, sin importar el valor de las demás variables. Para la derivada, $\sigma'(\eta)=e^{-\eta}/(1+e^{-\eta})^2=\sigma(\eta)\bigl(1-\sigma(\eta)\bigr)$, y por la regla de la cadena $\partial p_i/\partial x_{ij}=\sigma'(\eta_i)\beta_j$. Como $p(1-p)\le\frac14$, con igualdad en $p=\frac12$, la cota sigue.
 
 ∎
 
@@ -122,7 +122,7 @@ $$
 
 La matriz hessiana no depende de $y$, así que la información observada y la esperada coinciden. Si $X$ tiene rango $p$, $\ell$ es estrictamente cóncava y tiene a lo sumo un máximo.
 
-**Demostración · [Proposición 11.8](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-score).** Por [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik), $\partial\ell/\partial\eta_i=y_i-e^{\eta_i}/(1+e^{\eta_i})=y_i-p_i$, y $\partial\eta_i/\partial\beta=x_i$; por la regla de la cadena, $U(\beta)=\sum_i(y_i-p_i)x_i=X^\top(y-\mu)$. Derivando otra vez, $\partial p_i/\partial\beta^\top=p_i(1-p_i)x_i^\top$, así que $\nabla^2\ell=-\sum_ip_i(1-p_i)x_ix_i^\top=-X^\top WX$, que no contiene $y$. Para $v\ne0$, $v^\top X^\top WXv=\sum_ip_i(1-p_i)(x_i^\top v)^2\ge0$; como cada $p_i(1-p_i)>0$, la suma es cero solo si $Xv=0$, imposible con rango $p$. La hessiana es definida negativa en todo punto y $\ell$ es estrictamente cóncava; una función estrictamente cóncava no puede tener dos máximos, porque en el segmento que los une tomaría valores mayores. $\blacksquare$
+**Demostración · [Proposición 11.8](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-score).** Por [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik), $\partial\ell/\partial\eta_i=y_i-e^{\eta_i}/(1+e^{\eta_i})=y_i-p_i$, y $\partial\eta_i/\partial\beta=x_i$; por la regla de la cadena, $U(\beta)=\sum_i(y_i-p_i)x_i=X^\top(y-\mu)$. Derivando otra vez, $\partial p_i/\partial\beta^\top=p_i(1-p_i)x_i^\top$, así que $\nabla^2\ell=-\sum_ip_i(1-p_i)x_ix_i^\top=-X^\top WX$, que no contiene $y$. Para $v\ne0$, $v^\top X^\top WXv=\sum_ip_i(1-p_i)(x_i^\top v)^2\ge0$; como cada $p_i(1-p_i)>0$, la suma es cero solo si $Xv=0$, imposible con rango $p$. La hessiana es definida negativa en todo punto y $\ell$ es estrictamente cóncava; una función estrictamente cóncava no puede tener dos máximos, porque en el segmento que los une tomaría valores mayores.
 
 ∎
 
@@ -144,7 +144,7 @@ $$
 \beta^{(t+1)}=\beta^{(t)}+(X^\top W_tX)^{-1}X^\top(y-\mu^{(t)})=(X^\top W_tX)^{-1}\bigl[X^\top W_tX\beta^{(t)}+X^\top W_tW_t^{-1}(y-\mu^{(t)})\bigr],
 $$
 
-y como $X\beta^{(t)}=\eta^{(t)}$, el corchete es $X^\top W_t\bigl(\eta^{(t)}+W_t^{-1}(y-\mu^{(t)})\bigr)=X^\top W_tz^{(t)}$. La expresión $(X^\top WX)^{-1}X^\top Wz$ es el estimador de mínimos cuadrados ponderados del [cap. 8](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html), que minimiza $\sum_iw_i(z_i-x_i^\top\beta)^2$. El *scoring* de Fisher reemplaza $-\nabla^2\ell$ por su esperanza, que aquí es la misma matriz. $\blacksquare$
+y como $X\beta^{(t)}=\eta^{(t)}$, el corchete es $X^\top W_t\bigl(\eta^{(t)}+W_t^{-1}(y-\mu^{(t)})\bigr)=X^\top W_tz^{(t)}$. La expresión $(X^\top WX)^{-1}X^\top Wz$ es el estimador de mínimos cuadrados ponderados del [cap. 8](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html), que minimiza $\sum_iw_i(z_i-x_i^\top\beta)^2$. El *scoring* de Fisher reemplaza $-\nabla^2\ell$ por su esperanza, que aquí es la misma matriz.
 
 ∎
 
@@ -289,7 +289,7 @@ La Bernoulli: $p^y(1-p)^{1-y}=\exp\{y\log\frac p{1-p}+\log(1-p)\}$, con $\theta=
 
 **Proposición 11.14** (media y varianza en la familia exponencial). Si $Y$ tiene la densidad [(11.8)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-familia), entonces $E\,Y=b'(\theta)$ y $\operatorname{Var}Y=\phi\,b''(\theta)$.
 
-**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-momentos).** Se supone que se puede derivar bajo la integral (es así en el interior del espacio de parámetros de una familia exponencial). Derivar $\int f(y;\theta,\phi)\,dy=1$ respecto de $\theta$ da $\int\frac{y-b'(\theta)}{\phi}f\,dy=0$, es decir, $E\,Y=b'(\theta)$. Derivar otra vez da $\int\Bigl[-\frac{b''(\theta)}{\phi}+\frac{(y-b'(\theta))^2}{\phi^2}\Bigr]f\,dy=0$, es decir, $\operatorname{Var}Y=E(Y-b'(\theta))^2=\phi\,b''(\theta)$. Con masas en lugar de densidades, las integrales son sumas. $\blacksquare$
+**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-momentos).** Se supone que se puede derivar bajo la integral (es así en el interior del espacio de parámetros de una familia exponencial). Derivar $\int f(y;\theta,\phi)\,dy=1$ respecto de $\theta$ da $\int\frac{y-b'(\theta)}{\phi}f\,dy=0$, es decir, $E\,Y=b'(\theta)$. Derivar otra vez da $\int\Bigl[-\frac{b''(\theta)}{\phi}+\frac{(y-b'(\theta))^2}{\phi^2}\Bigr]f\,dy=0$, es decir, $\operatorname{Var}Y=E(Y-b'(\theta))^2=\phi\,b''(\theta)$. Con masas en lugar de densidades, las integrales son sumas.
 
 ∎
 
@@ -313,7 +313,7 @@ $$
 \frac{\partial\ell_i}{\partial\beta}=\frac{y_i-b'(\theta_i)}{\phi}\,\frac{d\theta_i}{d\mu_i}\,\frac{d\mu_i}{d\eta_i}\,x_i=\frac{y_i-\mu_i}{\phi\,V(\mu_i)\,g'(\mu_i)}\,x_i,
 $$
 
-porque $d\mu/d\theta=b''(\theta)=V(\mu)$ y $d\mu/d\eta=1/g'(\mu)$. Con $w_i$ de [(11.9)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-pesos), el *score* es $U=\frac1\phi X^\top W\bigl(\text{diag}\,g'(\mu_i)\bigr)(y-\mu)$. La información esperada es $\operatorname{Var}U$: como $\operatorname{Var}Y_i=\phi V(\mu_i)$ y las $Y_i$ son independientes, $\operatorname{Var}U=\frac1{\phi^2}\sum_i\frac{\phi V(\mu_i)}{V(\mu_i)^2g'(\mu_i)^2}x_ix_i^\top=\frac1\phi X^\top WX$. El paso de *scoring* $\beta+(\frac1\phi X^\top WX)^{-1}U$ es, igual que en la demostración del [Teorema 11.9](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls), $(X^\top WX)^{-1}X^\top Wz$, con $z=\eta+\operatorname{diag}(g'(\mu_i))(y-\mu)$; el $\phi$ se cancela. Con el enlace canónico, $\theta_i=\eta_i$ y $\partial\ell_i/\partial\beta=(y_i-\mu_i)x_i/\phi$; su derivada es $-V(\mu_i)x_ix_i^\top/\phi$, que no depende de $y_i$, así que la hessiana es menos la información esperada. $\blacksquare$
+porque $d\mu/d\theta=b''(\theta)=V(\mu)$ y $d\mu/d\eta=1/g'(\mu)$. Con $w_i$ de [(11.9)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-pesos), el *score* es $U=\frac1\phi X^\top W\bigl(\text{diag}\,g'(\mu_i)\bigr)(y-\mu)$. La información esperada es $\operatorname{Var}U$: como $\operatorname{Var}Y_i=\phi V(\mu_i)$ y las $Y_i$ son independientes, $\operatorname{Var}U=\frac1{\phi^2}\sum_i\frac{\phi V(\mu_i)}{V(\mu_i)^2g'(\mu_i)^2}x_ix_i^\top=\frac1\phi X^\top WX$. El paso de *scoring* $\beta+(\frac1\phi X^\top WX)^{-1}U$ es, igual que en la demostración del [Teorema 11.9](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls), $(X^\top WX)^{-1}X^\top Wz$, con $z=\eta+\operatorname{diag}(g'(\mu_i))(y-\mu)$; el $\phi$ se cancela. Con el enlace canónico, $\theta_i=\eta_i$ y $\partial\ell_i/\partial\beta=(y_i-\mu_i)x_i/\phi$; su derivada es $-V(\mu_i)x_ix_i^\top/\phi$, que no depende de $y_i$, así que la hessiana es menos la información esperada.
 
 ∎
 
@@ -341,7 +341,7 @@ donde $\ell_{\text{sat}}$ es la log-verosimilitud del modelo saturado ($\hat\mu_
 
 **Proposición 11.19** (tres devianzas). Para la normal con enlace identidad, $D=\sum(y_i-\hat\mu_i)^2=\text{SCE}$. Para la Poisson, $D=2\sum_i\bigl[y_i\log(y_i/\hat\mu_i)-(y_i-\hat\mu_i)\bigr]$, con $0\log0=0$. Para la Bernoulli, $D=-2\ell(\hat\beta)$.
 
-**Demostración · [Proposición 11.19](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-devianzas).** **Normal.** $\ell=-\frac1{2\sigma^2}\sum(y_i-\mu_i)^2+c$, con el mismo $c$ en los dos modelos; en el saturado la suma es cero, y $D=2\sigma^2\cdot\frac1{2\sigma^2}\sum(y_i-\hat\mu_i)^2$. **Poisson.** $\ell=\sum(y_i\log\mu_i-\mu_i-\log y_i!)$ y $\phi=1$; restando la del ajustado a la del saturado ($\mu_i=y_i$), los $\log y_i!$ se cancelan y queda $\sum[y_i\log y_i-y_i-y_i\log\hat\mu_i+\hat\mu_i]$. **Bernoulli.** En el saturado, cada término $y_i\log y_i+(1-y_i)\log(1-y_i)$ vale 0 con $y_i\in\{0,1\}$, así que $\ell_{\text{sat}}=0$. $\blacksquare$
+**Demostración · [Proposición 11.19](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-devianzas).** **Normal.** $\ell=-\frac1{2\sigma^2}\sum(y_i-\mu_i)^2+c$, con el mismo $c$ en los dos modelos; en el saturado la suma es cero, y $D=2\sigma^2\cdot\frac1{2\sigma^2}\sum(y_i-\hat\mu_i)^2$. **Poisson.** $\ell=\sum(y_i\log\mu_i-\mu_i-\log y_i!)$ y $\phi=1$; restando la del ajustado a la del saturado ($\mu_i=y_i$), los $\log y_i!$ se cancelan y queda $\sum[y_i\log y_i-y_i-y_i\log\hat\mu_i+\hat\mu_i]$. **Bernoulli.** En el saturado, cada término $y_i\log y_i+(1-y_i)\log(1-y_i)$ vale 0 con $y_i\in\{0,1\}$, así que $\ell_{\text{sat}}=0$.
 
 ∎
 
@@ -365,7 +365,7 @@ Con las visitas, $X^2/(n-p)=3025{,}5/997=3{,}03$. La sobredispersión no es una 
 
 **Proposición 11.21** (cuasi-verosimilitud). Si solo se supone $E\,Y_i=\mu_i(\beta)$ y $\operatorname{Var}Y_i=\phi V(\mu_i)$, las ecuaciones $X^\top W\operatorname{diag}(g'(\mu_i))(y-\mu)=0$ siguen teniendo esperanza cero en el $\beta$ verdadero, su solución $\hat\beta$ no depende de $\phi$, y su covarianza asintótica es $\phi\,(X^\top WX)^{-1}$: la de la Poisson multiplicada por $\phi$.
 
-**Demostración · [Proposición 11.21](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-cuasi).** Sea $\psi(\beta)=X^\top W\operatorname{diag}(g'(\mu_i))(y-\mu)$, la función de estimación. Su esperanza es cero porque $E(y-\mu)=0$, sin usar la distribución. Multiplicar por la constante $1/\phi$ no cambia sus raíces: $\hat\beta$ es el de la Poisson. Por la misma cuenta de la demostración del [Teorema 11.16](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls-general), que usa solo la varianza, $\operatorname{Var}\psi=\phi\,X^\top WX$, y la esperanza de menos su derivada es $X^\top WX$ (los términos con $y-\mu$ tienen esperanza cero). El desarrollo de Taylor $0=\psi(\hat\beta)\approx\psi(\beta)-X^\top WX(\hat\beta-\beta)$ da $\hat\beta-\beta\approx(X^\top WX)^{-1}\psi(\beta)$, de covarianza $(X^\top WX)^{-1}\phi X^\top WX(X^\top WX)^{-1}=\phi(X^\top WX)^{-1}$. $\blacksquare$
+**Demostración · [Proposición 11.21](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-cuasi).** Sea $\psi(\beta)=X^\top W\operatorname{diag}(g'(\mu_i))(y-\mu)$, la función de estimación. Su esperanza es cero porque $E(y-\mu)=0$, sin usar la distribución. Multiplicar por la constante $1/\phi$ no cambia sus raíces: $\hat\beta$ es el de la Poisson. Por la misma cuenta de la demostración del [Teorema 11.16](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls-general), que usa solo la varianza, $\operatorname{Var}\psi=\phi\,X^\top WX$, y la esperanza de menos su derivada es $X^\top WX$ (los términos con $y-\mu$ tienen esperanza cero). El desarrollo de Taylor $0=\psi(\hat\beta)\approx\psi(\beta)-X^\top WX(\hat\beta-\beta)$ da $\hat\beta-\beta\approx(X^\top WX)^{-1}\psi(\beta)$, de covarianza $(X^\top WX)^{-1}\phi X^\top WX(X^\top WX)^{-1}=\phi(X^\top WX)^{-1}$.
 
 ∎
 
@@ -387,7 +387,7 @@ La segunda manera de equivocarse está en la logística y es más sutil: los dat
 
 **Proposición 11.23** (con separación completa no hay EMV). Si los datos tienen separación completa con $b$, entonces $\ell(cb)\to0$ cuando $c\to\infty$, mientras que $\ell(\beta)<0$ para todo $\beta$. La log-verosimilitud no alcanza su supremo y el EMV no existe.
 
-**Demostración · [Proposición 11.23](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-sin-emv).** Cada término de [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik) es $\log p_i<0$ si $y_i=1$ o $\log(1-p_i)<0$ si $y_i=0$, porque $0<p_i<1$; así que $\ell(\beta)<0$ para todo $\beta$. Con $\beta=cb$, si $y_i=1$ entonces $\eta_i=c\,x_i^\top b\to+\infty$ y $\log p_i\to0$; si $y_i=0$, $\eta_i\to-\infty$ y $\log(1-p_i)\to0$. La suma finita tiende a 0, que es el supremo y no se alcanza. $\blacksquare$
+**Demostración · [Proposición 11.23](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-sin-emv).** Cada término de [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik) es $\log p_i<0$ si $y_i=1$ o $\log(1-p_i)<0$ si $y_i=0$, porque $0<p_i<1$; así que $\ell(\beta)<0$ para todo $\beta$. Con $\beta=cb$, si $y_i=1$ entonces $\eta_i=c\,x_i^\top b\to+\infty$ y $\log p_i\to0$; si $y_i=0$, $\eta_i\to-\infty$ y $\log(1-p_i)\to0$. La suma finita tiende a 0, que es el supremo y no se alcanza.
 
 ∎
 

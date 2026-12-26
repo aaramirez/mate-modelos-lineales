@@ -53,7 +53,7 @@ $$
 E\,\text{SCE}=E\operatorname{tr}\bigl((I-H)\varepsilon\varepsilon^\top\bigr)=\operatorname{tr}\bigl((I-H)\,E\varepsilon\varepsilon^\top\bigr)=\sigma^2\operatorname{tr}(I-H)=\sigma^2(n-p),
 $$
 
-porque $E\varepsilon\varepsilon^\top=\operatorname{Var}\varepsilon=\sigma^2I$ y $\operatorname{tr}H=p$. $\blacksquare$
+porque $E\varepsilon\varepsilon^\top=\operatorname{Var}\varepsilon=\sigma^2I$ y $\operatorname{tr}H=p$.
 
 ∎
 
@@ -101,7 +101,7 @@ $$
 \operatorname{Var}\tilde\beta=\sigma^2(X^\top X)^{-1}+\sigma^2DD^\top=\operatorname{Var}\hat\beta+\sigma^2DD^\top .\tag{4.2}
 $$
 
-Para todo $c$, $c^\top DD^\top c=\|D^\top c\|^2\ge0$: la diferencia es semidefinida positiva. Si $\operatorname{Var}(c^\top\tilde\beta)=\operatorname{Var}(c^\top\hat\beta)$ para todo $c$, entonces $D^\top c=0$ para todo $c$, luego $D=0$ y $\tilde\beta=\hat\beta$. $\blacksquare$
+Para todo $c$, $c^\top DD^\top c=\|D^\top c\|^2\ge0$: la diferencia es semidefinida positiva. Si $\operatorname{Var}(c^\top\tilde\beta)=\operatorname{Var}(c^\top\hat\beta)$ para todo $c$, entonces $D^\top c=0$ para todo $c$, luego $D=0$ y $\tilde\beta=\hat\beta$.
 
 ∎
 
@@ -169,7 +169,7 @@ $$
 
 **Paso 2.** Queda $g(\sigma^2)=\ell(\hat\beta,\sigma^2)=-\frac n2\log(2\pi\sigma^2)-\frac{\text{SCE}}{2\sigma^2}$. Su derivada es $g'(\sigma^2)=-\frac n{2\sigma^2}+\frac{\text{SCE}}{2\sigma^4}=\frac{\text{SCE}-n\sigma^2}{2\sigma^4}$, positiva para $\sigma^2<\text{SCE}/n$ y negativa después (si $\text{SCE}>0$, lo que ocurre con probabilidad 1 cuando $n>p$). Entonces $g$ tiene su máximo global en $\sigma^2=\text{SCE}/n$.
 
-**Paso 3.** Como $\ell(\beta,\sigma^2)\le\ell(\hat\beta,\sigma^2)\le\ell(\hat\beta,\text{SCE}/n)$ para todo $(\beta,\sigma^2)$, el par [(4.3)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-mv) es el máximo global, y al sustituir, $\hat\ell=-\frac n2\log(2\pi\,\text{SCE}/n)-\frac n2$. $\blacksquare$
+**Paso 3.** Como $\ell(\beta,\sigma^2)\le\ell(\hat\beta,\sigma^2)\le\ell(\hat\beta,\text{SCE}/n)$ para todo $(\beta,\sigma^2)$, el par [(4.3)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-mv) es el máximo global, y al sustituir, $\hat\ell=-\frac n2\log(2\pi\,\text{SCE}/n)-\frac n2$.
 
 ∎
 
@@ -213,7 +213,7 @@ $$
 
 que es por definición una $t_{n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)).
 
-(5) $X(\hat\beta-\beta)=HY-X\beta=H(Y-X\beta)=P_V\varepsilon$, así que $(\hat\beta-\beta)^\top X^\top X(\hat\beta-\beta)=\|P_V\varepsilon\|^2\sim\sigma^2\chi^2_p$ por la proyección de una normal isótropa ([cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html)), independiente de SCE. El cociente de las dos χ² divididas por sus grados de libertad es $F_{p,n-p}$. $\blacksquare$
+(5) $X(\hat\beta-\beta)=HY-X\beta=H(Y-X\beta)=P_V\varepsilon$, así que $(\hat\beta-\beta)^\top X^\top X(\hat\beta-\beta)=\|P_V\varepsilon\|^2\sim\sigma^2\chi^2_p$ por la proyección de una normal isótropa ([cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html)), independiente de SCE. El cociente de las dos χ² divididas por sus grados de libertad es $F_{p,n-p}$.
 
 ∎
 
@@ -227,7 +227,7 @@ Del punto 4 sale el intervalo de cada coeficiente, como en [Inferencia cap. 6](h
 
 **Corolario 4.11** (intervalo t de un coeficiente). En el modelo de Laplace-Gauss, $\hat\beta_j\pm t_{n-p;\alpha/2}\,s\sqrt{v_{jj}}$ es un intervalo de confianza exacto de nivel $1-\alpha$ para $\beta_j$. Más en general, $c^\top\hat\beta\pm t_{n-p;\alpha/2}\,s\sqrt{c^\top(X^\top X)^{-1}c}$ lo es para $c^\top\beta$.
 
-**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-ic).** $P\bigl(|T_j|\le t_{n-p;\alpha/2}\bigr)=1-\alpha$ por el [Teorema 4.10](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-leyes), y la desigualdad $|\hat\beta_j-\beta_j|\le t_{n-p;\alpha/2}\,s\sqrt{v_{jj}}$ es la misma. Para $c^\top\beta$, $c^\top\hat\beta\sim N(c^\top\beta,\sigma^2c^\top(X^\top X)^{-1}c)$ es función de $\hat\beta$, independiente de SCE, y el mismo argumento da una $t_{n-p}$. $\blacksquare$
+**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-ic).** $P\bigl(|T_j|\le t_{n-p;\alpha/2}\bigr)=1-\alpha$ por el [Teorema 4.10](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-leyes), y la desigualdad $|\hat\beta_j-\beta_j|\le t_{n-p;\alpha/2}\,s\sqrt{v_{jj}}$ es la misma. Para $c^\top\beta$, $c^\top\hat\beta\sim N(c^\top\beta,\sigma^2c^\top(X^\top X)^{-1}c)$ es función de $\hat\beta$, independiente de SCE, y el mismo argumento da una $t_{n-p}$.
 
 ∎
 
@@ -251,7 +251,7 @@ $$
 \frac{(\hat\beta_S-\beta_S)^\top V_{S}^{-1}(\hat\beta_S-\beta_S)/q}{s^2}\sim F_{q,n-p}.
 $$
 
-La probabilidad de que sea $\le F_{q,n-p;\alpha}$ es $1-\alpha$, y ese suceso es que $\beta_S$ esté en [(4.5)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-elipse). Como $V_{S}^{-1}$ es definida positiva, el conjunto es un elipsoide, con ejes en los vectores propios de $V_{S}$. $\blacksquare$
+La probabilidad de que sea $\le F_{q,n-p;\alpha}$ es $1-\alpha$, y ese suceso es que $\beta_S$ esté en [(4.5)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-elipse). Como $V_{S}^{-1}$ es definida positiva, el conjunto es un elipsoide, con ejes en los vectores propios de $V_{S}$.
 
 ∎
 

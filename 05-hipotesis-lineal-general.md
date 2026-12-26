@@ -98,7 +98,7 @@ $$
 Q(\hat\beta_0)=(C\hat\beta-d)^\top M^{-1}C(X^\top X)^{-1}X^\top X(X^\top X)^{-1}C^\top M^{-1}(C\hat\beta-d)=(C\hat\beta-d)^\top M^{-1}(C\hat\beta-d).
 $$
 
-**La distribución.** Por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\hat\beta\sim N_p(\beta,\sigma^2(X^\top X)^{-1})$, así que $C\hat\beta-d\sim N_q(C\beta-d,\sigma^2M)$; bajo $H_0$ su media es cero. Con $M^{-1/2}$ la raíz simétrica de $M^{-1}$, el vector $Z=M^{-1/2}(C\hat\beta-d)/\sigma$ es $N_q(0,I)$ y $(\text{SCE}_0-\text{SCE})/\sigma^2=\|Z\|^2\sim\chi^2_q$. También por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\text{SCE}/\sigma^2\sim\chi^2_{n-p}$ es independiente de $\hat\beta$, y por tanto de $Z$. El cociente de dos χ² independientes divididas por sus grados de libertad es $F_{q,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)); la $\sigma^2$ se cancela. $\blacksquare$
+**La distribución.** Por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\hat\beta\sim N_p(\beta,\sigma^2(X^\top X)^{-1})$, así que $C\hat\beta-d\sim N_q(C\beta-d,\sigma^2M)$; bajo $H_0$ su media es cero. Con $M^{-1/2}$ la raíz simétrica de $M^{-1}$, el vector $Z=M^{-1/2}(C\hat\beta-d)/\sigma$ es $N_q(0,I)$ y $(\text{SCE}_0-\text{SCE})/\sigma^2=\|Z\|^2\sim\chi^2_q$. También por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\text{SCE}/\sigma^2\sim\chi^2_{n-p}$ es independiente de $\hat\beta$, y por tanto de $Z$. El cociente de dos χ² independientes divididas por sus grados de libertad es $F_{q,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)); la $\sigma^2$ se cancela.
 
 ∎
 
@@ -240,7 +240,7 @@ $$
 \log\Lambda=-\frac n2\log\frac{\text{SCE}_0}{\text{SCE}},\qquad \frac{\text{SCE}_0}{\text{SCE}}=1+\frac{\text{SCE}_0-\text{SCE}}{\text{SCE}}=1+\frac{q}{n-p}F.
 $$
 
-Como $u\mapsto(1+u)^{-n/2}$ es decreciente, $\Lambda\le c$ equivale a $F\ge c'$ para un $c'$, y la ley exacta de $F$ bajo $H_0$ fija $c'=F_{q,n-p;\alpha}$. $\blacksquare$
+Como $u\mapsto(1+u)^{-n/2}$ es decreciente, $\Lambda\le c$ equivale a $F\ge c'$ para un $c'$, y la ley exacta de $F$ bajo $H_0$ fija $c'=F_{q,n-p;\alpha}$.
 
 ∎
 
@@ -303,7 +303,7 @@ La secuencial depende del orden; la parcial, no. La parcial de un término es su
 
 **Demostración · [Proposición 5.9](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html#glm05-secuenciales).** **Suma.** Cada $\text{SCE}(V_j)=\|Y-P_{V_j}Y\|^2$, y la suma telescópica da $\text{SCE}(V_0)-\text{SCE}(V_K)=\text{SCT}-\text{SCE}=\text{SCR}$. La segunda forma de la definición sale de Pitágoras: como $V_{j-1}\subset V_j$, $Y-P_{V_{j-1}}Y=(Y-P_{V_j}Y)+(P_{V_j}Y-P_{V_{j-1}}Y)$ con el primer sumando en $V_j^\perp$ y el segundo en $V_j$, perpendiculares.
 
-**Distribución.** Sea $W_j=V_j\ominus V_{j-1}$, de dimensión igual al número de columnas que $T_j$ agrega (las que no están ya en $V_{j-1}$). Los subespacios $V_0,W_1,\dots,W_K,V_K^\perp$ son perpendiculares dos a dos y suman $\mathbb R^n$, y $P_{V_j}-P_{V_{j-1}}=P_{W_j}$. Si $X\beta\in V_{j-1}$, para $i\ge j$ se tiene $P_{W_i}X\beta=0$, así que $P_{W_i}Y=P_{W_i}\varepsilon$, y también $P_{V_K^\perp}Y=P_{V_K^\perp}\varepsilon$. El teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), aplicado a la suma directa ortogonal, dice que $\|P_{W_j}\varepsilon\|^2,\dots,\|P_{W_K}\varepsilon\|^2,\|P_{V_K^\perp}\varepsilon\|^2$, divididas por $\sigma^2$, son χ² independientes con las dimensiones como grados de libertad. $\blacksquare$
+**Distribución.** Sea $W_j=V_j\ominus V_{j-1}$, de dimensión igual al número de columnas que $T_j$ agrega (las que no están ya en $V_{j-1}$). Los subespacios $V_0,W_1,\dots,W_K,V_K^\perp$ son perpendiculares dos a dos y suman $\mathbb R^n$, y $P_{V_j}-P_{V_{j-1}}=P_{W_j}$. Si $X\beta\in V_{j-1}$, para $i\ge j$ se tiene $P_{W_i}X\beta=0$, así que $P_{W_i}Y=P_{W_i}\varepsilon$, y también $P_{V_K^\perp}Y=P_{V_K^\perp}\varepsilon$. El teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), aplicado a la suma directa ortogonal, dice que $\|P_{W_j}\varepsilon\|^2,\dots,\|P_{W_K}\varepsilon\|^2,\|P_{V_K^\perp}\varepsilon\|^2$, divididas por $\sigma^2$, son χ² independientes con las dimensiones como grados de libertad.
 
 ∎
 
@@ -349,7 +349,7 @@ $$
 \frac{x_0^\top\hat\beta-x_0^\top\beta}{s\sqrt{h_0}}=\frac{(x_0^\top\hat\beta-x_0^\top\beta)/(\sigma\sqrt{h_0})}{\sqrt{\text{SCE}/(\sigma^2(n-p))}}\sim t_{n-p},
 $$
 
-y despejar da el primer intervalo. Para el segundo, $Y_0-x_0^\top\hat\beta=\varepsilon_0-(x_0^\top\hat\beta-x_0^\top\beta)$ es la diferencia de dos normales independientes de media cero (una depende de $\varepsilon_0$ y la otra de la muestra), así que $Y_0-x_0^\top\hat\beta\sim N(0,\sigma^2(1+h_0))$; además es independiente de SCE, porque $\varepsilon_0$ lo es y $\hat\beta$ también. El mismo cociente con $\sqrt{1+h_0}$ es $t_{n-p}$. $\blacksquare$
+y despejar da el primer intervalo. Para el segundo, $Y_0-x_0^\top\hat\beta=\varepsilon_0-(x_0^\top\hat\beta-x_0^\top\beta)$ es la diferencia de dos normales independientes de media cero (una depende de $\varepsilon_0$ y la otra de la muestra), así que $Y_0-x_0^\top\hat\beta\sim N(0,\sigma^2(1+h_0))$; además es independiente de SCE, porque $\varepsilon_0$ lo es y $\hat\beta$ también. El mismo cociente con $\sqrt{1+h_0}$ es $t_{n-p}$.
 
 ∎
 

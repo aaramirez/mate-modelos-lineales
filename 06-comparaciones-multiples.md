@@ -97,7 +97,7 @@ $$
 P(V\ge1)=P\Bigl(\bigcup_{i\in\mathcal I_0}A_i\Bigr)\le\sum_{i\in\mathcal I_0}P(A_i)\le m_0\frac\alpha m\le\alpha.
 $$
 
-Para los intervalos, el suceso «algún intervalo no cubre» es la unión de los $m$ sucesos «$I_i$ no cubre», de probabilidad $\alpha/m$ cada uno, y la misma desigualdad lo acota por $\alpha$. $\blacksquare$
+Para los intervalos, el suceso «algún intervalo no cubre» es la unión de los $m$ sucesos «$I_i$ no cubre», de probabilidad $\alpha/m$ cada uno, y la misma desigualdad lo acota por $\alpha$.
 
 ∎
 
@@ -135,7 +135,7 @@ $$
 \frac{(\bar Y_a-\bar Y_b)-(\mu_a-\mu_b)}{s/\sqrt r}=\frac{Z_a-Z_b}{\sqrt{U/\nu}}.
 $$
 
-Todos los intervalos cubren si y solo si $|Z_a-Z_b|\le q\sqrt{U/\nu}$ para todo par, y el máximo de $|Z_a-Z_b|$ sobre los pares es $\max Z_i-\min Z_i$. Entonces la cobertura simultánea es $P(Q\le q_{k,\nu;\alpha})=1-\alpha$. $\blacksquare$
+Todos los intervalos cubren si y solo si $|Z_a-Z_b|\le q\sqrt{U/\nu}$ para todo par, y el máximo de $|Z_a-Z_b|$ sobre los pares es $\max Z_i-\min Z_i$. Entonces la cobertura simultánea es $P(Q\le q_{k,\nu;\alpha})=1-\alpha$.
 
 ∎
 
@@ -165,7 +165,7 @@ $$
 
 y el supremo se alcanza en $a=M^{-1}v$.
 
-**Demostración · [Lema 6.11](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#glm06-cs).** Sea $M^{1/2}$ la raíz simétrica de $M$, invertible. Con $b=M^{1/2}a$, $a^\top v=b^\top M^{-1/2}v$ y $a^\top Ma=\|b\|^2$. Por Cauchy-Schwarz, $(b^\top M^{-1/2}v)^2\le\|b\|^2\,\|M^{-1/2}v\|^2=\|b\|^2\,v^\top M^{-1}v$, con igualdad si $b$ es múltiplo de $M^{-1/2}v$, es decir, $a$ múltiplo de $M^{-1}v$. $\blacksquare$
+**Demostración · [Lema 6.11](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#glm06-cs).** Sea $M^{1/2}$ la raíz simétrica de $M$, invertible. Con $b=M^{1/2}a$, $a^\top v=b^\top M^{-1/2}v$ y $a^\top Ma=\|b\|^2$. Por Cauchy-Schwarz, $(b^\top M^{-1/2}v)^2\le\|b\|^2\,\|M^{-1/2}v\|^2=\|b\|^2\,v^\top M^{-1}v$, con igualdad si $b$ es múltiplo de $M^{-1/2}v$, es decir, $a$ múltiplo de $M^{-1}v$.
 
 ∎
 
@@ -187,7 +187,7 @@ $$
 
 tiene probabilidad $1-\alpha$; es la región elíptica del [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html). Por el [Lema 6.11](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#glm06-cs) con $v=\hat\psi-\psi$, el lado izquierdo es $\sup_{a\neq0}(a^\top(\hat\psi-\psi))^2/(a^\top Ma)$. Entonces $E$ ocurre si y solo si, para todo $a\neq0$, $(a^\top\hat\psi-a^\top\psi)^2\le q\,s^2F_{q,n-p;\alpha}\,a^\top Ma$, que es [(6.3)](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#eq:glm06-scheffe) (para $a=0$ es trivial). Eso prueba la primera parte.
 
-Para los grupos, $\psi=(\mu_1-\mu_k,\dots,\mu_{k-1}-\mu_k)$, de dimensión $q=k-1$. Todo contraste $\sum c_i\mu_i$ con $\sum c_i=0$ se escribe $\sum_{i<k}c_i(\mu_i-\mu_k)$, porque $c_k=-\sum_{i<k}c_i$, es decir, $a^\top\psi$ con $a=(c_1,\dots,c_{k-1})$; y al revés, cada $a$ da un contraste. Además $a^\top Ma\,\sigma^2=\operatorname{Var}(a^\top\hat\psi)=\operatorname{Var}(\sum c_i\bar Y_i)=\sigma^2\sum c_i^2/n_i$. $\blacksquare$
+Para los grupos, $\psi=(\mu_1-\mu_k,\dots,\mu_{k-1}-\mu_k)$, de dimensión $q=k-1$. Todo contraste $\sum c_i\mu_i$ con $\sum c_i=0$ se escribe $\sum_{i<k}c_i(\mu_i-\mu_k)$, porque $c_k=-\sum_{i<k}c_i$, es decir, $a^\top\psi$ con $a=(c_1,\dots,c_{k-1})$; y al revés, cada $a$ da un contraste. Además $a^\top Ma\,\sigma^2=\operatorname{Var}(a^\top\hat\psi)=\operatorname{Var}(\sum c_i\bar Y_i)=\sigma^2\sum c_i^2/n_i$.
 
 ∎
 
@@ -229,7 +229,7 @@ $$
 \text{FDR}=\sum_{i\in\mathcal I_0}\sum_{k=1}^m\frac1k\,P\bigl(p_i\le\tfrac{kq}m,\ R=k\bigr)=\sum_{i\in\mathcal I_0}\sum_{k=1}^m\frac1k\,P\bigl(p_i\le\tfrac{kq}m,\ R^{(i)}=k\bigr).
 $$
 
-Por la independencia y la uniformidad de $p_i$, cada término es $\frac1k\cdot\frac{kq}m\,P(R^{(i)}=k)=\frac qm P(R^{(i)}=k)$. Como $R^{(i)}\ge1$ siempre (con $p_i=0$ esa hipótesis se rechaza), $\sum_kP(R^{(i)}=k)=1$ y cada nula cierta aporta $q/m$. Sumando sobre las $m_0$ nulas ciertas, $\text{FDR}=m_0q/m$. $\blacksquare$
+Por la independencia y la uniformidad de $p_i$, cada término es $\frac1k\cdot\frac{kq}m\,P(R^{(i)}=k)=\frac qm P(R^{(i)}=k)$. Como $R^{(i)}\ge1$ siempre (con $p_i=0$ esa hipótesis se rechaza), $\sum_kP(R^{(i)}=k)=1$ y cada nula cierta aporta $q/m$. Sumando sobre las $m_0$ nulas ciertas, $\text{FDR}=m_0q/m$.
 
 ∎
 

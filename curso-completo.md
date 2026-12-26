@@ -455,7 +455,7 @@ $$
 Q(a,b)=\text{SCE}+n\,c^2+S_{xx}\,(b-\hat\beta_1)^2,\tag{1.4}
 $$
 
-que es mayor que SCE salvo si $c=0$ y $b=\hat\beta_1$, es decir, salvo en $(\hat\beta_0,\hat\beta_1)$. $\blacksquare$
+que es mayor que SCE salvo si $c=0$ y $b=\hat\beta_1$, es decir, salvo en $(\hat\beta_0,\hat\beta_1)$.
 
 ∎
 
@@ -501,7 +501,7 @@ $$
 
 En unidades estándar, la recta tiene pendiente $r$.
 
-**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-pendiente-r).** $s_x=\sqrt{S_{xx}/(n-1)}$ y $s_y=\sqrt{S_{yy}/(n-1)}$, así que $r\,s_y/s_x=\dfrac{S_{xy}}{\sqrt{S_{xx}S_{yy}}}\sqrt{\dfrac{S_{yy}}{S_{xx}}}=\dfrac{S_{xy}}{S_{xx}}=\hat\beta_1$. La segunda fórmula es $\hat y=\bar y+\hat\beta_1(x-\bar x)$ dividida por $s_y$. $\blacksquare$
+**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-pendiente-r).** $s_x=\sqrt{S_{xx}/(n-1)}$ y $s_y=\sqrt{S_{yy}/(n-1)}$, así que $r\,s_y/s_x=\dfrac{S_{xy}}{\sqrt{S_{xx}S_{yy}}}\sqrt{\dfrac{S_{yy}}{S_{xx}}}=\dfrac{S_{xy}}{S_{xx}}=\hat\beta_1$. La segunda fórmula es $\hat y=\bar y+\hat\beta_1(x-\bar x)$ dividida por $s_y$.
 
 ∎
 
@@ -517,7 +517,7 @@ $$
 \text{SCT}=\text{SCR}+\text{SCE},\qquad R^2=\frac{\text{SCR}}{\text{SCT}}=1-\frac{\text{SCE}}{\text{SCT}}=r^2 .\tag{1.6}
 $$
 
-**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp).** $y_i-\bar y=(\hat y_i-\bar y)+e_i$. Al elevar y sumar, el término cruzado es $2\sum(\hat y_i-\bar y)e_i=2\hat\beta_1\sum(x_i-\bar x)e_i=2\hat\beta_1\bigl(\sum x_ie_i-\bar x\sum e_i\bigr)=0$ por las ecuaciones normales. Además $\hat y_i-\bar y=\hat\beta_1(x_i-\bar x)$, así que $\text{SCR}=\hat\beta_1^2S_{xx}=S_{xy}^2/S_{xx}$ y $\text{SCR}/\text{SCT}=S_{xy}^2/(S_{xx}S_{yy})=r^2$. $\blacksquare$
+**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp).** $y_i-\bar y=(\hat y_i-\bar y)+e_i$. Al elevar y sumar, el término cruzado es $2\sum(\hat y_i-\bar y)e_i=2\hat\beta_1\sum(x_i-\bar x)e_i=2\hat\beta_1\bigl(\sum x_ie_i-\bar x\sum e_i\bigr)=0$ por las ecuaciones normales. Además $\hat y_i-\bar y=\hat\beta_1(x_i-\bar x)$, así que $\text{SCR}=\hat\beta_1^2S_{xx}=S_{xy}^2/S_{xx}$ y $\text{SCR}/\text{SCT}=S_{xy}^2/(S_{xx}S_{yy})=r^2$.
 
 ∎
 
@@ -535,7 +535,7 @@ $$
 \operatorname{Var}\hat\beta_1=\frac{\sigma^2}{S_{xx}},\qquad \operatorname{Var}\hat\beta_0=\sigma^2\Bigl(\frac1n+\frac{\bar x^2}{S_{xx}}\Bigr),\qquad \operatorname{Cov}(\hat\beta_0,\hat\beta_1)=-\frac{\bar x\,\sigma^2}{S_{xx}}.\tag{1.7}
 $$
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos).** Como $\sum(x_i-\bar x)\bar Y=0$, $\hat\beta_1=\sum c_iY_i$ con $c_i=(x_i-\bar x)/S_{xx}$, y los pesos cumplen $\sum c_i=0$, $\sum c_ix_i=1$ y $\sum c_i^2=1/S_{xx}$. Entonces $E\hat\beta_1=\sum c_i(\beta_0+\beta_1x_i)=\beta_1$ y, por la falta de correlación de los errores, $\operatorname{Var}\hat\beta_1=\sigma^2\sum c_i^2=\sigma^2/S_{xx}$. También $\operatorname{Cov}(\bar Y,\hat\beta_1)=\sigma^2\sum\frac1nc_i=0$. Luego $E\hat\beta_0=E\bar Y-\bar xE\hat\beta_1=\beta_0+\beta_1\bar x-\bar x\beta_1=\beta_0$, $\operatorname{Var}\hat\beta_0=\operatorname{Var}\bar Y+\bar x^2\operatorname{Var}\hat\beta_1=\sigma^2/n+\bar x^2\sigma^2/S_{xx}$ y $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Cov}(\bar Y,\hat\beta_1)-\bar x\operatorname{Var}\hat\beta_1=-\bar x\sigma^2/S_{xx}$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos).** Como $\sum(x_i-\bar x)\bar Y=0$, $\hat\beta_1=\sum c_iY_i$ con $c_i=(x_i-\bar x)/S_{xx}$, y los pesos cumplen $\sum c_i=0$, $\sum c_ix_i=1$ y $\sum c_i^2=1/S_{xx}$. Entonces $E\hat\beta_1=\sum c_i(\beta_0+\beta_1x_i)=\beta_1$ y, por la falta de correlación de los errores, $\operatorname{Var}\hat\beta_1=\sigma^2\sum c_i^2=\sigma^2/S_{xx}$. También $\operatorname{Cov}(\bar Y,\hat\beta_1)=\sigma^2\sum\frac1nc_i=0$. Luego $E\hat\beta_0=E\bar Y-\bar xE\hat\beta_1=\beta_0+\beta_1\bar x-\bar x\beta_1=\beta_0$, $\operatorname{Var}\hat\beta_0=\operatorname{Var}\bar Y+\bar x^2\operatorname{Var}\hat\beta_1=\sigma^2/n+\bar x^2\sigma^2/S_{xx}$ y $\operatorname{Cov}(\hat\beta_0,\hat\beta_1)=\operatorname{Cov}(\bar Y,\hat\beta_1)-\bar x\operatorname{Var}\hat\beta_1=-\bar x\sigma^2/S_{xx}$.
 
 ∎
 
@@ -543,7 +543,7 @@ La varianza de la pendiente baja con $S_{xx}$: áreas muy dispersas fijan mejor 
 
 **Teorema 1.9** (la varianza residual es insesgada). Bajo [(1.2)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-modelo), $E\,\text{SCE}=(n-2)\sigma^2$; por lo tanto $s^2=\text{SCE}/(n-2)$ es un estimador insesgado de $\sigma^2$.
 
-**Demostración · [Teorema 1.9](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-sce).** Por [(1.6)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-sct) y la demostración de [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp), $\text{SCE}=S_{YY}-\hat\beta_1^2S_{xx}$. Para el primer término, $Y_i-\bar Y=\beta_1(x_i-\bar x)+(\varepsilon_i-\bar\varepsilon)$, así que $E\,S_{YY}=\beta_1^2S_{xx}+E\sum(\varepsilon_i-\bar\varepsilon)^2=\beta_1^2S_{xx}+(n-1)\sigma^2$ (el término cruzado tiene media 0 y $\sum(\varepsilon_i-\bar\varepsilon)^2$ tiene media $(n-1)\sigma^2$, como la varianza muestral). Para el segundo, $E\hat\beta_1^2=\operatorname{Var}\hat\beta_1+\beta_1^2=\sigma^2/S_{xx}+\beta_1^2$. Restando, $E\,\text{SCE}=(n-1)\sigma^2-\sigma^2=(n-2)\sigma^2$. $\blacksquare$
+**Demostración · [Teorema 1.9](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-sce).** Por [(1.6)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-sct) y la demostración de [Proposición 1.7](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-descomp), $\text{SCE}=S_{YY}-\hat\beta_1^2S_{xx}$. Para el primer término, $Y_i-\bar Y=\beta_1(x_i-\bar x)+(\varepsilon_i-\bar\varepsilon)$, así que $E\,S_{YY}=\beta_1^2S_{xx}+E\sum(\varepsilon_i-\bar\varepsilon)^2=\beta_1^2S_{xx}+(n-1)\sigma^2$ (el término cruzado tiene media 0 y $\sum(\varepsilon_i-\bar\varepsilon)^2$ tiene media $(n-1)\sigma^2$, como la varianza muestral). Para el segundo, $E\hat\beta_1^2=\operatorname{Var}\hat\beta_1+\beta_1^2=\sigma^2/S_{xx}+\beta_1^2$. Restando, $E\,\text{SCE}=(n-1)\sigma^2-\sigma^2=(n-2)\sigma^2$.
 
 ∎
 
@@ -747,7 +747,7 @@ $$
 
 Con errores normales, $\hat Y_0\pm t_{n-2;\alpha/2}\,s\sqrt{1/n+(x_0-\bar x)^2/S_{xx}}$ es un intervalo de confianza para la media en $x_0$, y $\hat Y_0\pm t_{n-2;\alpha/2}\,s\sqrt{1+1/n+(x_0-\bar x)^2/S_{xx}}$ es un **intervalo de predicción** (*prediction interval*) para $Y_0$.
 
-**Demostración · [Proposición 1.12](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-bandas).** $\hat Y_0=\bar Y+\hat\beta_1(x_0-\bar x)$, y en la demostración de [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos) se vio que $\operatorname{Cov}(\bar Y,\hat\beta_1)=0$; luego $\operatorname{Var}\hat Y_0=\sigma^2/n+(x_0-\bar x)^2\sigma^2/S_{xx}$. Como $Y_0$ es independiente de $\hat Y_0$, $\operatorname{Var}(Y_0-\hat Y_0)=\sigma^2+\operatorname{Var}\hat Y_0$. Para los intervalos: $\hat Y_0-E\hat Y_0$ y $Y_0-\hat Y_0$ son normales de media 0 (combinaciones lineales de normales independientes) e independientes de SCE, porque $\hat Y_0$ es función de $(\hat\beta_0,\hat\beta_1)$ y $\varepsilon_0$ es independiente de todo; divididas por su desviación estimada con $s$ son $t_{n-2}$ por [Teorema 1.10](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-t). $\blacksquare$
+**Demostración · [Proposición 1.12](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-bandas).** $\hat Y_0=\bar Y+\hat\beta_1(x_0-\bar x)$, y en la demostración de [Proposición 1.8](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-momentos) se vio que $\operatorname{Cov}(\bar Y,\hat\beta_1)=0$; luego $\operatorname{Var}\hat Y_0=\sigma^2/n+(x_0-\bar x)^2\sigma^2/S_{xx}$. Como $Y_0$ es independiente de $\hat Y_0$, $\operatorname{Var}(Y_0-\hat Y_0)=\sigma^2+\operatorname{Var}\hat Y_0$. Para los intervalos: $\hat Y_0-E\hat Y_0$ y $Y_0-\hat Y_0$ son normales de media 0 (combinaciones lineales de normales independientes) e independientes de SCE, porque $\hat Y_0$ es función de $(\hat\beta_0,\hat\beta_1)$ y $\varepsilon_0$ es independiente de todo; divididas por su desviación estimada con $s$ son $t_{n-2}$ por [Teorema 1.10](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-t).
 
 ∎
 
@@ -799,7 +799,7 @@ cumple $\sqrt n\,(z-\operatorname{atanh}\rho)\xrightarrow{d}N(0,1)$: su varianza
 
 La primera parte se enuncia: es el teorema central del límite aplicado a las medias de $X_iY_i$, $X_i^2$, $Y_i^2$ y el método delta ([Probabilidades avanzadas, cap. 8](https://aaramirez.github.io/mate-probabilidades-avanzadas/08-teorema-central-del-limite.html)); la cuenta del cuarto momento de la normal bivariada da $(1-\rho^2)^2$. La segunda parte es la búsqueda de una transformación que **estabilice la varianza** (*variance-stabilizing transformation*), y se demuestra.
 
-**Demostración · [Teorema 1.14](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-fisher).** Por el método delta, si $\sqrt n(r-\rho)\xrightarrow{d}N(0,v(\rho))$ y $g$ es derivable en $\rho$, entonces $\sqrt n\bigl(g(r)-g(\rho)\bigr)\xrightarrow{d}N\bigl(0,g'(\rho)^2v(\rho)\bigr)$. Para que la varianza límite sea 1 para todo $\rho$ hace falta $g'(\rho)=1/\sqrt{v(\rho)}=1/(1-\rho^2)$. Integrando con $g(0)=0$, por fracciones simples $\frac1{1-\rho^2}=\frac12\bigl(\frac1{1+\rho}+\frac1{1-\rho}\bigr)$, sale $g(\rho)=\frac12\log\frac{1+\rho}{1-\rho}=\operatorname{atanh}\rho$. $\blacksquare$
+**Demostración · [Teorema 1.14](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-fisher).** Por el método delta, si $\sqrt n(r-\rho)\xrightarrow{d}N(0,v(\rho))$ y $g$ es derivable en $\rho$, entonces $\sqrt n\bigl(g(r)-g(\rho)\bigr)\xrightarrow{d}N\bigl(0,g'(\rho)^2v(\rho)\bigr)$. Para que la varianza límite sea 1 para todo $\rho$ hace falta $g'(\rho)=1/\sqrt{v(\rho)}=1/(1-\rho^2)$. Integrando con $g(0)=0$, por fracciones simples $\frac1{1-\rho^2}=\frac12\bigl(\frac1{1+\rho}+\frac1{1-\rho}\bigr)$, sale $g(\rho)=\frac12\log\frac{1+\rho}{1-\rho}=\operatorname{atanh}\rho$.
 
 ∎
 
@@ -835,7 +835,7 @@ $$
 
 con $\sum_ih_{ii}=2$.
 
-**Demostración · [Proposición 1.16](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-residuos).** Las dos primeras son las ecuaciones normales, y la tercera sale de ellas porque $\hat y_i=\hat\beta_0+\hat\beta_1x_i$. Para la varianza, $e_i=Y_i-\hat Y_i$ con $\hat Y_i=\bar Y+\hat\beta_1(x_i-\bar x)=\sum_j\bigl(\frac1n+(x_i-\bar x)c_j\bigr)Y_j$, de modo que $\operatorname{Cov}(Y_i,\hat Y_i)=\sigma^2\bigl(\frac1n+(x_i-\bar x)c_i\bigr)=\sigma^2h_{ii}$ y $\operatorname{Var}\hat Y_i=\sigma^2h_{ii}$ por [(1.9)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-bandas) con $x_0=x_i$. Entonces $\operatorname{Var}e_i=\sigma^2-2\sigma^2h_{ii}+\sigma^2h_{ii}=\sigma^2(1-h_{ii})$, y $Ee_i=E Y_i-E\hat Y_i=0$ porque $\hat Y_i$ es insesgado. Por último, $\sum h_{ii}=1+S_{xx}/S_{xx}=2$. $\blacksquare$
+**Demostración · [Proposición 1.16](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#glm01-residuos).** Las dos primeras son las ecuaciones normales, y la tercera sale de ellas porque $\hat y_i=\hat\beta_0+\hat\beta_1x_i$. Para la varianza, $e_i=Y_i-\hat Y_i$ con $\hat Y_i=\bar Y+\hat\beta_1(x_i-\bar x)=\sum_j\bigl(\frac1n+(x_i-\bar x)c_j\bigr)Y_j$, de modo que $\operatorname{Cov}(Y_i,\hat Y_i)=\sigma^2\bigl(\frac1n+(x_i-\bar x)c_i\bigr)=\sigma^2h_{ii}$ y $\operatorname{Var}\hat Y_i=\sigma^2h_{ii}$ por [(1.9)](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-simple.html#eq:glm01-bandas) con $x_0=x_i$. Entonces $\operatorname{Var}e_i=\sigma^2-2\sigma^2h_{ii}+\sigma^2h_{ii}=\sigma^2(1-h_{ii})$, y $Ee_i=E Y_i-E\hat Y_i=0$ porque $\hat Y_i$ es insesgado. Por último, $\sum h_{ii}=1+S_{xx}/S_{xx}=2$.
 
 ∎
 
@@ -1040,7 +1040,7 @@ $$
 
 con igualdad si y solo si $X(\hat\beta-b)=0$, es decir, $b=\hat\beta$ por el rango.
 
-**Proyección.** $\hat y=X\hat\beta\in\operatorname{col}(X)$, y $X^\top e=0$ dice que $e$ es ortogonal a cada columna de $X$, luego a todo $\operatorname{col}(X)$. Un punto del subespacio cuyo residuo es ortogonal al subespacio es, por definición, la proyección ortogonal. $\blacksquare$
+**Proyección.** $\hat y=X\hat\beta\in\operatorname{col}(X)$, y $X^\top e=0$ dice que $e$ es ortogonal a cada columna de $X$, luego a todo $\operatorname{col}(X)$. Un punto del subespacio cuyo residuo es ortogonal al subespacio es, por definición, la proyección ortogonal.
 
 ∎
 
@@ -1062,7 +1062,7 @@ Sustituyendo [(2.2)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo
 
 **Proposición 2.7** (propiedades de H). $H$ es simétrica e idempotente ($H^2=H$), cumple $HX=X$, tiene traza y rango $p$, y $0\le h_{ii}\le1$. La matriz $I-H$ también es simétrica e idempotente, con traza $n-p$, y $H(I-H)=0$.
 
-**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-h-prop).** $H^\top=X\bigl((X^\top X)^{-1}\bigr)^\top X^\top=H$, porque $X^\top X$ es simétrica y su inversa también. $H^2=X(X^\top X)^{-1}X^\top X(X^\top X)^{-1}X^\top=X(X^\top X)^{-1}X^\top=H$, y $HX=X(X^\top X)^{-1}X^\top X=X$. Por la propiedad cíclica de la traza, $\operatorname{tr}H=\operatorname{tr}\bigl((X^\top X)^{-1}X^\top X\bigr)=\operatorname{tr}I_p=p$. Una matriz idempotente tiene valores propios 0 o 1 (si $Hv=\lambda v$, entonces $\lambda v=H^2v=\lambda^2v$), y la simétrica se diagonaliza, así que su rango es el número de unos, que es su traza: $p$. Por simetría e idempotencia, $h_{ii}=(H^2)_{ii}=\sum_jh_{ij}^2\ge h_{ii}^2$, de donde $0\le h_{ii}\le1$. Para $I-H$: $(I-H)^2=I-2H+H^2=I-H$, su traza es $n-p$ y $H(I-H)=H-H^2=0$. $\blacksquare$
+**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-h-prop).** $H^\top=X\bigl((X^\top X)^{-1}\bigr)^\top X^\top=H$, porque $X^\top X$ es simétrica y su inversa también. $H^2=X(X^\top X)^{-1}X^\top X(X^\top X)^{-1}X^\top=X(X^\top X)^{-1}X^\top=H$, y $HX=X(X^\top X)^{-1}X^\top X=X$. Por la propiedad cíclica de la traza, $\operatorname{tr}H=\operatorname{tr}\bigl((X^\top X)^{-1}X^\top X\bigr)=\operatorname{tr}I_p=p$. Una matriz idempotente tiene valores propios 0 o 1 (si $Hv=\lambda v$, entonces $\lambda v=H^2v=\lambda^2v$), y la simétrica se diagonaliza, así que su rango es el número de unos, que es su traza: $p$. Por simetría e idempotencia, $h_{ii}=(H^2)_{ii}=\sum_jh_{ij}^2\ge h_{ii}^2$, de donde $0\le h_{ii}\le1$. Para $I-H$: $(I-H)^2=I-2H+H^2=I-H$, su traza es $n-p$ y $H(I-H)=H-H^2=0$.
 
 ∎
 
@@ -1176,7 +1176,7 @@ $$
 y-\bar y\mathbf 1=(\hat y-\bar y\mathbf 1)+e .
 $$
 
-El primer sumando está en $\operatorname{col}(X)$, porque $\hat y$ y $\mathbf 1$ lo están, y el segundo es ortogonal a $\operatorname{col}(X)$. Por Pitágoras, $\|y-\bar y\mathbf 1\|^2=\|\hat y-\bar y\mathbf 1\|^2+\|e\|^2$. $\blacksquare$
+El primer sumando está en $\operatorname{col}(X)$, porque $\hat y$ y $\mathbf 1$ lo están, y el segundo es ortogonal a $\operatorname{col}(X)$. Por Pitágoras, $\|y-\bar y\mathbf 1\|^2=\|\hat y-\bar y\mathbf 1\|^2+\|e\|^2$.
 
 ∎
 
@@ -1202,7 +1202,7 @@ En el modelo de referencia, $R^2=112{,}089/143{,}281=0{,}7823$: las variables ex
 
 **Proposición 2.14** (R² nunca baja al agregar columnas). Si $\operatorname{col}(X_1)\subseteq\operatorname{col}(X_2)$, con $\mathbf 1\in\operatorname{col}(X_1)$, entonces $\text{SCE}_2\le\text{SCE}_1$ y $R^2_2\ge R^2_1$.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-r2-sube).** $\text{SCE}_k=\min_{v\in\operatorname{col}(X_k)}\|y-v\|^2$, y el mínimo sobre un conjunto más grande no puede ser mayor. La SCT no depende del modelo. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-r2-sube).** $\text{SCE}_k=\min_{v\in\operatorname{col}(X_k)}\|y-v\|^2$, y el mínimo sobre un conjunto más grande no puede ser mayor. La SCT no depende del modelo.
 
 ∎
 
@@ -1222,7 +1222,7 @@ $$
 
 Con una sola columna nueva, $F=t^2$, y el ajustado sube si y solo si $|t|>1$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-aj-f).** $\bar R^2$ sube si y solo si baja $s^2$, porque $\text{SCT}/(n-1)$ es fija: $\text{SCE}_2/(n-p-q)<\text{SCE}_1/(n-p)$. Multiplicando, $(n-p)\,\text{SCE}_2<(n-p-q)\,\text{SCE}_1$, es decir, $q\,\text{SCE}_2<(n-p-q)(\text{SCE}_1-\text{SCE}_2)$, que es $F>1$. Que $F=t^2$ con $q=1$ se ve en el [cap. 5](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html). $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-aj-f).** $\bar R^2$ sube si y solo si baja $s^2$, porque $\text{SCT}/(n-1)$ es fija: $\text{SCE}_2/(n-p-q)<\text{SCE}_1/(n-p)$. Multiplicando, $(n-p)\,\text{SCE}_2<(n-p-q)\,\text{SCE}_1$, es decir, $q\,\text{SCE}_2<(n-p-q)(\text{SCE}_1-\text{SCE}_2)$, que es $F>1$. Que $F=t^2$ con $q=1$ se ve en el [cap. 5](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html).
 
 ∎
 
@@ -1253,7 +1253,7 @@ En el [cap. 1](https://aaramirez.github.io/mate-modelos-lineales/01-regresion-si
 
 **Proposición 2.18** (R² es la correlación múltiple al cuadrado). Si $\mathbf 1\in\operatorname{col}(X)$, entonces $R^2=\operatorname{corr}(y,\hat y)^2$, y $\hat y$ es, entre todas las combinaciones lineales $Xb$ de las columnas, la que tiene mayor correlación con $y$.
 
-**Demostración · [Proposición 2.18](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-rmult-prop).** Sea $V=\operatorname{col}(X)\cap\mathbf 1^\perp$ y $\tilde y=y-\bar y\mathbf 1$. Los vectores centrados de la forma $Xb-\overline{Xb}\,\mathbf 1$ recorren $V$, y la correlación de $y$ con $Xb$ es $\langle\tilde y,z\rangle/(\|\tilde y\|\|z\|)$ con $z\in V$ el centrado de $Xb$. Como $\tilde y=(\hat y-\bar y\mathbf 1)+e$, con $\hat y-\bar y\mathbf 1=P_V\tilde y\in V$ y $e\perp V$, se tiene $\langle\tilde y,z\rangle=\langle P_V\tilde y,z\rangle\le\|P_V\tilde y\|\,\|z\|$ por Cauchy-Schwarz, con igualdad si $z$ es un múltiplo positivo de $P_V\tilde y$, es decir, si $Xb=\hat y$ salvo escala y traslación. El máximo vale $\|P_V\tilde y\|/\|\tilde y\|=\sqrt{\text{SCR}/\text{SCT}}=\sqrt{R^2}$. $\blacksquare$
+**Demostración · [Proposición 2.18](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-rmult-prop).** Sea $V=\operatorname{col}(X)\cap\mathbf 1^\perp$ y $\tilde y=y-\bar y\mathbf 1$. Los vectores centrados de la forma $Xb-\overline{Xb}\,\mathbf 1$ recorren $V$, y la correlación de $y$ con $Xb$ es $\langle\tilde y,z\rangle/(\|\tilde y\|\|z\|)$ con $z\in V$ el centrado de $Xb$. Como $\tilde y=(\hat y-\bar y\mathbf 1)+e$, con $\hat y-\bar y\mathbf 1=P_V\tilde y\in V$ y $e\perp V$, se tiene $\langle\tilde y,z\rangle=\langle P_V\tilde y,z\rangle\le\|P_V\tilde y\|\,\|z\|$ por Cauchy-Schwarz, con igualdad si $z$ es un múltiplo positivo de $P_V\tilde y$, es decir, si $Xb=\hat y$ salvo escala y traslación. El máximo vale $\|P_V\tilde y\|/\|\tilde y\|=\sqrt{\text{SCR}/\text{SCT}}=\sqrt{R^2}$.
 
 ∎
 
@@ -1301,7 +1301,7 @@ $$
 M_2y=(M_2X_1)\hat\beta_1+e .
 $$
 
-El vector $(M_2X_1)\hat\beta_1$ está en $\operatorname{col}(M_2X_1)$, y $e$ es ortogonal a ese espacio: $(M_2X_1)^\top e=X_1^\top M_2e=X_1^\top e=0$. Por la caracterización de la proyección del [Teorema 2.5](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-normales), $(M_2X_1)\hat\beta_1$ es la proyección de $M_2y$ sobre $\operatorname{col}(M_2X_1)$, y $e$ su residuo. Falta ver que $M_2X_1$ tiene rango completo, para que el coeficiente sea único: si $M_2X_1v=0$, entonces $X_1v=P_{X_2}X_1v\in\operatorname{col}(X_2)$, es decir, $X_1v=X_2w$ para algún $w$, y como las columnas de $X$ son independientes, $v=0$. Las ecuaciones normales de esa regresión, con $M_2$ simétrica e idempotente, son $X_1^\top M_2X_1\hat\beta_1=X_1^\top M_2y$, que es [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl). $\blacksquare$
+El vector $(M_2X_1)\hat\beta_1$ está en $\operatorname{col}(M_2X_1)$, y $e$ es ortogonal a ese espacio: $(M_2X_1)^\top e=X_1^\top M_2e=X_1^\top e=0$. Por la caracterización de la proyección del [Teorema 2.5](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-normales), $(M_2X_1)\hat\beta_1$ es la proyección de $M_2y$ sobre $\operatorname{col}(M_2X_1)$, y $e$ su residuo. Falta ver que $M_2X_1$ tiene rango completo, para que el coeficiente sea único: si $M_2X_1v=0$, entonces $X_1v=P_{X_2}X_1v\in\operatorname{col}(X_2)$, es decir, $X_1v=X_2w$ para algún $w$, y como las columnas de $X$ son independientes, $v=0$. Las ecuaciones normales de esa regresión, con $M_2$ simétrica e idempotente, son $X_1^\top M_2X_1\hat\beta_1=X_1^\top M_2y$, que es [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl).
 
 ∎
 
@@ -1313,7 +1313,7 @@ Como $\tilde x$ es ortogonal a $\operatorname{col}(Z)$, $\langle\tilde x,\tilde 
 
 **Corolario 2.23** (el elemento diagonal de la inversa). Con $X_1=x$ una sola columna y $\tilde x=M_2x$, el elemento de $(X^\top X)^{-1}$ que corresponde a $x$ es $1/\|\tilde x\|^2$.
 
-**Demostración · [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var).** $\hat\beta_x$ es una función lineal de $y$ de dos maneras: por [(2.2)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-beta), $\hat\beta_x=c^\top y$ con $c=X(X^\top X)^{-1}u$, donde $u$ es el vector canónico de la columna $x$; por [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl), $\hat\beta_x=\tilde x^\top y/\|\tilde x\|^2$. Como valen para todo $y$, $c=\tilde x/\|\tilde x\|^2$. Entonces $\|c\|^2=u^\top(X^\top X)^{-1}X^\top X(X^\top X)^{-1}u=u^\top(X^\top X)^{-1}u$, y también $\|c\|^2=1/\|\tilde x\|^2$. $\blacksquare$
+**Demostración · [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var).** $\hat\beta_x$ es una función lineal de $y$ de dos maneras: por [(2.2)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-beta), $\hat\beta_x=c^\top y$ con $c=X(X^\top X)^{-1}u$, donde $u$ es el vector canónico de la columna $x$; por [(2.8)](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#eq:glm02-fwl), $\hat\beta_x=\tilde x^\top y/\|\tilde x\|^2$. Como valen para todo $y$, $c=\tilde x/\|\tilde x\|^2$. Entonces $\|c\|^2=u^\top(X^\top X)^{-1}X^\top X(X^\top X)^{-1}u=u^\top(X^\top X)^{-1}u$, y también $\|c\|^2=1/\|\tilde x\|^2$.
 
 ∎
 
@@ -1327,7 +1327,7 @@ $$
 \text{SCE}=\|\tilde y\|^2-\frac{\langle\tilde x,\tilde y\rangle^2}{\|\tilde x\|^2}=\|\tilde y\|^2(1-r^2).
 $$
 
-Por el [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var), $t^2=\hat\beta_x^2\|\tilde x\|^2/s^2=\dfrac{\langle\tilde x,\tilde y\rangle^2}{\|\tilde x\|^2}\cdot\dfrac{n-p}{\text{SCE}}=\dfrac{(n-p)\,r^2}{1-r^2}$. Despejando, $r^2=t^2/(t^2+n-p)$, y $t$ y $r$ tienen el signo de $\langle\tilde x,\tilde y\rangle$. $\blacksquare$
+Por el [Corolario 2.23](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-fwl-var), $t^2=\hat\beta_x^2\|\tilde x\|^2/s^2=\dfrac{\langle\tilde x,\tilde y\rangle^2}{\|\tilde x\|^2}\cdot\dfrac{n-p}{\text{SCE}}=\dfrac{(n-p)\,r^2}{1-r^2}$. Despejando, $r^2=t^2/(t^2+n-p)$, y $t$ y $r$ tienen el signo de $\langle\tilde x,\tilde y\rangle$.
 
 ∎
 
@@ -1369,7 +1369,7 @@ $$
 \operatorname{Var}(Y-b^\top X)=\sigma_{yy}-\sigma_{xy}^\top\Sigma_{xx}^{-1}\sigma_{xy}+(b-b^*)^\top\Sigma_{xx}(b-b^*),
 $$
 
-y el último término es positivo salvo en $b=b^*$, porque $\Sigma_{xx}$ es definida positiva (una matriz de covarianzas semidefinida e invertible). Por último, $\operatorname{Cov}(X,Y-b^{*\top}X)=\sigma_{xy}-\Sigma_{xx}b^*=0$. $\blacksquare$
+y el último término es positivo salvo en $b=b^*$, porque $\Sigma_{xx}$ es definida positiva (una matriz de covarianzas semidefinida e invertible). Por último, $\operatorname{Cov}(X,Y-b^{*\top}X)=\sigma_{xy}-\Sigma_{xx}b^*=0$.
 
 ∎
 
@@ -1377,7 +1377,7 @@ Las ecuaciones $\Sigma_{xx}b=\sigma_{xy}$ son las ecuaciones normales de la pobl
 
 **Proposición 2.26** (con las covarianzas muestrales salen los MCO). Sean $S_{xx}$ y $s_{xy}$ las covarianzas muestrales de las variables y de la respuesta, con $S_{xx}$ invertible. Las pendientes de mínimos cuadrados del modelo con término constante son $\hat b=S_{xx}^{-1}s_{xy}$ y el intercepto es $\bar y-\bar x^\top\hat b$, se divida entre $n$ o entre $n-1$.
 
-**Demostración · [Proposición 2.26](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-cov-mco).** Aplica el [Teorema 2.25](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-mplin) a la distribución empírica, la que pone masa $1/n$ en cada vivienda $(x_i,y_i)$. Para ella, $E(Y-a-b^\top X)^2=\frac1n\sum_i(y_i-a-b^\top x_i)^2=\frac1nS(a,b)$, así que el mejor predictor lineal es el de mínimos cuadrados. Sus medias son $\bar x$ e $\bar y$ y su operador de covarianza es la covarianza muestral con divisor $n$; cambiar el divisor a $n-1$ multiplica $S_{xx}$ y $s_{xy}$ por el mismo número, que se cancela en $S_{xx}^{-1}s_{xy}$. $\blacksquare$
+**Demostración · [Proposición 2.26](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-cov-mco).** Aplica el [Teorema 2.25](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html#glm02-mplin) a la distribución empírica, la que pone masa $1/n$ en cada vivienda $(x_i,y_i)$. Para ella, $E(Y-a-b^\top X)^2=\frac1n\sum_i(y_i-a-b^\top x_i)^2=\frac1nS(a,b)$, así que el mejor predictor lineal es el de mínimos cuadrados. Sus medias son $\bar x$ e $\bar y$ y su operador de covarianza es la covarianza muestral con divisor $n$; cambiar el divisor a $n-1$ multiplica $S_{xx}$ y $s_{xy}$ por el mismo número, que se cancela en $S_{xx}^{-1}s_{xy}$.
 
 ∎
 
@@ -1507,7 +1507,7 @@ El modelo lineal escribe las $n$ respuestas como un vector y las variables como 
 
 # La distribución normal en Rⁿ y el teorema de Cochran
 
-*El [cap. 2](02-modelo-lineal-como-proyeccion.html) partió el vector de los mil precios en dos piezas perpendiculares: los ajustados, en el espacio de las variables, y los residuos, fuera de él. Para decir si una variable importa hace falta saber cómo se reparte el azar entre esas piezas. Si el error es una **normal isótropa**, igual en todas las direcciones, la respuesta es geométrica: las proyecciones sobre subespacios perpendiculares son independientes y sus normas al cuadrado son χ² con tantos grados de libertad como dimensiones. Este capítulo demuestra que la dirección de la normal isótropa es uniforme en la esfera e independiente de su norma, demuestra el **teorema de Cochran** con una base ortonormal, calcula la distribución del ángulo con un subespacio, trata las **normales singulares**, que es como viven los residuos, y muestra que toda prueba F es un cociente de proyecciones.*
+*El [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html) partió el vector de los mil precios en dos piezas perpendiculares: los ajustados, en el espacio de las variables, y los residuos, fuera de él. Para decir si una variable importa hace falta saber cómo se reparte el azar entre esas piezas. Si el error es una **normal isótropa**, igual en todas las direcciones, la respuesta es geométrica: las proyecciones sobre subespacios perpendiculares son independientes y sus normas al cuadrado son χ² con tantos grados de libertad como dimensiones. Este capítulo demuestra que la dirección de la normal isótropa es uniforme en la esfera e independiente de su norma, demuestra el **teorema de Cochran** con una base ortonormal, calcula la distribución del ángulo con un subespacio, trata las **normales singulares**, que es como viven los residuos, y muestra que toda prueba F es un cociente de proyecciones.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html.
 
@@ -1535,7 +1535,7 @@ La propiedad que hace todo el trabajo es que la normal isótropa no tiene direcc
 
 **Proposición 3.3** (invarianza por rotaciones). Si $Z\sim N_n(\mu,\sigma^2I)$ y $Q$ es una matriz ortogonal de $n\times n$ ($Q^\top Q=I$), entonces $Q^\top Z\sim N_n(Q^\top\mu,\sigma^2I)$. En particular, si $\mu=0$, $Q^\top Z$ tiene la misma distribución que $Z$.
 
-**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion).** Una transformación lineal de un vector normal es normal, con media y covarianza transformadas ([Probabilidad cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)): $Q^\top Z\sim N_n(Q^\top\mu,\,Q^\top(\sigma^2I)Q)$. Como $Q^\top Q=I$, la covarianza es $\sigma^2I$. $\blacksquare$
+**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion).** Una transformación lineal de un vector normal es normal, con media y covarianza transformadas ([Probabilidad cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)): $Q^\top Z\sim N_n(Q^\top\mu,\,Q^\top(\sigma^2I)Q)$. Como $Q^\top Q=I$, la covarianza es $\sigma^2I$.
 
 ∎
 
@@ -1567,7 +1567,7 @@ $$
 P(R\in A,\ U\in B)=\int_A(2\pi)^{-n/2}e^{-r^2/2}r^{n-1}\,dr\cdot\sigma_{n-1}(B)=c\int_Ae^{-r^2/2}r^{n-1}\,dr\cdot\frac{\sigma_{n-1}(B)}{\sigma_{n-1}(S^{n-1})},
 $$
 
-con $c=(2\pi)^{-n/2}\sigma_{n-1}(S^{n-1})$. Con $B=S^{n-1}$ sale $P(R\in A)=c\int_Ae^{-r^2/2}r^{n-1}dr$, y con $A=(0,\infty)$, $P(U\in B)=\sigma_{n-1}(B)/\sigma_{n-1}(S^{n-1})$, porque la primera integral vale $1/c$ (es la probabilidad total). Entonces $P(R\in A,U\in B)=P(R\in A)\,P(U\in B)$ para todos los rectángulos medibles, que generan la σ-álgebra producto: $R$ y $U$ son independientes y $U$ es uniforme. Por último, $R^2=Z_1^2+\cdots+Z_n^2$ es suma de $n$ cuadrados de normales estándar independientes, es decir, $\chi^2_n$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)). $\blacksquare$
+con $c=(2\pi)^{-n/2}\sigma_{n-1}(S^{n-1})$. Con $B=S^{n-1}$ sale $P(R\in A)=c\int_Ae^{-r^2/2}r^{n-1}dr$, y con $A=(0,\infty)$, $P(U\in B)=\sigma_{n-1}(B)/\sigma_{n-1}(S^{n-1})$, porque la primera integral vale $1/c$ (es la probabilidad total). Entonces $P(R\in A,U\in B)=P(R\in A)\,P(U\in B)$ para todos los rectángulos medibles, que generan la σ-álgebra producto: $R$ y $U$ son independientes y $U$ es uniforme. Por último, $R^2=Z_1^2+\cdots+Z_n^2$ es suma de $n$ cuadrados de normales estándar independientes, es decir, $\chi^2_n$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)).
 
 ∎
 
@@ -1595,7 +1595,7 @@ $$
 \|P_VY\|^2=Y^\top Q_kQ_k^\top Q_kQ_k^\top Y=\|Q_k^\top Y\|^2=\sum_{j=1}^k(q_j^\top Y)^2 .
 $$
 
-Completa $q_1,\dots,q_k$ a una base ortonormal de $\mathbb R^n$. Por la [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion), las coordenadas $q_j^\top Y$ son independientes y $q_j^\top Y\sim N(q_j^\top\mu,\sigma^2)$. Divididas por $\sigma$ son $N(\delta_j,1)$ con $\delta_j=q_j^\top\mu/\sigma$, y $\sum_{j\le k}\delta_j^2=\|Q_k^\top\mu\|^2/\sigma^2=\|P_V\mu\|^2/\sigma^2$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc) queda [(3.2)](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#eq:glm03-proy). Si $\mu\perp V$, $P_V\mu=0$. $\blacksquare$
+Completa $q_1,\dots,q_k$ a una base ortonormal de $\mathbb R^n$. Por la [Proposición 3.3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-rotacion), las coordenadas $q_j^\top Y$ son independientes y $q_j^\top Y\sim N(q_j^\top\mu,\sigma^2)$. Divididas por $\sigma$ son $N(\delta_j,1)$ con $\delta_j=q_j^\top\mu/\sigma$, y $\sum_{j\le k}\delta_j^2=\|Q_k^\top\mu\|^2/\sigma^2=\|P_V\mu\|^2/\sigma^2$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc) queda [(3.2)](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#eq:glm03-proy). Si $\mu\perp V$, $P_V\mu=0$.
 
 ∎
 
@@ -1646,7 +1646,7 @@ La idea: en una base ortonormal hecha con bases de cada $V_i$, las coordenadas d
 
 **Independencia.** $P_{V_i}Y=Q_iQ_i^\top Y=Q_iW_{(i)}$ es función solo del bloque $W_{(i)}$. Los bloques son conjuntos disjuntos de variables independientes, así que son independientes, y funciones medibles de bloques independientes también lo son.
 
-**Distribución.** $\|P_{V_i}Y\|^2=W_{(i)}^\top Q_i^\top Q_iW_{(i)}=\|W_{(i)}\|^2$ es la suma de los cuadrados de las $r_i$ coordenadas del bloque, cada una $N(q^\top\mu,\sigma^2)$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc), $\|W_{(i)}\|^2/\sigma^2\sim\chi^2_{r_i}(\lambda_i)$ con $\lambda_i=\|Q_i^\top\mu\|^2/\sigma^2=\|P_{V_i}\mu\|^2/\sigma^2$. Si $\mu\perp V_i$, $P_{V_i}\mu=0$. $\blacksquare$
+**Distribución.** $\|P_{V_i}Y\|^2=W_{(i)}^\top Q_i^\top Q_iW_{(i)}=\|W_{(i)}\|^2$ es la suma de los cuadrados de las $r_i$ coordenadas del bloque, cada una $N(q^\top\mu,\sigma^2)$. Por la [Definición 3.7](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-def-nc), $\|W_{(i)}\|^2/\sigma^2\sim\chi^2_{r_i}(\lambda_i)$ con $\lambda_i=\|Q_i^\top\mu\|^2/\sigma^2=\|P_{V_i}\mu\|^2/\sigma^2$. Si $\mu\perp V_i$, $P_{V_i}\mu=0$.
 
 ∎
 
@@ -1658,7 +1658,7 @@ El caso que más se usa tiene subespacios encajados.
 
 **Corolario 3.12** (subespacios encajados). Si $V_0\subset V\subset\mathbb R^n$ y $Y\sim N_n(\mu,\sigma^2I)$, los vectores $P_{V_0}Y$, $P_VY-P_{V_0}Y$ y $Y-P_VY$ son independientes, y $\|P_VY-P_{V_0}Y\|^2/\sigma^2\sim\chi^2_{\dim V-\dim V_0}(\|P_V\mu-P_{V_0}\mu\|^2/\sigma^2)$.
 
-**Demostración · [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados).** Sea $V\ominus V_0=V\cap V_0^\perp$ el complemento de $V_0$ dentro de $V$. Entonces $\mathbb R^n=V_0\oplus(V\ominus V_0)\oplus V^\perp$ es una suma directa ortogonal de dimensiones $\dim V_0$, $\dim V-\dim V_0$ y $n-\dim V$, y $P_{V\ominus V_0}=P_V-P_{V_0}$ (las dos proyecciones conmutan porque $V_0\subset V$, y su diferencia es simétrica, idempotente y con imagen $V\ominus V_0$). Se aplica el [Teorema 3.11](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-cochran) con $m=3$. $\blacksquare$
+**Demostración · [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados).** Sea $V\ominus V_0=V\cap V_0^\perp$ el complemento de $V_0$ dentro de $V$. Entonces $\mathbb R^n=V_0\oplus(V\ominus V_0)\oplus V^\perp$ es una suma directa ortogonal de dimensiones $\dim V_0$, $\dim V-\dim V_0$ y $n-\dim V$, y $P_{V\ominus V_0}=P_V-P_{V_0}$ (las dos proyecciones conmutan porque $V_0\subset V$, y su diferencia es simétrica, idempotente y con imagen $V\ominus V_0$). Se aplica el [Teorema 3.11](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-cochran) con $m=3$.
 
 ∎
 
@@ -1775,7 +1775,7 @@ $$
 t^{k/2-1}(1-t)^{(n-k)/2-1}\cdot s^{n/2-1}e^{-s/2},\qquad s>0,\ 0<t<1 .
 $$
 
-Se factoriza: $t=\cos^2\theta$ tiene densidad proporcional a $t^{k/2-1}(1-t)^{(n-k)/2-1}$, la de la $\text{Beta}(k/2,(n-k)/2)$, y es independiente de $s=\|Z\|^2/\sigma^2$. La media de la $\text{Beta}(a,b)$ es $a/(a+b)=k/n$. $\blacksquare$
+Se factoriza: $t=\cos^2\theta$ tiene densidad proporcional a $t^{k/2-1}(1-t)^{(n-k)/2-1}$, la de la $\text{Beta}(k/2,(n-k)/2)$, y es independiente de $s=\|Z\|^2/\sigma^2$. La media de la $\text{Beta}(a,b)$ es $a/(a+b)=k/n$.
 
 ∎
 
@@ -1783,7 +1783,7 @@ La media $k/n$ dice algo que la intuición de tres dimensiones no prepara: en di
 
 **Corolario 3.16** (R² bajo la hipótesis nula). En el modelo $Y=X\beta+\varepsilon$ con término constante, $\varepsilon\sim N_n(0,\sigma^2I)$ y $X$ de rango $p$, si todas las pendientes son cero, entonces $R^2\sim\text{Beta}\bigl((p-1)/2,(n-p)/2\bigr)$.
 
-**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-r2).** Con $V_0=\operatorname{span}(\mathbf 1)$ y $V=\operatorname{col}(X)$, $R^2=\text{SCR}/\text{SCT}=\|P_{V\ominus V_0}Y\|^2/\|P_{V_0^\perp}Y\|^2$. Si las pendientes son cero, $\mu=\beta_0\mathbf 1\in V_0$ y $P_{V_0^\perp}Y=P_{V_0^\perp}\varepsilon$. Toma una base ortonormal adaptada a $V_0^\perp=(V\ominus V_0)\oplus V^\perp$, de dimensiones $p-1$ y $n-p$: en ella, el vector $P_{V_0^\perp}\varepsilon$ tiene $n-1$ coordenadas normales independientes de varianza $\sigma^2$, una normal isótropa en $\mathbb R^{n-1}$, y $R^2$ es el coseno al cuadrado de su ángulo con un subespacio de dimensión $p-1$. Se aplica el [Teorema 3.15](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-angulo) con $n-1$ en lugar de $n$ y $k=p-1$. $\blacksquare$
+**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-r2).** Con $V_0=\operatorname{span}(\mathbf 1)$ y $V=\operatorname{col}(X)$, $R^2=\text{SCR}/\text{SCT}=\|P_{V\ominus V_0}Y\|^2/\|P_{V_0^\perp}Y\|^2$. Si las pendientes son cero, $\mu=\beta_0\mathbf 1\in V_0$ y $P_{V_0^\perp}Y=P_{V_0^\perp}\varepsilon$. Toma una base ortonormal adaptada a $V_0^\perp=(V\ominus V_0)\oplus V^\perp$, de dimensiones $p-1$ y $n-p$: en ella, el vector $P_{V_0^\perp}\varepsilon$ tiene $n-1$ coordenadas normales independientes de varianza $\sigma^2$, una normal isótropa en $\mathbb R^{n-1}$, y $R^2$ es el coseno al cuadrado de su ángulo con un subespacio de dimensión $p-1$. Se aplica el [Teorema 3.15](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-angulo) con $n-1$ en lugar de $n$ y $k=p-1$.
 
 ∎
 
@@ -1809,7 +1809,7 @@ Es la definición de [Probabilidad cap. 14](https://aaramirez.github.io/mate-pro
 
 (2) $W$ es una transformación lineal de un vector normal, con media cero y covarianza $\Lambda_r^{-1/2}Q_r^\top\Sigma Q_r\Lambda_r^{-1/2}=\Lambda_r^{-1/2}\Lambda_r\Lambda_r^{-1/2}=I_r$. Además $Q_rQ_r^\top$ es la proyección sobre $\operatorname{col}(\Sigma)$, que deja fijo a $X-\mu$ por (1): $X-\mu=Q_rQ_r^\top(X-\mu)=Q_r\Lambda_r^{1/2}W$.
 
-(3) Si $r<n$, el plano afín $\mu+\operatorname{col}(\Sigma)$ tiene medida de Lebesgue cero en $\mathbb R^n$ y probabilidad 1, así que $X$ no puede tener densidad. $W\sim N_r(0,I_r)$ sí la tiene. $\blacksquare$
+(3) Si $r<n$, el plano afín $\mu+\operatorname{col}(\Sigma)$ tiene medida de Lebesgue cero en $\mathbb R^n$ y probabilidad 1, así que $X$ no puede tener densidad. $W\sim N_r(0,I_r)$ sí la tiene.
 
 ∎
 
@@ -1823,7 +1823,7 @@ $$
 (X-\mu)^\top\Sigma^+(X-\mu)=W^\top\Lambda_r^{1/2}Q_r^\top Q_r\Lambda_r^{-1}Q_r^\top Q_r\Lambda_r^{1/2}W=W^\top W\sim\chi^2_r,
 $$
 
-porque $Q_r^\top Q_r=I_r$. $\blacksquare$
+porque $Q_r^\top Q_r=I_r$.
 
 ∎
 
@@ -1851,7 +1851,7 @@ $$
 
 tiene distribución F no central con $p-p_0$ y $n-p$ grados de libertad y no centralidad $\lambda=\|\mu-P_{V_0}\mu\|^2/\sigma^2$. Si $H_0:\mu\in V_0$ es cierta, $F\sim F_{p-p_0,\,n-p}$.
 
-**Demostración · [Teorema 3.22](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-f).** Por el [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados), el numerador y el denominador son independientes, $\|P_VY-P_{V_0}Y\|^2/\sigma^2\sim\chi^2_{p-p_0}(\lambda)$ con $\lambda=\|P_V\mu-P_{V_0}\mu\|^2/\sigma^2=\|\mu-P_{V_0}\mu\|^2/\sigma^2$ (porque $\mu\in V$) y $\|Y-P_VY\|^2/\sigma^2\sim\chi^2_{n-p}$, central porque $P_{V^\perp}\mu=0$. El cociente de una χ² no central y una central independientes, cada una dividida por sus grados de libertad, es por definición una F no central; los $\sigma^2$ se cancelan. Si $\mu\in V_0$, $\lambda=0$ y el cociente de dos χ² centrales independientes divididas por sus grados de libertad es $F_{p-p_0,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)). $\blacksquare$
+**Demostración · [Teorema 3.22](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-f).** Por el [Corolario 3.12](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html#glm03-anidados), el numerador y el denominador son independientes, $\|P_VY-P_{V_0}Y\|^2/\sigma^2\sim\chi^2_{p-p_0}(\lambda)$ con $\lambda=\|P_V\mu-P_{V_0}\mu\|^2/\sigma^2=\|\mu-P_{V_0}\mu\|^2/\sigma^2$ (porque $\mu\in V$) y $\|Y-P_VY\|^2/\sigma^2\sim\chi^2_{n-p}$, central porque $P_{V^\perp}\mu=0$. El cociente de una χ² no central y una central independientes, cada una dividida por sus grados de libertad, es por definición una F no central; los $\sigma^2$ se cancelan. Si $\mu\in V_0$, $\lambda=0$ y el cociente de dos χ² centrales independientes divididas por sus grados de libertad es $F_{p-p_0,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)).
 
 ∎
 
@@ -2044,7 +2044,7 @@ $$
 E\,\text{SCE}=E\operatorname{tr}\bigl((I-H)\varepsilon\varepsilon^\top\bigr)=\operatorname{tr}\bigl((I-H)\,E\varepsilon\varepsilon^\top\bigr)=\sigma^2\operatorname{tr}(I-H)=\sigma^2(n-p),
 $$
 
-porque $E\varepsilon\varepsilon^\top=\operatorname{Var}\varepsilon=\sigma^2I$ y $\operatorname{tr}H=p$. $\blacksquare$
+porque $E\varepsilon\varepsilon^\top=\operatorname{Var}\varepsilon=\sigma^2I$ y $\operatorname{tr}H=p$.
 
 ∎
 
@@ -2092,7 +2092,7 @@ $$
 \operatorname{Var}\tilde\beta=\sigma^2(X^\top X)^{-1}+\sigma^2DD^\top=\operatorname{Var}\hat\beta+\sigma^2DD^\top .\tag{4.2}
 $$
 
-Para todo $c$, $c^\top DD^\top c=\|D^\top c\|^2\ge0$: la diferencia es semidefinida positiva. Si $\operatorname{Var}(c^\top\tilde\beta)=\operatorname{Var}(c^\top\hat\beta)$ para todo $c$, entonces $D^\top c=0$ para todo $c$, luego $D=0$ y $\tilde\beta=\hat\beta$. $\blacksquare$
+Para todo $c$, $c^\top DD^\top c=\|D^\top c\|^2\ge0$: la diferencia es semidefinida positiva. Si $\operatorname{Var}(c^\top\tilde\beta)=\operatorname{Var}(c^\top\hat\beta)$ para todo $c$, entonces $D^\top c=0$ para todo $c$, luego $D=0$ y $\tilde\beta=\hat\beta$.
 
 ∎
 
@@ -2160,7 +2160,7 @@ $$
 
 **Paso 2.** Queda $g(\sigma^2)=\ell(\hat\beta,\sigma^2)=-\frac n2\log(2\pi\sigma^2)-\frac{\text{SCE}}{2\sigma^2}$. Su derivada es $g'(\sigma^2)=-\frac n{2\sigma^2}+\frac{\text{SCE}}{2\sigma^4}=\frac{\text{SCE}-n\sigma^2}{2\sigma^4}$, positiva para $\sigma^2<\text{SCE}/n$ y negativa después (si $\text{SCE}>0$, lo que ocurre con probabilidad 1 cuando $n>p$). Entonces $g$ tiene su máximo global en $\sigma^2=\text{SCE}/n$.
 
-**Paso 3.** Como $\ell(\beta,\sigma^2)\le\ell(\hat\beta,\sigma^2)\le\ell(\hat\beta,\text{SCE}/n)$ para todo $(\beta,\sigma^2)$, el par [(4.3)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-mv) es el máximo global, y al sustituir, $\hat\ell=-\frac n2\log(2\pi\,\text{SCE}/n)-\frac n2$. $\blacksquare$
+**Paso 3.** Como $\ell(\beta,\sigma^2)\le\ell(\hat\beta,\sigma^2)\le\ell(\hat\beta,\text{SCE}/n)$ para todo $(\beta,\sigma^2)$, el par [(4.3)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-mv) es el máximo global, y al sustituir, $\hat\ell=-\frac n2\log(2\pi\,\text{SCE}/n)-\frac n2$.
 
 ∎
 
@@ -2204,7 +2204,7 @@ $$
 
 que es por definición una $t_{n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)).
 
-(5) $X(\hat\beta-\beta)=HY-X\beta=H(Y-X\beta)=P_V\varepsilon$, así que $(\hat\beta-\beta)^\top X^\top X(\hat\beta-\beta)=\|P_V\varepsilon\|^2\sim\sigma^2\chi^2_p$ por la proyección de una normal isótropa ([cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html)), independiente de SCE. El cociente de las dos χ² divididas por sus grados de libertad es $F_{p,n-p}$. $\blacksquare$
+(5) $X(\hat\beta-\beta)=HY-X\beta=H(Y-X\beta)=P_V\varepsilon$, así que $(\hat\beta-\beta)^\top X^\top X(\hat\beta-\beta)=\|P_V\varepsilon\|^2\sim\sigma^2\chi^2_p$ por la proyección de una normal isótropa ([cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html)), independiente de SCE. El cociente de las dos χ² divididas por sus grados de libertad es $F_{p,n-p}$.
 
 ∎
 
@@ -2218,7 +2218,7 @@ Del punto 4 sale el intervalo de cada coeficiente, como en [Inferencia cap. 6](h
 
 **Corolario 4.11** (intervalo t de un coeficiente). En el modelo de Laplace-Gauss, $\hat\beta_j\pm t_{n-p;\alpha/2}\,s\sqrt{v_{jj}}$ es un intervalo de confianza exacto de nivel $1-\alpha$ para $\beta_j$. Más en general, $c^\top\hat\beta\pm t_{n-p;\alpha/2}\,s\sqrt{c^\top(X^\top X)^{-1}c}$ lo es para $c^\top\beta$.
 
-**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-ic).** $P\bigl(|T_j|\le t_{n-p;\alpha/2}\bigr)=1-\alpha$ por el [Teorema 4.10](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-leyes), y la desigualdad $|\hat\beta_j-\beta_j|\le t_{n-p;\alpha/2}\,s\sqrt{v_{jj}}$ es la misma. Para $c^\top\beta$, $c^\top\hat\beta\sim N(c^\top\beta,\sigma^2c^\top(X^\top X)^{-1}c)$ es función de $\hat\beta$, independiente de SCE, y el mismo argumento da una $t_{n-p}$. $\blacksquare$
+**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-ic).** $P\bigl(|T_j|\le t_{n-p;\alpha/2}\bigr)=1-\alpha$ por el [Teorema 4.10](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#glm04-leyes), y la desigualdad $|\hat\beta_j-\beta_j|\le t_{n-p;\alpha/2}\,s\sqrt{v_{jj}}$ es la misma. Para $c^\top\beta$, $c^\top\hat\beta\sim N(c^\top\beta,\sigma^2c^\top(X^\top X)^{-1}c)$ es función de $\hat\beta$, independiente de SCE, y el mismo argumento da una $t_{n-p}$.
 
 ∎
 
@@ -2242,7 +2242,7 @@ $$
 \frac{(\hat\beta_S-\beta_S)^\top V_{S}^{-1}(\hat\beta_S-\beta_S)/q}{s^2}\sim F_{q,n-p}.
 $$
 
-La probabilidad de que sea $\le F_{q,n-p;\alpha}$ es $1-\alpha$, y ese suceso es que $\beta_S$ esté en [(4.5)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-elipse). Como $V_{S}^{-1}$ es definida positiva, el conjunto es un elipsoide, con ejes en los vectores propios de $V_{S}$. $\blacksquare$
+La probabilidad de que sea $\le F_{q,n-p;\alpha}$ es $1-\alpha$, y ese suceso es que $\beta_S$ esté en [(4.5)](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html#eq:glm04-elipse). Como $V_{S}^{-1}$ es definida positiva, el conjunto es un elipsoide, con ejes en los vectores propios de $V_{S}$.
 
 ∎
 
@@ -2547,7 +2547,7 @@ $$
 Q(\hat\beta_0)=(C\hat\beta-d)^\top M^{-1}C(X^\top X)^{-1}X^\top X(X^\top X)^{-1}C^\top M^{-1}(C\hat\beta-d)=(C\hat\beta-d)^\top M^{-1}(C\hat\beta-d).
 $$
 
-**La distribución.** Por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\hat\beta\sim N_p(\beta,\sigma^2(X^\top X)^{-1})$, así que $C\hat\beta-d\sim N_q(C\beta-d,\sigma^2M)$; bajo $H_0$ su media es cero. Con $M^{-1/2}$ la raíz simétrica de $M^{-1}$, el vector $Z=M^{-1/2}(C\hat\beta-d)/\sigma$ es $N_q(0,I)$ y $(\text{SCE}_0-\text{SCE})/\sigma^2=\|Z\|^2\sim\chi^2_q$. También por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\text{SCE}/\sigma^2\sim\chi^2_{n-p}$ es independiente de $\hat\beta$, y por tanto de $Z$. El cociente de dos χ² independientes divididas por sus grados de libertad es $F_{q,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)); la $\sigma^2$ se cancela. $\blacksquare$
+**La distribución.** Por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\hat\beta\sim N_p(\beta,\sigma^2(X^\top X)^{-1})$, así que $C\hat\beta-d\sim N_q(C\beta-d,\sigma^2M)$; bajo $H_0$ su media es cero. Con $M^{-1/2}$ la raíz simétrica de $M^{-1}$, el vector $Z=M^{-1/2}(C\hat\beta-d)/\sigma$ es $N_q(0,I)$ y $(\text{SCE}_0-\text{SCE})/\sigma^2=\|Z\|^2\sim\chi^2_q$. También por el [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html), $\text{SCE}/\sigma^2\sim\chi^2_{n-p}$ es independiente de $\hat\beta$, y por tanto de $Z$. El cociente de dos χ² independientes divididas por sus grados de libertad es $F_{q,n-p}$ ([Probabilidad cap. 15](https://aaramirez.github.io/mate-probabilidad/15-distribuciones-de-la-normal.html)); la $\sigma^2$ se cancela.
 
 ∎
 
@@ -2689,7 +2689,7 @@ $$
 \log\Lambda=-\frac n2\log\frac{\text{SCE}_0}{\text{SCE}},\qquad \frac{\text{SCE}_0}{\text{SCE}}=1+\frac{\text{SCE}_0-\text{SCE}}{\text{SCE}}=1+\frac{q}{n-p}F.
 $$
 
-Como $u\mapsto(1+u)^{-n/2}$ es decreciente, $\Lambda\le c$ equivale a $F\ge c'$ para un $c'$, y la ley exacta de $F$ bajo $H_0$ fija $c'=F_{q,n-p;\alpha}$. $\blacksquare$
+Como $u\mapsto(1+u)^{-n/2}$ es decreciente, $\Lambda\le c$ equivale a $F\ge c'$ para un $c'$, y la ley exacta de $F$ bajo $H_0$ fija $c'=F_{q,n-p;\alpha}$.
 
 ∎
 
@@ -2752,7 +2752,7 @@ La secuencial depende del orden; la parcial, no. La parcial de un término es su
 
 **Demostración · [Proposición 5.9](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html#glm05-secuenciales).** **Suma.** Cada $\text{SCE}(V_j)=\|Y-P_{V_j}Y\|^2$, y la suma telescópica da $\text{SCE}(V_0)-\text{SCE}(V_K)=\text{SCT}-\text{SCE}=\text{SCR}$. La segunda forma de la definición sale de Pitágoras: como $V_{j-1}\subset V_j$, $Y-P_{V_{j-1}}Y=(Y-P_{V_j}Y)+(P_{V_j}Y-P_{V_{j-1}}Y)$ con el primer sumando en $V_j^\perp$ y el segundo en $V_j$, perpendiculares.
 
-**Distribución.** Sea $W_j=V_j\ominus V_{j-1}$, de dimensión igual al número de columnas que $T_j$ agrega (las que no están ya en $V_{j-1}$). Los subespacios $V_0,W_1,\dots,W_K,V_K^\perp$ son perpendiculares dos a dos y suman $\mathbb R^n$, y $P_{V_j}-P_{V_{j-1}}=P_{W_j}$. Si $X\beta\in V_{j-1}$, para $i\ge j$ se tiene $P_{W_i}X\beta=0$, así que $P_{W_i}Y=P_{W_i}\varepsilon$, y también $P_{V_K^\perp}Y=P_{V_K^\perp}\varepsilon$. El teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), aplicado a la suma directa ortogonal, dice que $\|P_{W_j}\varepsilon\|^2,\dots,\|P_{W_K}\varepsilon\|^2,\|P_{V_K^\perp}\varepsilon\|^2$, divididas por $\sigma^2$, son χ² independientes con las dimensiones como grados de libertad. $\blacksquare$
+**Distribución.** Sea $W_j=V_j\ominus V_{j-1}$, de dimensión igual al número de columnas que $T_j$ agrega (las que no están ya en $V_{j-1}$). Los subespacios $V_0,W_1,\dots,W_K,V_K^\perp$ son perpendiculares dos a dos y suman $\mathbb R^n$, y $P_{V_j}-P_{V_{j-1}}=P_{W_j}$. Si $X\beta\in V_{j-1}$, para $i\ge j$ se tiene $P_{W_i}X\beta=0$, así que $P_{W_i}Y=P_{W_i}\varepsilon$, y también $P_{V_K^\perp}Y=P_{V_K^\perp}\varepsilon$. El teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), aplicado a la suma directa ortogonal, dice que $\|P_{W_j}\varepsilon\|^2,\dots,\|P_{W_K}\varepsilon\|^2,\|P_{V_K^\perp}\varepsilon\|^2$, divididas por $\sigma^2$, son χ² independientes con las dimensiones como grados de libertad.
 
 ∎
 
@@ -2798,7 +2798,7 @@ $$
 \frac{x_0^\top\hat\beta-x_0^\top\beta}{s\sqrt{h_0}}=\frac{(x_0^\top\hat\beta-x_0^\top\beta)/(\sigma\sqrt{h_0})}{\sqrt{\text{SCE}/(\sigma^2(n-p))}}\sim t_{n-p},
 $$
 
-y despejar da el primer intervalo. Para el segundo, $Y_0-x_0^\top\hat\beta=\varepsilon_0-(x_0^\top\hat\beta-x_0^\top\beta)$ es la diferencia de dos normales independientes de media cero (una depende de $\varepsilon_0$ y la otra de la muestra), así que $Y_0-x_0^\top\hat\beta\sim N(0,\sigma^2(1+h_0))$; además es independiente de SCE, porque $\varepsilon_0$ lo es y $\hat\beta$ también. El mismo cociente con $\sqrt{1+h_0}$ es $t_{n-p}$. $\blacksquare$
+y despejar da el primer intervalo. Para el segundo, $Y_0-x_0^\top\hat\beta=\varepsilon_0-(x_0^\top\hat\beta-x_0^\top\beta)$ es la diferencia de dos normales independientes de media cero (una depende de $\varepsilon_0$ y la otra de la muestra), así que $Y_0-x_0^\top\hat\beta\sim N(0,\sigma^2(1+h_0))$; además es independiente de SCE, porque $\varepsilon_0$ lo es y $\hat\beta$ también. El mismo cociente con $\sqrt{1+h_0}$ es $t_{n-p}$.
 
 ∎
 
@@ -3028,7 +3028,7 @@ $$
 P(V\ge1)=P\Bigl(\bigcup_{i\in\mathcal I_0}A_i\Bigr)\le\sum_{i\in\mathcal I_0}P(A_i)\le m_0\frac\alpha m\le\alpha.
 $$
 
-Para los intervalos, el suceso «algún intervalo no cubre» es la unión de los $m$ sucesos «$I_i$ no cubre», de probabilidad $\alpha/m$ cada uno, y la misma desigualdad lo acota por $\alpha$. $\blacksquare$
+Para los intervalos, el suceso «algún intervalo no cubre» es la unión de los $m$ sucesos «$I_i$ no cubre», de probabilidad $\alpha/m$ cada uno, y la misma desigualdad lo acota por $\alpha$.
 
 ∎
 
@@ -3066,7 +3066,7 @@ $$
 \frac{(\bar Y_a-\bar Y_b)-(\mu_a-\mu_b)}{s/\sqrt r}=\frac{Z_a-Z_b}{\sqrt{U/\nu}}.
 $$
 
-Todos los intervalos cubren si y solo si $|Z_a-Z_b|\le q\sqrt{U/\nu}$ para todo par, y el máximo de $|Z_a-Z_b|$ sobre los pares es $\max Z_i-\min Z_i$. Entonces la cobertura simultánea es $P(Q\le q_{k,\nu;\alpha})=1-\alpha$. $\blacksquare$
+Todos los intervalos cubren si y solo si $|Z_a-Z_b|\le q\sqrt{U/\nu}$ para todo par, y el máximo de $|Z_a-Z_b|$ sobre los pares es $\max Z_i-\min Z_i$. Entonces la cobertura simultánea es $P(Q\le q_{k,\nu;\alpha})=1-\alpha$.
 
 ∎
 
@@ -3096,7 +3096,7 @@ $$
 
 y el supremo se alcanza en $a=M^{-1}v$.
 
-**Demostración · [Lema 6.11](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#glm06-cs).** Sea $M^{1/2}$ la raíz simétrica de $M$, invertible. Con $b=M^{1/2}a$, $a^\top v=b^\top M^{-1/2}v$ y $a^\top Ma=\|b\|^2$. Por Cauchy-Schwarz, $(b^\top M^{-1/2}v)^2\le\|b\|^2\,\|M^{-1/2}v\|^2=\|b\|^2\,v^\top M^{-1}v$, con igualdad si $b$ es múltiplo de $M^{-1/2}v$, es decir, $a$ múltiplo de $M^{-1}v$. $\blacksquare$
+**Demostración · [Lema 6.11](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#glm06-cs).** Sea $M^{1/2}$ la raíz simétrica de $M$, invertible. Con $b=M^{1/2}a$, $a^\top v=b^\top M^{-1/2}v$ y $a^\top Ma=\|b\|^2$. Por Cauchy-Schwarz, $(b^\top M^{-1/2}v)^2\le\|b\|^2\,\|M^{-1/2}v\|^2=\|b\|^2\,v^\top M^{-1}v$, con igualdad si $b$ es múltiplo de $M^{-1/2}v$, es decir, $a$ múltiplo de $M^{-1}v$.
 
 ∎
 
@@ -3118,7 +3118,7 @@ $$
 
 tiene probabilidad $1-\alpha$; es la región elíptica del [cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html). Por el [Lema 6.11](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#glm06-cs) con $v=\hat\psi-\psi$, el lado izquierdo es $\sup_{a\neq0}(a^\top(\hat\psi-\psi))^2/(a^\top Ma)$. Entonces $E$ ocurre si y solo si, para todo $a\neq0$, $(a^\top\hat\psi-a^\top\psi)^2\le q\,s^2F_{q,n-p;\alpha}\,a^\top Ma$, que es [(6.3)](https://aaramirez.github.io/mate-modelos-lineales/06-comparaciones-multiples.html#eq:glm06-scheffe) (para $a=0$ es trivial). Eso prueba la primera parte.
 
-Para los grupos, $\psi=(\mu_1-\mu_k,\dots,\mu_{k-1}-\mu_k)$, de dimensión $q=k-1$. Todo contraste $\sum c_i\mu_i$ con $\sum c_i=0$ se escribe $\sum_{i<k}c_i(\mu_i-\mu_k)$, porque $c_k=-\sum_{i<k}c_i$, es decir, $a^\top\psi$ con $a=(c_1,\dots,c_{k-1})$; y al revés, cada $a$ da un contraste. Además $a^\top Ma\,\sigma^2=\operatorname{Var}(a^\top\hat\psi)=\operatorname{Var}(\sum c_i\bar Y_i)=\sigma^2\sum c_i^2/n_i$. $\blacksquare$
+Para los grupos, $\psi=(\mu_1-\mu_k,\dots,\mu_{k-1}-\mu_k)$, de dimensión $q=k-1$. Todo contraste $\sum c_i\mu_i$ con $\sum c_i=0$ se escribe $\sum_{i<k}c_i(\mu_i-\mu_k)$, porque $c_k=-\sum_{i<k}c_i$, es decir, $a^\top\psi$ con $a=(c_1,\dots,c_{k-1})$; y al revés, cada $a$ da un contraste. Además $a^\top Ma\,\sigma^2=\operatorname{Var}(a^\top\hat\psi)=\operatorname{Var}(\sum c_i\bar Y_i)=\sigma^2\sum c_i^2/n_i$.
 
 ∎
 
@@ -3160,7 +3160,7 @@ $$
 \text{FDR}=\sum_{i\in\mathcal I_0}\sum_{k=1}^m\frac1k\,P\bigl(p_i\le\tfrac{kq}m,\ R=k\bigr)=\sum_{i\in\mathcal I_0}\sum_{k=1}^m\frac1k\,P\bigl(p_i\le\tfrac{kq}m,\ R^{(i)}=k\bigr).
 $$
 
-Por la independencia y la uniformidad de $p_i$, cada término es $\frac1k\cdot\frac{kq}m\,P(R^{(i)}=k)=\frac qm P(R^{(i)}=k)$. Como $R^{(i)}\ge1$ siempre (con $p_i=0$ esa hipótesis se rechaza), $\sum_kP(R^{(i)}=k)=1$ y cada nula cierta aporta $q/m$. Sumando sobre las $m_0$ nulas ciertas, $\text{FDR}=m_0q/m$. $\blacksquare$
+Por la independencia y la uniformidad de $p_i$, cada término es $\frac1k\cdot\frac{kq}m\,P(R^{(i)}=k)=\frac qm P(R^{(i)}=k)$. Como $R^{(i)}\ge1$ siempre (con $p_i=0$ esa hipótesis se rechaza), $\sum_kP(R^{(i)}=k)=1$ y cada nula cierta aporta $q/m$. Sumando sobre las $m_0$ nulas ciertas, $\text{FDR}=m_0q/m$.
 
 ∎
 
@@ -3417,7 +3417,7 @@ El **residuo** (*residual*) es $e=(I-H)Y$, la parte de $Y$ perpendicular a $\ope
 
 **Proposición 7.2** (momentos de los residuos). Si $E\varepsilon=0$ y $\operatorname{Cov}\varepsilon=\sigma^2I$, entonces $Ee=0$, $\operatorname{Cov}e=\sigma^2(I-H)$ y $\operatorname{Cov}(e,\hat Y)=0$. En particular, $\operatorname{Var}e_i=\sigma^2(1-h_{ii})$.
 
-**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-var-e).** Como $(I-H)X=0$, $e=(I-H)(X\beta+\varepsilon)=(I-H)\varepsilon$, de media cero. Con $I-H$ simétrica e idempotente ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)), $\operatorname{Cov}e=(I-H)\sigma^2I(I-H)^\top=\sigma^2(I-H)$. Además $\hat Y=HY$, y $\operatorname{Cov}(e,\hat Y)=(I-H)\sigma^2I\,H=\sigma^2(H-H^2)=0$. $\blacksquare$
+**Demostración · [Proposición 7.2](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-var-e).** Como $(I-H)X=0$, $e=(I-H)(X\beta+\varepsilon)=(I-H)\varepsilon$, de media cero. Con $I-H$ simétrica e idempotente ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)), $\operatorname{Cov}e=(I-H)\sigma^2I(I-H)^\top=\sigma^2(I-H)$. Además $\hat Y=HY$, y $\operatorname{Cov}(e,\hat Y)=(I-H)\sigma^2I\,H=\sigma^2(H-H^2)=0$.
 
 ∎
 
@@ -3437,7 +3437,7 @@ Para calcular $s_{(i)}$ no hace falta reajustar el modelo $n$ veces. Todo sale d
 
 **Lema 7.4** (Sherman-Morrison). Si $A$ es invertible y $1-u^\top A^{-1}u\ne0$, entonces $(A-uu^\top)^{-1}=A^{-1}+\dfrac{A^{-1}uu^\top A^{-1}}{1-u^\top A^{-1}u}$.
 
-**Demostración · [Lema 7.4](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sm).** Con $c=u^\top A^{-1}u$, multiplica: $(A-uu^\top)\bigl(A^{-1}+\frac{A^{-1}uu^\top A^{-1}}{1-c}\bigr)=I+\frac{uu^\top A^{-1}}{1-c}-uu^\top A^{-1}-\frac{u\,c\,u^\top A^{-1}}{1-c}=I+uu^\top A^{-1}\,\frac{1-(1-c)-c}{1-c}=I$. $\blacksquare$
+**Demostración · [Lema 7.4](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sm).** Con $c=u^\top A^{-1}u$, multiplica: $(A-uu^\top)\bigl(A^{-1}+\frac{A^{-1}uu^\top A^{-1}}{1-c}\bigr)=I+\frac{uu^\top A^{-1}}{1-c}-uu^\top A^{-1}-\frac{u\,c\,u^\top A^{-1}}{1-c}=I+uu^\top A^{-1}\,\frac{1-(1-c)-c}{1-c}=I$.
 
 ∎
 
@@ -3460,7 +3460,7 @@ y como $-y_i(1-h_{ii})+\hat y_i-h_{ii}y_i=-(y_i-\hat y_i)=-e_i$, queda la primer
 Para la tercera, si $j\ne i$, $y_j-x_j^\top\hat\beta_{(i)}=e_j+h_{ji}e_i/(1-h_{ii})$. Al sumar los cuadrados sobre $j\ne i$ se usan dos hechos: $\sum_jh_{ji}e_j=(He)_i=0$, así que $\sum_{j\ne i}h_{ji}e_j=-h_{ii}e_i$; y $\sum_jh_{ji}^2=(H^2)_{ii}=h_{ii}$, así que $\sum_{j\ne i}h_{ji}^2=h_{ii}-h_{ii}^2$. Entonces
 
 $$
-\text{SCE}_{(i)}=(\text{SCE}-e_i^2)-\frac{2h_{ii}e_i^2}{1-h_{ii}}+\frac{e_i^2\,h_{ii}(1-h_{ii})}{(1-h_{ii})^2}=\text{SCE}-e_i^2\Bigl(1+\frac{h_{ii}}{1-h_{ii}}\Bigr)=\text{SCE}-\frac{e_i^2}{1-h_{ii}}.\qquad\blacksquare
+\text{SCE}_{(i)}=(\text{SCE}-e_i^2)-\frac{2h_{ii}e_i^2}{1-h_{ii}}+\frac{e_i^2\,h_{ii}(1-h_{ii})}{(1-h_{ii})^2}=\text{SCE}-e_i^2\Bigl(1+\frac{h_{ii}}{1-h_{ii}}\Bigr)=\text{SCE}-\frac{e_i^2}{1-h_{ii}}.
 $$
 
 ∎
@@ -3475,7 +3475,7 @@ $$
 \frac{(y_i-x_i^\top\hat\beta_{(i)})\sqrt{1-h_{ii}}/\sigma}{s_{(i)}/\sigma}\sim t_{n-p-1},
 $$
 
-y por la [Proposición 7.5](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sin-i) el numerador es $e_i/\sqrt{1-h_{ii}}$: el cociente es $t_i$. $\blacksquare$
+y por la [Proposición 7.5](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-sin-i) el numerador es $e_i/\sqrt{1-h_{ii}}$: el cociente es $t_i$.
 
 ∎
 
@@ -3503,7 +3503,7 @@ Con varias variables, el gráfico contra una $x_j$ mezcla su efecto con el de la
 
 **Proposición 7.8** (la pendiente del gráfico de residuos parciales). Si el modelo tiene intercepto, la recta de mínimos cuadrados de $e+\hat\beta_jx_j$ contra $x_j$ tiene pendiente exactamente $\hat\beta_j$.
 
-**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-parcial).** La pendiente es $\sum(x_{ij}-\bar x_j)(e_i+\hat\beta_jx_{ij})\big/\sum(x_{ij}-\bar x_j)^2$. Como $x_j$ y $\mathbf 1$ están en $\operatorname{col}(X)$ y $e$ es perpendicular a ese espacio, $\sum(x_{ij}-\bar x_j)e_i=0$, y queda $\hat\beta_j\sum(x_{ij}-\bar x_j)x_{ij}/\sum(x_{ij}-\bar x_j)^2=\hat\beta_j$. $\blacksquare$
+**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-parcial).** La pendiente es $\sum(x_{ij}-\bar x_j)(e_i+\hat\beta_jx_{ij})\big/\sum(x_{ij}-\bar x_j)^2$. Como $x_j$ y $\mathbf 1$ están en $\operatorname{col}(X)$ y $e$ es perpendicular a ese espacio, $\sum(x_{ij}-\bar x_j)e_i=0$, y queda $\hat\beta_j\sum(x_{ij}-\bar x_j)x_{ij}/\sum(x_{ij}-\bar x_j)^2=\hat\beta_j$.
 
 ∎
 
@@ -3537,7 +3537,7 @@ $$
 \ell(\beta,\sigma^2,\lambda)=-\frac n2\log(2\pi\sigma^2)-\frac{\|y^{(\lambda)}-X\beta\|^2}{2\sigma^2}+(\lambda-1)\sum\log y_i.
 $$
 
-Con $\lambda$ fijo, el máximo en $\beta$ es el de mínimos cuadrados y el máximo en $\sigma^2$ es $\text{SCE}(\lambda)/n$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). Al sustituir, el segundo término vale $-n/2$, una constante. $\blacksquare$
+Con $\lambda$ fijo, el máximo en $\beta$ es el de mínimos cuadrados y el máximo en $\sigma^2$ es $\text{SCE}(\lambda)/n$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). Al sustituir, el segundo término vale $-n/2$, una constante.
 
 ∎
 
@@ -3589,7 +3589,7 @@ Un **atípico** (*outlier*) es una observación con un residuo inusual: su $y$ n
 
 (b) Sea $J=\frac1n\mathbf 1\mathbf 1^\top$, la proyección sobre $\mathbf 1\in\operatorname{col}(X)$. Entonces $HJ=JH=J$ y $H-J$ es simétrica e idempotente: $(H-J)^2=H-J-J+J=H-J$. Su diagonal es no negativa por (a), y $h_{ii}-1/n\ge0$.
 
-(c) Con $X=[\mathbf 1\;x]$, $\operatorname{col}(X)$ tiene la base ortogonal $\mathbf 1$ y $x-\bar x\mathbf 1$, y $H$ es la suma de las proyecciones sobre cada una: $H=J+(x-\bar x\mathbf 1)(x-\bar x\mathbf 1)^\top/S_{xx}$. Su elemento $(i,i)$ es la fórmula. $\blacksquare$
+(c) Con $X=[\mathbf 1\;x]$, $\operatorname{col}(X)$ tiene la base ortogonal $\mathbf 1$ y $x-\bar x\mathbf 1$, y $H$ es la suma de las proyecciones sobre cada una: $H=J+(x-\bar x\mathbf 1)(x-\bar x\mathbf 1)^\top/S_{xx}$. Su elemento $(i,i)$ es la fórmula.
 
 ∎
 
@@ -3627,7 +3627,7 @@ $$
 (\hat\beta-\hat\beta_{(i)})^\top X^\top X(\hat\beta-\hat\beta_{(i)})=\frac{e_i^2}{(1-h_{ii})^2}\,x_i^\top(X^\top X)^{-1}X^\top X(X^\top X)^{-1}x_i=\frac{e_i^2\,h_{ii}}{(1-h_{ii})^2}.
 $$
 
-Al dividir por $p\,s^2$ y usar $r_i^2=e_i^2/\bigl(s^2(1-h_{ii})\bigr)$ queda la fórmula. $\blacksquare$
+Al dividir por $p\,s^2$ y usar $r_i^2=e_i^2/\bigl(s^2(1-h_{ii})\bigr)$ queda la fórmula.
 
 ∎
 
@@ -3763,7 +3763,7 @@ La idea: lo que $X_2$ hace sobre $Y$ no desaparece; la parte de $X_2$ que se par
 
 **Demostración · [Teorema 7.19](https://aaramirez.github.io/mate-modelos-lineales/07-diagnostico.html#glm07-omitida).** $E\,b_1=(X_1^\top X_1)^{-1}X_1^\top(X_1\beta_1+X_2\beta_2)=\beta_1+\Delta\beta_2$. La varianza es la de siempre, porque $b_1$ es lineal en $Y$ con $\operatorname{Cov}Y=\sigma^2I$. En el modelo completo, Frisch-Waugh-Lovell ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)) da $\hat\beta_1=(X_1^\top M_2X_1)^{-1}X_1^\top M_2Y$ con $M_2=I-H_2$, de varianza $\sigma^2(X_1^\top M_2X_1)^{-1}$. Como $X_1^\top X_1-X_1^\top M_2X_1=X_1^\top H_2X_1=(H_2X_1)^\top(H_2X_1)\succeq0$, y la inversión invierte el orden entre matrices definidas positivas, $(X_1^\top X_1)^{-1}\preceq(X_1^\top M_2X_1)^{-1}$.
 
-Para la SCE, $\text{SCE}_1=Y^\top(I-H_1)Y$ y $E\,Y^\top AY=\operatorname{tr}(A\operatorname{Cov}Y)+(EY)^\top A\,EY$. Con $A=I-H_1$, la traza da $\sigma^2(n-p_1)$, y como $(I-H_1)X_1=0$, el término de la media es $\beta_2^\top X_2^\top(I-H_1)X_2\beta_2\ge0$. $\blacksquare$
+Para la SCE, $\text{SCE}_1=Y^\top(I-H_1)Y$ y $E\,Y^\top AY=\operatorname{tr}(A\operatorname{Cov}Y)+(EY)^\top A\,EY$. Con $A=I-H_1$, la traza da $\sigma^2(n-p_1)$, y como $(I-H_1)X_1=0$, el término de la media es $\beta_2^\top X_2^\top(I-H_1)X_2\beta_2\ge0$.
 
 ∎
 
@@ -3926,7 +3926,7 @@ $$
 
 y $E\,s^2=\operatorname{tr}\bigl((I-H)\Sigma\bigr)/(n-p)$. En general, $s^2(X^\top X)^{-1}$ no estima bien la [(8.1)](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#eq:glm08-sandwich).
 
-**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-consec).** $\hat\beta=\beta+(X^\top X)^{-1}X^\top\varepsilon$, de media $\beta$. Con $A=(X^\top X)^{-1}X^\top$, $\operatorname{Var}\hat\beta=A\Sigma A^\top$, que es la fórmula. Para $s^2$, $\text{SCE}=\varepsilon^\top(I-H)\varepsilon$ y $E\,\varepsilon^\top M\varepsilon=\operatorname{tr}(M\Sigma)$ para cualquier $M$ fija. $\blacksquare$
+**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-consec).** $\hat\beta=\beta+(X^\top X)^{-1}X^\top\varepsilon$, de media $\beta$. Con $A=(X^\top X)^{-1}X^\top$, $\operatorname{Var}\hat\beta=A\Sigma A^\top$, que es la fórmula. Para $s^2$, $\text{SCE}=\varepsilon^\top(I-H)\varepsilon$ y $E\,\varepsilon^\top M\varepsilon=\operatorname{tr}(M\Sigma)$ para cualquier $M$ fija.
 
 ∎
 
@@ -4012,7 +4012,7 @@ $$
 (\tilde X^\top\tilde X)^{-1}\tilde X^\top\tilde Y=(X^\top P^\top PX)^{-1}X^\top P^\top PY=(X^\top V^{-1}X)^{-1}X^\top V^{-1}Y,
 $$
 
-con varianza $\sigma^2(\tilde X^\top\tilde X)^{-1}=\sigma^2(X^\top V^{-1}X)^{-1}$. Falta ver que la clase de estimadores es la misma: un estimador es lineal en $Y$, $CY$, si y solo si es lineal en $\tilde Y$, $CY=(CP^{-1})\tilde Y$, y la condición de insesgadez, $CX=I$, no depende de cómo se escriba. Entonces el MELI entre los lineales en $\tilde Y$ es el MELI entre los lineales en $Y$. Por último, el $s^2$ del modelo transformado es insesgado ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), y $\|\tilde Y-\tilde X\hat\beta\|^2=(Y-X\hat\beta)^\top P^\top P(Y-X\hat\beta)$, que es el numerador de $s^2_{\text{MCG}}$. $\blacksquare$
+con varianza $\sigma^2(\tilde X^\top\tilde X)^{-1}=\sigma^2(X^\top V^{-1}X)^{-1}$. Falta ver que la clase de estimadores es la misma: un estimador es lineal en $Y$, $CY$, si y solo si es lineal en $\tilde Y$, $CY=(CP^{-1})\tilde Y$, y la condición de insesgadez, $CX=I$, no depende de cómo se escriba. Entonces el MELI entre los lineales en $\tilde Y$ es el MELI entre los lineales en $Y$. Por último, el $s^2$ del modelo transformado es insesgado ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)), y $\|\tilde Y-\tilde X\hat\beta\|^2=(Y-X\hat\beta)^\top P^\top P(Y-X\hat\beta)$, que es el numerador de $s^2_{\text{MCG}}$.
 
 ∎
 
@@ -4165,7 +4165,7 @@ $$
 
 En particular, $d\approx2(1-r_1)$ y $0\le d\le4$ salvo el término de los bordes: $d$ cerca de 2 indica que no hay autocorrelación, cerca de 0, autocorrelación positiva, y cerca de 4, negativa.
 
-**Demostración · [Proposición 8.12](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-dw-r).** Al desarrollar el cuadrado, $\sum_{t=2}^n(e_t-e_{t-1})^2=\sum_{t=2}^ne_t^2+\sum_{t=1}^{n-1}e_t^2-2\sum_{t=2}^ne_te_{t-1}=\bigl(2\sum_{t=1}^ne_t^2-e_1^2-e_n^2\bigr)-2\sum_{t=2}^ne_te_{t-1}$. Al dividir por $\sum e_t^2$ queda la fórmula. $\blacksquare$
+**Demostración · [Proposición 8.12](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html#glm08-dw-r).** Al desarrollar el cuadrado, $\sum_{t=2}^n(e_t-e_{t-1})^2=\sum_{t=2}^ne_t^2+\sum_{t=1}^{n-1}e_t^2-2\sum_{t=2}^ne_te_{t-1}=\bigl(2\sum_{t=1}^ne_t^2-e_1^2-e_n^2\bigr)-2\sum_{t=2}^ne_te_{t-1}$. Al dividir por $\sum e_t^2$ queda la fórmula.
 
 ∎
 
@@ -4354,7 +4354,7 @@ $$
 
 la correlación entre $\hat\beta_1$ y $\hat\beta_2$ es $-r$, y los ejes de la elipse de confianza siguen las direcciones $(1,1)$ y $(1,-1)$, con varianzas $\sigma^2/[(n-1)(1+r)]$ y $\sigma^2/[(n-1)(1-r)]$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos).** Con $X=[\mathbf 1\;Z]$ y $Z=[z_1\;z_2]$, la inversa por bloques de $X^\top X$ da como bloque de las pendientes la inversa del complemento de Schur $Z^\top Z-Z^\top\mathbf 1(\mathbf 1^\top\mathbf 1)^{-1}\mathbf 1^\top Z$. Como las columnas tienen media cero, $Z^\top\mathbf 1=0$ y el complemento es $Z^\top Z=(n-1)\begin{pmatrix}1&r\\r&1\end{pmatrix}$, porque $z_j^\top z_j=(n-1)s_j^2=n-1$ y $z_1^\top z_2=(n-1)r$. Su inversa es la matriz de [(9.1)](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#eq:glm09-dos) dividida por $\sigma^2$, y $\operatorname{Var}\hat\beta=\sigma^2(X^\top X)^{-1}$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). La correlación es $-r/\sqrt{1\cdot1}=-r$. La matriz $\begin{pmatrix}1&-r\\-r&1\end{pmatrix}$ tiene vector propio $(1,1)$ con valor $1-r$ y $(1,-1)$ con valor $1+r$; al dividir por $1-r^2=(1-r)(1+r)$ quedan las dos varianzas del enunciado. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos).** Con $X=[\mathbf 1\;Z]$ y $Z=[z_1\;z_2]$, la inversa por bloques de $X^\top X$ da como bloque de las pendientes la inversa del complemento de Schur $Z^\top Z-Z^\top\mathbf 1(\mathbf 1^\top\mathbf 1)^{-1}\mathbf 1^\top Z$. Como las columnas tienen media cero, $Z^\top\mathbf 1=0$ y el complemento es $Z^\top Z=(n-1)\begin{pmatrix}1&r\\r&1\end{pmatrix}$, porque $z_j^\top z_j=(n-1)s_j^2=n-1$ y $z_1^\top z_2=(n-1)r$. Su inversa es la matriz de [(9.1)](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#eq:glm09-dos) dividida por $\sigma^2$, y $\operatorname{Var}\hat\beta=\sigma^2(X^\top X)^{-1}$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). La correlación es $-r/\sqrt{1\cdot1}=-r$. La matriz $\begin{pmatrix}1&-r\\-r&1\end{pmatrix}$ tiene vector propio $(1,1)$ con valor $1-r$ y $(1,-1)$ con valor $1+r$; al dividir por $1-r^2=(1-r)(1+r)$ quedan las dos varianzas del enunciado.
 
 ∎
 
@@ -4388,7 +4388,7 @@ $$
 \operatorname{Var}\hat\beta_j=\frac{\tilde x_j^\top(\sigma^2I)\tilde x_j}{(\tilde x_j^\top\tilde x_j)^2}=\frac{\sigma^2}{\|\tilde x_j\|^2}.
 $$
 
-Ahora, $\|\tilde x_j\|^2$ es la suma de cuadrados residual (*residual sum of squares*, SCE) de la regresión auxiliar de $x_j$ contra $X_{(j)}$, que tiene intercepto. Por la definición de $R^2$ del [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html), $\text{SCE}_j=(1-R_j^2)\,\text{SCT}_j$, con la suma de cuadrados total (*total sum of squares*, SCT), y $\text{SCT}_j=\sum_i(x_{ij}-\bar x_j)^2=(n-1)s_j^2$. $\blacksquare$
+Ahora, $\|\tilde x_j\|^2$ es la suma de cuadrados residual (*residual sum of squares*, SCE) de la regresión auxiliar de $x_j$ contra $X_{(j)}$, que tiene intercepto. Por la definición de $R^2$ del [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html), $\text{SCE}_j=(1-R_j^2)\,\text{SCT}_j$, con la suma de cuadrados total (*total sum of squares*, SCT), y $\text{SCT}_j=\sum_i(x_{ij}-\bar x_j)^2=(n-1)s_j^2$.
 
 ∎
 
@@ -4416,7 +4416,7 @@ $$
 
 Además, $\lambda_1=\min_{\|c\|=1}\|Zc\|^2/(n-1)$: el valor propio más chico es cero si y solo si hay multicolinealidad exacta.
 
-**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-espectral).** Por la [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos) generalizada (el mismo complemento de Schur con $m$ columnas centradas), $\operatorname{Var}\hat\beta=\sigma^2[(n-1)R]^{-1}$, y $R^{-1}=\sum_k\lambda_k^{-1}v_kv_k^\top$. Entonces $\operatorname{Var}(v_k^\top\hat\beta)=v_k^\top\operatorname{Var}(\hat\beta)v_k=\sigma^2/[(n-1)\lambda_k]$ por la ortonormalidad. La suma de los VIF es la traza de $R^{-1}$, porque $\text{VIF}_j=(R^{-1})_{jj}$, y la traza es la suma de los valores propios $1/\lambda_k$. Por último, $\|Zc\|^2=(n-1)\,c^\top Rc$ y el mínimo del cociente de Rayleigh $c^\top Rc$ sobre $\|c\|=1$ es $\lambda_1$, alcanzado en $v_1$; es cero si y solo si $Zv_1=0$. $\blacksquare$
+**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-espectral).** Por la [Proposición 9.4](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-dos) generalizada (el mismo complemento de Schur con $m$ columnas centradas), $\operatorname{Var}\hat\beta=\sigma^2[(n-1)R]^{-1}$, y $R^{-1}=\sum_k\lambda_k^{-1}v_kv_k^\top$. Entonces $\operatorname{Var}(v_k^\top\hat\beta)=v_k^\top\operatorname{Var}(\hat\beta)v_k=\sigma^2/[(n-1)\lambda_k]$ por la ortonormalidad. La suma de los VIF es la traza de $R^{-1}$, porque $\text{VIF}_j=(R^{-1})_{jj}$, y la traza es la suma de los valores propios $1/\lambda_k$. Por último, $\|Zc\|^2=(n-1)\,c^\top Rc$ y el mínimo del cociente de Rayleigh $c^\top Rc$ sobre $\|c\|=1$ es $\lambda_1$, alcanzado en $v_1$; es cero si y solo si $Zv_1=0$.
 
 ∎
 
@@ -4481,7 +4481,7 @@ $$
 
 así que $\Gamma_p=E\,\text{SCE}_p/\sigma^2-n+2p$, y $C_p$ es su estimador al reemplazar $\sigma^2$ por $s^2$. Un submodelo sin sesgo tiene $\Gamma_p=p$.
 
-**Demostración · [Proposición 9.13](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-cp-sesgo).** Para un vector aleatorio con media $\mu$ y varianza $\sigma^2I$, $E(Y^\top AY)=\sigma^2\operatorname{tr}A+\mu^\top A\mu$ ([Probabilidad, cap. 12](https://aaramirez.github.io/mate-probabilidad/12-momentos-de-vectores.html)). Con $A=I-H_p$, simétrica e idempotente de traza $n-p$, $\text{SCE}_p=Y^\top(I-H_p)Y$ tiene media $(n-p)\sigma^2+\mu^\top(I-H_p)\mu=(n-p)\sigma^2+\|(I-H_p)\mu\|^2$. Para $\Gamma_p$, $\hat Y-\mu=H_pY-\mu=H_p\varepsilon-(I-H_p)\mu$, con $\varepsilon=Y-\mu$. El término cruzado tiene media cero, así que $E\|\hat Y-\mu\|^2=E(\varepsilon^\top H_p\varepsilon)+\|(I-H_p)\mu\|^2=p\sigma^2+\|(I-H_p)\mu\|^2$. Restando, $\Gamma_p-E\,\text{SCE}_p/\sigma^2=p-(n-p)=2p-n$. $\blacksquare$
+**Demostración · [Proposición 9.13](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-cp-sesgo).** Para un vector aleatorio con media $\mu$ y varianza $\sigma^2I$, $E(Y^\top AY)=\sigma^2\operatorname{tr}A+\mu^\top A\mu$ ([Probabilidad, cap. 12](https://aaramirez.github.io/mate-probabilidad/12-momentos-de-vectores.html)). Con $A=I-H_p$, simétrica e idempotente de traza $n-p$, $\text{SCE}_p=Y^\top(I-H_p)Y$ tiene media $(n-p)\sigma^2+\mu^\top(I-H_p)\mu=(n-p)\sigma^2+\|(I-H_p)\mu\|^2$. Para $\Gamma_p$, $\hat Y-\mu=H_pY-\mu=H_p\varepsilon-(I-H_p)\mu$, con $\varepsilon=Y-\mu$. El término cruzado tiene media cero, así que $E\|\hat Y-\mu\|^2=E(\varepsilon^\top H_p\varepsilon)+\|(I-H_p)\mu\|^2=p\sigma^2+\|(I-H_p)\mu\|^2$. Restando, $\Gamma_p-E\,\text{SCE}_p/\sigma^2=p-(n-p)=2p-n$.
 
 ∎
 
@@ -4630,7 +4630,7 @@ Las pruebas t y F de los capítulos anteriores suponen que el modelo se fijó an
 
 **Proposición 9.15** (el nivel de la mejor de k). Si $z_1,\dots,z_k$ son estadísticos $N(0,1)$ independientes bajo $H_0$ (por ejemplo, las pruebas de $k$ candidatas ortogonales con $\sigma$ conocida) y se prueba solo la de mayor $|z_j|$ al nivel $\alpha$, la probabilidad de rechazar es $1-(1-\alpha)^k$.
 
-**Demostración · [Proposición 9.15](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-maximo).** Se rechaza si $\max_j|z_j|>z_{\alpha/2}$, y $P(\max_j|z_j|\le z_{\alpha/2})=\prod_jP(|z_j|\le z_{\alpha/2})=(1-\alpha)^k$ por la independencia. $\blacksquare$
+**Demostración · [Proposición 9.15](https://aaramirez.github.io/mate-modelos-lineales/09-multicolinealidad-y-seleccion.html#glm09-maximo).** Se rechaza si $\max_j|z_j|>z_{\alpha/2}$, y $P(\max_j|z_j|\le z_{\alpha/2})=\prod_jP(|z_j|\le z_{\alpha/2})=(1-\alpha)^k$ por la independencia.
 
 ∎
 
@@ -4810,7 +4810,7 @@ y cada $\delta_b$ es la diferencia en $\log(\text{precio})$ entre el barrio $b$ 
 
 **Proposición 10.3** (la trampa de las indicadoras). Sea $X$ la matriz con la columna de unos, las indicadoras de los $K$ niveles de un factor y otras columnas $W$, y supón que la matriz sin la indicadora de un nivel tiene rango completo. Entonces el núcleo de $X$ es la recta generada por $v$, el vector con $1$ en el intercepto, $-1$ en cada indicadora y $0$ en $W$. En particular, el rango de $X$ es $p-1$, $X^\top X$ no tiene inversa, y $\beta$ y $\beta+cv$ dan el mismo $X\beta$ para todo $c$.
 
-**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-trampa).** Cada observación está en exactamente un nivel, así que $\sum_bD_b=\mathbf 1$ y $Xv=\mathbf 1-\sum_bD_b=0$: $v$ está en el núcleo. Sea ahora $c$ con $Xc=0$ y sea $c_K$ su coordenada en la indicadora del nivel $K$. El vector $c'=c+c_Kv$ tiene coordenada $0$ en esa indicadora y cumple $Xc'=0$, así que es un vector del núcleo de la matriz sin esa columna, que tiene rango completo: $c'=0$ y $c=-c_Kv$. El núcleo tiene dimensión 1 y, por el teorema de la dimensión, el rango es $p-1$. Como $X^\top Xu=0$ implica $\|Xu\|^2=0$, el núcleo de $X^\top X$ es el de $X$, y $X^\top X$ es singular. $\blacksquare$
+**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-trampa).** Cada observación está en exactamente un nivel, así que $\sum_bD_b=\mathbf 1$ y $Xv=\mathbf 1-\sum_bD_b=0$: $v$ está en el núcleo. Sea ahora $c$ con $Xc=0$ y sea $c_K$ su coordenada en la indicadora del nivel $K$. El vector $c'=c+c_Kv$ tiene coordenada $0$ en esa indicadora y cumple $Xc'=0$, así que es un vector del núcleo de la matriz sin esa columna, que tiene rango completo: $c'=0$ y $c=-c_Kv$. El núcleo tiene dimensión 1 y, por el teorema de la dimensión, el rango es $p-1$. Como $X^\top Xu=0$ implica $\|Xu\|^2=0$, el núcleo de $X^\top X$ es el de $X$, y $X^\top X$ es singular.
 
 ∎
 
@@ -4834,7 +4834,7 @@ Borrar una indicadora es una de varias formas de escribir el factor. En general,
 
 **Proposición 10.4** (todas las codificaciones ajustan lo mismo). Si la matriz $K\times K$ $[\mathbf 1_K\;C]$ es invertible, entonces $\operatorname{col}([W\;\mathbf 1\;ZC])=\operatorname{col}([W\;Z])$ para cualquier matriz $W$ de otras variables. Por lo tanto, todas esas codificaciones dan los mismos $\hat Y$, la misma SCE, las mismas predicciones y la misma F para el factor.
 
-**Demostración · [Proposición 10.4](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-codificaciones).** Como $Z\mathbf 1_K=\mathbf 1$, se tiene $[\mathbf 1\;ZC]=Z[\mathbf 1_K\;C]$. Si $[\mathbf 1_K\;C]$ es invertible, $Z=[\mathbf 1\;ZC][\mathbf 1_K\;C]^{-1}$, así que cada columna de $Z$ es combinación de las de $[\mathbf 1\;ZC]$ y al revés: los dos espacios columna coinciden, y agregar las mismas columnas $W$ a los dos no cambia la igualdad. La proyección, la SCE y la F del factor (que compara con el modelo sin el factor, el mismo en todos los casos) dependen solo del espacio columna. $\blacksquare$
+**Demostración · [Proposición 10.4](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-codificaciones).** Como $Z\mathbf 1_K=\mathbf 1$, se tiene $[\mathbf 1\;ZC]=Z[\mathbf 1_K\;C]$. Si $[\mathbf 1_K\;C]$ es invertible, $Z=[\mathbf 1\;ZC][\mathbf 1_K\;C]^{-1}$, así que cada columna de $Z$ es combinación de las de $[\mathbf 1\;ZC]$ y al revés: los dos espacios columna coinciden, y agregar las mismas columnas $W$ a los dos no cambia la igualdad. La proyección, la SCE y la F del factor (que compara con el modelo sin el factor, el mismo en todos los casos) dependen solo del espacio columna.
 
 ∎
 
@@ -4997,7 +4997,7 @@ La **media ajustada** del grupo $i$ en $x_0$ es $\hat\alpha_i+\hat\beta x_0=\bar
 
 La idea: dentro de cada grupo, la pendiente se mide con las desviaciones respecto de la media del grupo, y se combinan los grupos con pesos $S_{xx,i}$.
 
-**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-ancova).** Las columnas del modelo son las $K$ indicadoras y $x$. Por Frisch-Waugh-Lovell ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)), $\hat\beta$ es la pendiente de la regresión del residuo de $y$ contra el residuo de $x$, ambos respecto de las indicadoras. Proyectar sobre $\operatorname{col}(Z)$ reemplaza cada valor por la media de su grupo, así que los residuos son $x_{ij}-\bar x_i$ y $y_{ij}-\bar y_i$, y la pendiente sin intercepto entre ellos es $\sum_{i,j}(x_{ij}-\bar x_i)(y_{ij}-\bar y_i)/\sum_{i,j}(x_{ij}-\bar x_i)^2$. La ecuación normal de la indicadora del grupo $i$ es $\sum_j(y_{ij}-\hat\alpha_i-\hat\beta x_{ij})=0$, es decir, $\hat\alpha_i=\bar y_i-\hat\beta\bar x_i$. La diferencia y la media ajustada salen de restar y de evaluar. $\blacksquare$
+**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-ancova).** Las columnas del modelo son las $K$ indicadoras y $x$. Por Frisch-Waugh-Lovell ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)), $\hat\beta$ es la pendiente de la regresión del residuo de $y$ contra el residuo de $x$, ambos respecto de las indicadoras. Proyectar sobre $\operatorname{col}(Z)$ reemplaza cada valor por la media de su grupo, así que los residuos son $x_{ij}-\bar x_i$ y $y_{ij}-\bar y_i$, y la pendiente sin intercepto entre ellos es $\sum_{i,j}(x_{ij}-\bar x_i)(y_{ij}-\bar y_i)/\sum_{i,j}(x_{ij}-\bar x_i)^2$. La ecuación normal de la indicadora del grupo $i$ es $\sum_j(y_{ij}-\hat\alpha_i-\hat\beta x_{ij})=0$, es decir, $\hat\alpha_i=\bar y_i-\hat\beta\bar x_i$. La diferencia y la media ajustada salen de restar y de evaluar.
 
 ∎
 
@@ -5023,7 +5023,7 @@ $$
 
 y $F$ es la prueba de $H_0:\delta=0$ en el modelo $Y=X\beta+(DX)\delta+\varepsilon$, donde $D$ es la indicadora del grupo 2 y $DX$ multiplica cada fila de $X$ por $D$.
 
-**Demostración · [Proposición 10.8](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-chow).** Ordena las filas por grupo. El modelo con $\delta$ tiene matriz $\begin{pmatrix}X_1&0\\X_2&X_2\end{pmatrix}$, que por la transformación invertible $(\beta,\delta)\mapsto(\beta,\beta+\delta)$ genera el mismo espacio columna que $M=\begin{pmatrix}X_1&0\\0&X_2\end{pmatrix}$. Las dos columnas de bloques de $M$ son ortogonales, porque se apoyan en filas distintas, así que la proyección sobre $\operatorname{col}(M)$ es la suma de las proyecciones de cada grupo sobre su propio espacio, y la SCE del modelo completo es $\text{SCE}_1+\text{SCE}_2$, con $n-2k$ grados de libertad. Con $\delta=0$ queda $\operatorname{col}(X)$, la recta común, con $\text{SCE}_c$. La nula $\delta=0$ es $C\theta=0$ con $q=k$ restricciones, y la prueba F del [cap. 5](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html), por diferencia de sumas de cuadrados, es [(10.4)](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#eq:glm10-chow) con distribución $F_{k,n-2k}$. $\blacksquare$
+**Demostración · [Proposición 10.8](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#glm10-chow).** Ordena las filas por grupo. El modelo con $\delta$ tiene matriz $\begin{pmatrix}X_1&0\\X_2&X_2\end{pmatrix}$, que por la transformación invertible $(\beta,\delta)\mapsto(\beta,\beta+\delta)$ genera el mismo espacio columna que $M=\begin{pmatrix}X_1&0\\0&X_2\end{pmatrix}$. Las dos columnas de bloques de $M$ son ortogonales, porque se apoyan en filas distintas, así que la proyección sobre $\operatorname{col}(M)$ es la suma de las proyecciones de cada grupo sobre su propio espacio, y la SCE del modelo completo es $\text{SCE}_1+\text{SCE}_2$, con $n-2k$ grados de libertad. Con $\delta=0$ queda $\operatorname{col}(X)$, la recta común, con $\text{SCE}_c$. La nula $\delta=0$ es $C\theta=0$ con $q=k$ restricciones, y la prueba F del [cap. 5](https://aaramirez.github.io/mate-modelos-lineales/05-hipotesis-lineal-general.html), por diferencia de sumas de cuadrados, es [(10.4)](https://aaramirez.github.io/mate-modelos-lineales/10-variables-cualitativas.html#eq:glm10-chow) con distribución $F_{k,n-2k}$.
 
 ∎
 
@@ -5192,7 +5192,7 @@ Un riesgo de $0{,}5$ es una ventaja de 1 («uno a uno»); un riesgo de $0{,}2$, 
 
 **Proposición 11.4** (la razón de ventajas exagera el riesgo relativo). $\mathrm{OR}=\mathrm{RR}\cdot\dfrac{1-p_0}{1-p_1}$. En consecuencia, si $p_1<p_0$ entonces $\mathrm{OR}<\mathrm{RR}<1$; si $p_1>p_0$, $\mathrm{OR}>\mathrm{RR}>1$; y si $p_0,p_1\to0$ con $\mathrm{RR}$ fijo, $\mathrm{OR}\to\mathrm{RR}$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-or-rr).** La identidad es reordenar [(11.1)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-rr-or): $\mathrm{OR}=\frac{p_1}{p_0}\cdot\frac{1-p_0}{1-p_1}$. Si $p_1<p_0$, entonces $1-p_0<1-p_1$ y el factor $(1-p_0)/(1-p_1)$ es menor que 1, así que $\mathrm{OR}<\mathrm{RR}$, y $\mathrm{RR}<1$ por hipótesis. El caso $p_1>p_0$ es simétrico. Con $\mathrm{RR}$ fijo y $p_0\to0$, también $p_1=\mathrm{RR}\,p_0\to0$, y el factor tiende a $1/1=1$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-or-rr).** La identidad es reordenar [(11.1)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-rr-or): $\mathrm{OR}=\frac{p_1}{p_0}\cdot\frac{1-p_0}{1-p_1}$. Si $p_1<p_0$, entonces $1-p_0<1-p_1$ y el factor $(1-p_0)/(1-p_1)$ es menor que 1, así que $\mathrm{OR}<\mathrm{RR}$, y $\mathrm{RR}<1$ por hipótesis. El caso $p_1>p_0$ es simétrico. Con $\mathrm{RR}$ fijo y $p_0\to0$, también $p_1=\mathrm{RR}\,p_0\to0$, y el factor tiende a $1/1=1$.
 
 ∎
 
@@ -5232,7 +5232,7 @@ $$
 
 que nunca supera $|\beta_j|/4$ en valor absoluto.
 
-**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-interpretacion).** La ventaja es $p/(1-p)=e^{x^\top\beta}$. Al cambiar $x_j$ por $x_j+1$, el exponente sube $\beta_j$ y la ventaja queda multiplicada por $e^{\beta_j}$, sin importar el valor de las demás variables. Para la derivada, $\sigma'(\eta)=e^{-\eta}/(1+e^{-\eta})^2=\sigma(\eta)\bigl(1-\sigma(\eta)\bigr)$, y por la regla de la cadena $\partial p_i/\partial x_{ij}=\sigma'(\eta_i)\beta_j$. Como $p(1-p)\le\frac14$, con igualdad en $p=\frac12$, la cota sigue. $\blacksquare$
+**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-interpretacion).** La ventaja es $p/(1-p)=e^{x^\top\beta}$. Al cambiar $x_j$ por $x_j+1$, el exponente sube $\beta_j$ y la ventaja queda multiplicada por $e^{\beta_j}$, sin importar el valor de las demás variables. Para la derivada, $\sigma'(\eta)=e^{-\eta}/(1+e^{-\eta})^2=\sigma(\eta)\bigl(1-\sigma(\eta)\bigr)$, y por la regla de la cadena $\partial p_i/\partial x_{ij}=\sigma'(\eta_i)\beta_j$. Como $p(1-p)\le\frac14$, con igualdad en $p=\frac12$, la cota sigue.
 
 ∎
 
@@ -5277,7 +5277,7 @@ $$
 
 La matriz hessiana no depende de $y$, así que la información observada y la esperada coinciden. Si $X$ tiene rango $p$, $\ell$ es estrictamente cóncava y tiene a lo sumo un máximo.
 
-**Demostración · [Proposición 11.8](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-score).** Por [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik), $\partial\ell/\partial\eta_i=y_i-e^{\eta_i}/(1+e^{\eta_i})=y_i-p_i$, y $\partial\eta_i/\partial\beta=x_i$; por la regla de la cadena, $U(\beta)=\sum_i(y_i-p_i)x_i=X^\top(y-\mu)$. Derivando otra vez, $\partial p_i/\partial\beta^\top=p_i(1-p_i)x_i^\top$, así que $\nabla^2\ell=-\sum_ip_i(1-p_i)x_ix_i^\top=-X^\top WX$, que no contiene $y$. Para $v\ne0$, $v^\top X^\top WXv=\sum_ip_i(1-p_i)(x_i^\top v)^2\ge0$; como cada $p_i(1-p_i)>0$, la suma es cero solo si $Xv=0$, imposible con rango $p$. La hessiana es definida negativa en todo punto y $\ell$ es estrictamente cóncava; una función estrictamente cóncava no puede tener dos máximos, porque en el segmento que los une tomaría valores mayores. $\blacksquare$
+**Demostración · [Proposición 11.8](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-score).** Por [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik), $\partial\ell/\partial\eta_i=y_i-e^{\eta_i}/(1+e^{\eta_i})=y_i-p_i$, y $\partial\eta_i/\partial\beta=x_i$; por la regla de la cadena, $U(\beta)=\sum_i(y_i-p_i)x_i=X^\top(y-\mu)$. Derivando otra vez, $\partial p_i/\partial\beta^\top=p_i(1-p_i)x_i^\top$, así que $\nabla^2\ell=-\sum_ip_i(1-p_i)x_ix_i^\top=-X^\top WX$, que no contiene $y$. Para $v\ne0$, $v^\top X^\top WXv=\sum_ip_i(1-p_i)(x_i^\top v)^2\ge0$; como cada $p_i(1-p_i)>0$, la suma es cero solo si $Xv=0$, imposible con rango $p$. La hessiana es definida negativa en todo punto y $\ell$ es estrictamente cóncava; una función estrictamente cóncava no puede tener dos máximos, porque en el segmento que los une tomaría valores mayores.
 
 ∎
 
@@ -5299,7 +5299,7 @@ $$
 \beta^{(t+1)}=\beta^{(t)}+(X^\top W_tX)^{-1}X^\top(y-\mu^{(t)})=(X^\top W_tX)^{-1}\bigl[X^\top W_tX\beta^{(t)}+X^\top W_tW_t^{-1}(y-\mu^{(t)})\bigr],
 $$
 
-y como $X\beta^{(t)}=\eta^{(t)}$, el corchete es $X^\top W_t\bigl(\eta^{(t)}+W_t^{-1}(y-\mu^{(t)})\bigr)=X^\top W_tz^{(t)}$. La expresión $(X^\top WX)^{-1}X^\top Wz$ es el estimador de mínimos cuadrados ponderados del [cap. 8](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html), que minimiza $\sum_iw_i(z_i-x_i^\top\beta)^2$. El *scoring* de Fisher reemplaza $-\nabla^2\ell$ por su esperanza, que aquí es la misma matriz. $\blacksquare$
+y como $X\beta^{(t)}=\eta^{(t)}$, el corchete es $X^\top W_t\bigl(\eta^{(t)}+W_t^{-1}(y-\mu^{(t)})\bigr)=X^\top W_tz^{(t)}$. La expresión $(X^\top WX)^{-1}X^\top Wz$ es el estimador de mínimos cuadrados ponderados del [cap. 8](https://aaramirez.github.io/mate-modelos-lineales/08-heterocedasticidad-y-autocorrelacion.html), que minimiza $\sum_iw_i(z_i-x_i^\top\beta)^2$. El *scoring* de Fisher reemplaza $-\nabla^2\ell$ por su esperanza, que aquí es la misma matriz.
 
 ∎
 
@@ -5444,7 +5444,7 @@ La Bernoulli: $p^y(1-p)^{1-y}=\exp\{y\log\frac p{1-p}+\log(1-p)\}$, con $\theta=
 
 **Proposición 11.14** (media y varianza en la familia exponencial). Si $Y$ tiene la densidad [(11.8)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-familia), entonces $E\,Y=b'(\theta)$ y $\operatorname{Var}Y=\phi\,b''(\theta)$.
 
-**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-momentos).** Se supone que se puede derivar bajo la integral (es así en el interior del espacio de parámetros de una familia exponencial). Derivar $\int f(y;\theta,\phi)\,dy=1$ respecto de $\theta$ da $\int\frac{y-b'(\theta)}{\phi}f\,dy=0$, es decir, $E\,Y=b'(\theta)$. Derivar otra vez da $\int\Bigl[-\frac{b''(\theta)}{\phi}+\frac{(y-b'(\theta))^2}{\phi^2}\Bigr]f\,dy=0$, es decir, $\operatorname{Var}Y=E(Y-b'(\theta))^2=\phi\,b''(\theta)$. Con masas en lugar de densidades, las integrales son sumas. $\blacksquare$
+**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-momentos).** Se supone que se puede derivar bajo la integral (es así en el interior del espacio de parámetros de una familia exponencial). Derivar $\int f(y;\theta,\phi)\,dy=1$ respecto de $\theta$ da $\int\frac{y-b'(\theta)}{\phi}f\,dy=0$, es decir, $E\,Y=b'(\theta)$. Derivar otra vez da $\int\Bigl[-\frac{b''(\theta)}{\phi}+\frac{(y-b'(\theta))^2}{\phi^2}\Bigr]f\,dy=0$, es decir, $\operatorname{Var}Y=E(Y-b'(\theta))^2=\phi\,b''(\theta)$. Con masas en lugar de densidades, las integrales son sumas.
 
 ∎
 
@@ -5468,7 +5468,7 @@ $$
 \frac{\partial\ell_i}{\partial\beta}=\frac{y_i-b'(\theta_i)}{\phi}\,\frac{d\theta_i}{d\mu_i}\,\frac{d\mu_i}{d\eta_i}\,x_i=\frac{y_i-\mu_i}{\phi\,V(\mu_i)\,g'(\mu_i)}\,x_i,
 $$
 
-porque $d\mu/d\theta=b''(\theta)=V(\mu)$ y $d\mu/d\eta=1/g'(\mu)$. Con $w_i$ de [(11.9)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-pesos), el *score* es $U=\frac1\phi X^\top W\bigl(\text{diag}\,g'(\mu_i)\bigr)(y-\mu)$. La información esperada es $\operatorname{Var}U$: como $\operatorname{Var}Y_i=\phi V(\mu_i)$ y las $Y_i$ son independientes, $\operatorname{Var}U=\frac1{\phi^2}\sum_i\frac{\phi V(\mu_i)}{V(\mu_i)^2g'(\mu_i)^2}x_ix_i^\top=\frac1\phi X^\top WX$. El paso de *scoring* $\beta+(\frac1\phi X^\top WX)^{-1}U$ es, igual que en la demostración del [Teorema 11.9](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls), $(X^\top WX)^{-1}X^\top Wz$, con $z=\eta+\operatorname{diag}(g'(\mu_i))(y-\mu)$; el $\phi$ se cancela. Con el enlace canónico, $\theta_i=\eta_i$ y $\partial\ell_i/\partial\beta=(y_i-\mu_i)x_i/\phi$; su derivada es $-V(\mu_i)x_ix_i^\top/\phi$, que no depende de $y_i$, así que la hessiana es menos la información esperada. $\blacksquare$
+porque $d\mu/d\theta=b''(\theta)=V(\mu)$ y $d\mu/d\eta=1/g'(\mu)$. Con $w_i$ de [(11.9)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-pesos), el *score* es $U=\frac1\phi X^\top W\bigl(\text{diag}\,g'(\mu_i)\bigr)(y-\mu)$. La información esperada es $\operatorname{Var}U$: como $\operatorname{Var}Y_i=\phi V(\mu_i)$ y las $Y_i$ son independientes, $\operatorname{Var}U=\frac1{\phi^2}\sum_i\frac{\phi V(\mu_i)}{V(\mu_i)^2g'(\mu_i)^2}x_ix_i^\top=\frac1\phi X^\top WX$. El paso de *scoring* $\beta+(\frac1\phi X^\top WX)^{-1}U$ es, igual que en la demostración del [Teorema 11.9](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls), $(X^\top WX)^{-1}X^\top Wz$, con $z=\eta+\operatorname{diag}(g'(\mu_i))(y-\mu)$; el $\phi$ se cancela. Con el enlace canónico, $\theta_i=\eta_i$ y $\partial\ell_i/\partial\beta=(y_i-\mu_i)x_i/\phi$; su derivada es $-V(\mu_i)x_ix_i^\top/\phi$, que no depende de $y_i$, así que la hessiana es menos la información esperada.
 
 ∎
 
@@ -5496,7 +5496,7 @@ donde $\ell_{\text{sat}}$ es la log-verosimilitud del modelo saturado ($\hat\mu_
 
 **Proposición 11.19** (tres devianzas). Para la normal con enlace identidad, $D=\sum(y_i-\hat\mu_i)^2=\text{SCE}$. Para la Poisson, $D=2\sum_i\bigl[y_i\log(y_i/\hat\mu_i)-(y_i-\hat\mu_i)\bigr]$, con $0\log0=0$. Para la Bernoulli, $D=-2\ell(\hat\beta)$.
 
-**Demostración · [Proposición 11.19](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-devianzas).** **Normal.** $\ell=-\frac1{2\sigma^2}\sum(y_i-\mu_i)^2+c$, con el mismo $c$ en los dos modelos; en el saturado la suma es cero, y $D=2\sigma^2\cdot\frac1{2\sigma^2}\sum(y_i-\hat\mu_i)^2$. **Poisson.** $\ell=\sum(y_i\log\mu_i-\mu_i-\log y_i!)$ y $\phi=1$; restando la del ajustado a la del saturado ($\mu_i=y_i$), los $\log y_i!$ se cancelan y queda $\sum[y_i\log y_i-y_i-y_i\log\hat\mu_i+\hat\mu_i]$. **Bernoulli.** En el saturado, cada término $y_i\log y_i+(1-y_i)\log(1-y_i)$ vale 0 con $y_i\in\{0,1\}$, así que $\ell_{\text{sat}}=0$. $\blacksquare$
+**Demostración · [Proposición 11.19](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-devianzas).** **Normal.** $\ell=-\frac1{2\sigma^2}\sum(y_i-\mu_i)^2+c$, con el mismo $c$ en los dos modelos; en el saturado la suma es cero, y $D=2\sigma^2\cdot\frac1{2\sigma^2}\sum(y_i-\hat\mu_i)^2$. **Poisson.** $\ell=\sum(y_i\log\mu_i-\mu_i-\log y_i!)$ y $\phi=1$; restando la del ajustado a la del saturado ($\mu_i=y_i$), los $\log y_i!$ se cancelan y queda $\sum[y_i\log y_i-y_i-y_i\log\hat\mu_i+\hat\mu_i]$. **Bernoulli.** En el saturado, cada término $y_i\log y_i+(1-y_i)\log(1-y_i)$ vale 0 con $y_i\in\{0,1\}$, así que $\ell_{\text{sat}}=0$.
 
 ∎
 
@@ -5520,7 +5520,7 @@ Con las visitas, $X^2/(n-p)=3025{,}5/997=3{,}03$. La sobredispersión no es una 
 
 **Proposición 11.21** (cuasi-verosimilitud). Si solo se supone $E\,Y_i=\mu_i(\beta)$ y $\operatorname{Var}Y_i=\phi V(\mu_i)$, las ecuaciones $X^\top W\operatorname{diag}(g'(\mu_i))(y-\mu)=0$ siguen teniendo esperanza cero en el $\beta$ verdadero, su solución $\hat\beta$ no depende de $\phi$, y su covarianza asintótica es $\phi\,(X^\top WX)^{-1}$: la de la Poisson multiplicada por $\phi$.
 
-**Demostración · [Proposición 11.21](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-cuasi).** Sea $\psi(\beta)=X^\top W\operatorname{diag}(g'(\mu_i))(y-\mu)$, la función de estimación. Su esperanza es cero porque $E(y-\mu)=0$, sin usar la distribución. Multiplicar por la constante $1/\phi$ no cambia sus raíces: $\hat\beta$ es el de la Poisson. Por la misma cuenta de la demostración del [Teorema 11.16](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls-general), que usa solo la varianza, $\operatorname{Var}\psi=\phi\,X^\top WX$, y la esperanza de menos su derivada es $X^\top WX$ (los términos con $y-\mu$ tienen esperanza cero). El desarrollo de Taylor $0=\psi(\hat\beta)\approx\psi(\beta)-X^\top WX(\hat\beta-\beta)$ da $\hat\beta-\beta\approx(X^\top WX)^{-1}\psi(\beta)$, de covarianza $(X^\top WX)^{-1}\phi X^\top WX(X^\top WX)^{-1}=\phi(X^\top WX)^{-1}$. $\blacksquare$
+**Demostración · [Proposición 11.21](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-cuasi).** Sea $\psi(\beta)=X^\top W\operatorname{diag}(g'(\mu_i))(y-\mu)$, la función de estimación. Su esperanza es cero porque $E(y-\mu)=0$, sin usar la distribución. Multiplicar por la constante $1/\phi$ no cambia sus raíces: $\hat\beta$ es el de la Poisson. Por la misma cuenta de la demostración del [Teorema 11.16](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-irls-general), que usa solo la varianza, $\operatorname{Var}\psi=\phi\,X^\top WX$, y la esperanza de menos su derivada es $X^\top WX$ (los términos con $y-\mu$ tienen esperanza cero). El desarrollo de Taylor $0=\psi(\hat\beta)\approx\psi(\beta)-X^\top WX(\hat\beta-\beta)$ da $\hat\beta-\beta\approx(X^\top WX)^{-1}\psi(\beta)$, de covarianza $(X^\top WX)^{-1}\phi X^\top WX(X^\top WX)^{-1}=\phi(X^\top WX)^{-1}$.
 
 ∎
 
@@ -5542,7 +5542,7 @@ La segunda manera de equivocarse está en la logística y es más sutil: los dat
 
 **Proposición 11.23** (con separación completa no hay EMV). Si los datos tienen separación completa con $b$, entonces $\ell(cb)\to0$ cuando $c\to\infty$, mientras que $\ell(\beta)<0$ para todo $\beta$. La log-verosimilitud no alcanza su supremo y el EMV no existe.
 
-**Demostración · [Proposición 11.23](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-sin-emv).** Cada término de [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik) es $\log p_i<0$ si $y_i=1$ o $\log(1-p_i)<0$ si $y_i=0$, porque $0<p_i<1$; así que $\ell(\beta)<0$ para todo $\beta$. Con $\beta=cb$, si $y_i=1$ entonces $\eta_i=c\,x_i^\top b\to+\infty$ y $\log p_i\to0$; si $y_i=0$, $\eta_i\to-\infty$ y $\log(1-p_i)\to0$. La suma finita tiende a 0, que es el supremo y no se alcanza. $\blacksquare$
+**Demostración · [Proposición 11.23](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#glm11-sin-emv).** Cada término de [(11.4)](https://aaramirez.github.io/mate-modelos-lineales/11-regresion-logistica-y-glm.html#eq:glm11-loglik) es $\log p_i<0$ si $y_i=1$ o $\log(1-p_i)<0$ si $y_i=0$, porque $0<p_i<1$; así que $\ell(\beta)<0$ para todo $\beta$. Con $\beta=cb$, si $y_i=1$ entonces $\eta_i=c\,x_i^\top b\to+\infty$ y $\log p_i\to0$; si $y_i=0$, $\eta_i\to-\infty$ y $\log(1-p_i)\to0$. La suma finita tiende a 0, que es el supremo y no se alcanza.
 
 ∎
 
@@ -5709,7 +5709,7 @@ $$
 \rho=\frac{\sigma_a^2}{\sigma_a^2+\sigma^2}.\tag{12.2}
 $$
 
-**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-cov).** Por la independencia, $\operatorname{Var}(a_i+\varepsilon_{ij})=\sigma_a^2+\sigma^2$. Para $j\ne j'$, $\operatorname{Cov}(a_i+\varepsilon_{ij},a_i+\varepsilon_{ij'})=\operatorname{Var}a_i+0+0+0=\sigma_a^2$, porque los demás pares son independientes. Con $i\ne i'$ no hay término común y la covarianza es cero. Así, el bloque del grupo $i$ tiene $\sigma_a^2+\sigma^2$ en la diagonal y $\sigma_a^2$ fuera, que es $\sigma^2I+\sigma_a^2J$. El vector $y$ es una transformación lineal del vector normal de los $a_i$ y $\varepsilon_{ij}$, así que es normal multivariante ([Probabilidad, cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)). La correlación es la covarianza dividida por el producto de las desviaciones, $\sigma_a^2/(\sigma_a^2+\sigma^2)$. $\blacksquare$
+**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-cov).** Por la independencia, $\operatorname{Var}(a_i+\varepsilon_{ij})=\sigma_a^2+\sigma^2$. Para $j\ne j'$, $\operatorname{Cov}(a_i+\varepsilon_{ij},a_i+\varepsilon_{ij'})=\operatorname{Var}a_i+0+0+0=\sigma_a^2$, porque los demás pares son independientes. Con $i\ne i'$ no hay término común y la covarianza es cero. Así, el bloque del grupo $i$ tiene $\sigma_a^2+\sigma^2$ en la diagonal y $\sigma_a^2$ fuera, que es $\sigma^2I+\sigma_a^2J$. El vector $y$ es una transformación lineal del vector normal de los $a_i$ y $\varepsilon_{ij}$, así que es normal multivariante ([Probabilidad, cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)). La correlación es la covarianza dividida por el producto de las desviaciones, $\sigma_a^2/(\sigma_a^2+\sigma^2)$.
 
 ∎
 
@@ -5749,7 +5749,7 @@ $$
 E\,\text{SCA}=\sum_in_iv_i-\frac{\sum_in_i^2v_i}{N}=\sum_iv_in_i\Bigl(1-\frac{n_i}N\Bigr).
 $$
 
-Con $v_i=\sigma_a^2+\sigma^2/n_i$: el término de $\sigma_a^2$ es $\sigma_a^2\bigl(N-\sum n_i^2/N\bigr)$ y el de $\sigma^2$ es $\sigma^2\sum_i(1-n_i/N)=\sigma^2(k-1)$. Dividiendo por $k-1$ sale [(12.3)](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#eq:glm12-ecm). Si $n_i=n$, $N=kn$ y $n_0=(kn-kn^2/(kn))/(k-1)=n$. $\blacksquare$
+Con $v_i=\sigma_a^2+\sigma^2/n_i$: el término de $\sigma_a^2$ es $\sigma_a^2\bigl(N-\sum n_i^2/N\bigr)$ y el de $\sigma^2$ es $\sigma^2\sum_i(1-n_i/N)=\sigma^2(k-1)$. Dividiendo por $k-1$ sale [(12.3)](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#eq:glm12-ecm). Si $n_i=n$, $N=kn$ y $n_0=(kn-kn^2/(kn))/(k-1)=n$.
 
 ∎
 
@@ -5771,7 +5771,7 @@ $$
 P\Bigl(F_{k-1,\,k(n-1)}<\frac{1}{1+n\gamma}\Bigr).\tag{12.5}
 $$
 
-**Demostración · [Proposición 12.6](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-negativo).** Con grupos iguales, las medias $\bar y_{i\cdot}$ son normales independientes de varianza $\sigma_a^2+\sigma^2/n$, y $\text{SCA}=n\sum_i(\bar y_{i\cdot}-\bar y_{\cdot\cdot})^2$; por el teorema de Fisher, $\text{SCA}/(\sigma^2+n\sigma_a^2)\sim\chi^2_{k-1}$. Además $\text{SCE}/\sigma^2\sim\chi^2_{k(n-1)}$, y las dos son independientes, porque $\text{SCE}$ depende solo de las desviaciones dentro de los grupos, independientes de las medias en cada grupo, y de los $a_i$. Así $\dfrac{\text{CMA}/(\sigma^2+n\sigma_a^2)}{\text{CME}/\sigma^2}=\dfrac{\text{CMA}}{\text{CME}}\cdot\dfrac{1}{1+n\gamma}\sim F_{k-1,k(n-1)}$. Por [(12.4)](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#eq:glm12-anova), $\hat\sigma_a^2<0$ si y solo si $\text{CMA}<\text{CME}$, es decir, si ese cociente $F$ es menor que $1/(1+n\gamma)$. $\blacksquare$
+**Demostración · [Proposición 12.6](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-negativo).** Con grupos iguales, las medias $\bar y_{i\cdot}$ son normales independientes de varianza $\sigma_a^2+\sigma^2/n$, y $\text{SCA}=n\sum_i(\bar y_{i\cdot}-\bar y_{\cdot\cdot})^2$; por el teorema de Fisher, $\text{SCA}/(\sigma^2+n\sigma_a^2)\sim\chi^2_{k-1}$. Además $\text{SCE}/\sigma^2\sim\chi^2_{k(n-1)}$, y las dos son independientes, porque $\text{SCE}$ depende solo de las desviaciones dentro de los grupos, independientes de las medias en cada grupo, y de los $a_i$. Así $\dfrac{\text{CMA}/(\sigma^2+n\sigma_a^2)}{\text{CME}/\sigma^2}=\dfrac{\text{CMA}}{\text{CME}}\cdot\dfrac{1}{1+n\gamma}\sim F_{k-1,k(n-1)}$. Por [(12.4)](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#eq:glm12-anova), $\hat\sigma_a^2<0$ si y solo si $\text{CMA}<\text{CME}$, es decir, si ese cociente $F$ es menor que $1/(1+n\gamma)$.
 
 ∎
 
@@ -5801,7 +5801,7 @@ La **máxima verosimilitud restringida** (*restricted maximum likelihood*, REML)
 
 **Proposición 12.7** (REML en el modelo lineal es SCE/(n − p)). Sea $Y\sim N(X\beta,\sigma^2I_n)$ con $X$ de rango $p$, y sea $Q$ una matriz de $n\times(n-p)$ cuyas columnas son una base ortonormal de $\operatorname{col}(X)^\perp$. Entonces $Q^\top Y\sim N(0,\sigma^2I_{n-p})$, su distribución no depende de $\beta$, el máximo de su verosimilitud en $\sigma^2$ es $\text{SCE}/(n-p)$, y el resultado no depende de la base $Q$ elegida.
 
-**Demostración · [Proposición 12.7](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-reml-simple).** Como $Q^\top X=0$, $Q^\top Y=Q^\top\varepsilon$, normal con media 0 y covarianza $\sigma^2Q^\top Q=\sigma^2I_{n-p}$. Su log-verosimilitud es $-\frac{n-p}2\log\sigma^2-\frac1{2\sigma^2}\|Q^\top Y\|^2$ más una constante. Como $QQ^\top$ es la proyección sobre $\operatorname{col}(X)^\perp$, es decir, $I-H$, se tiene $\|Q^\top Y\|^2=Y^\top QQ^\top Y=\|(I-H)Y\|^2=\text{SCE}$. Derivando, el máximo está en $\sigma^2=\text{SCE}/(n-p)$. Otra base ortonormal es $\tilde Q=QR$ con $R$ ortogonal de $(n-p)\times(n-p)$, y $\tilde Q\tilde Q^\top=QQ^\top$: la verosimilitud es la misma. $\blacksquare$
+**Demostración · [Proposición 12.7](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-reml-simple).** Como $Q^\top X=0$, $Q^\top Y=Q^\top\varepsilon$, normal con media 0 y covarianza $\sigma^2Q^\top Q=\sigma^2I_{n-p}$. Su log-verosimilitud es $-\frac{n-p}2\log\sigma^2-\frac1{2\sigma^2}\|Q^\top Y\|^2$ más una constante. Como $QQ^\top$ es la proyección sobre $\operatorname{col}(X)^\perp$, es decir, $I-H$, se tiene $\|Q^\top Y\|^2=Y^\top QQ^\top Y=\|(I-H)Y\|^2=\text{SCE}$. Derivando, el máximo está en $\sigma^2=\text{SCE}/(n-p)$. Otra base ortonormal es $\tilde Q=QR$ con $R$ ortogonal de $(n-p)\times(n-p)$, y $\tilde Q\tilde Q^\top=QQ^\top$: la verosimilitud es la misma.
 
 ∎
 
@@ -5861,7 +5861,7 @@ y su error cuadrático medio es $\operatorname{Var}(a_i\mid y)=(1-\lambda_i)\sig
 
 La idea: $a_i$ y la media de su grupo son normales con correlación conocida, y lo demás de los datos no dice nada de $a_i$; la esperanza condicional de una normal bivariante es una recta con pendiente igual a la covarianza sobre la varianza.
 
-**Demostración · [Teorema 12.12](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-blup).** Escribe $y_{ij}-\mu=a_i+\varepsilon_{ij}$. Los datos se separan en tres bloques: $\bar y_{i\cdot}-\mu=a_i+\bar\varepsilon_{i\cdot}$; las desviaciones $y_{ij}-\bar y_{i\cdot}=\varepsilon_{ij}-\bar\varepsilon_{i\cdot}$ del grupo $i$, y las observaciones de los otros grupos. Las desviaciones no tienen $a_i$ y son incorrelacionadas con $\bar\varepsilon_{i\cdot}$ (en la normal, independientes, por el teorema de Fisher); los otros grupos no tienen ni $a_i$ ni $\varepsilon_{ij}$. Así, el par $(a_i,\bar y_{i\cdot})$ es independiente de los otros dos bloques, y $E(a_i\mid y)=E(a_i\mid\bar y_{i\cdot})$. El par es normal bivariante con $\operatorname{Cov}(a_i,\bar y_{i\cdot})=\sigma_a^2$ y $\operatorname{Var}\bar y_{i\cdot}=\sigma_a^2+\sigma^2/n_i$, y para una normal bivariante con medias $0$ y $\mu$, $E(a\mid\bar y)=\frac{\operatorname{Cov}}{\operatorname{Var}\bar y}(\bar y-\mu)$ y $\operatorname{Var}(a\mid\bar y)=\operatorname{Var}a-\frac{\operatorname{Cov}^2}{\operatorname{Var}\bar y}$ ([Probabilidad, cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)). Eso da $\lambda_i$ y $\sigma_a^2-\lambda_i\sigma_a^2=(1-\lambda_i)\sigma_a^2$. Como $1-\lambda_i=\frac{\sigma^2/n_i}{\sigma_a^2+\sigma^2/n_i}$, se tiene $(1-\lambda_i)\sigma_a^2=\lambda_i\sigma^2/n_i<\sigma^2/n_i$, y $\sigma^2/n_i=\operatorname{Var}(\bar\varepsilon_{i\cdot})$ es el error cuadrático medio de $\bar y_{i\cdot}-\mu$ como predictor de $a_i$. $\blacksquare$
+**Demostración · [Teorema 12.12](https://aaramirez.github.io/mate-modelos-lineales/12-efectos-aleatorios.html#glm12-blup).** Escribe $y_{ij}-\mu=a_i+\varepsilon_{ij}$. Los datos se separan en tres bloques: $\bar y_{i\cdot}-\mu=a_i+\bar\varepsilon_{i\cdot}$; las desviaciones $y_{ij}-\bar y_{i\cdot}=\varepsilon_{ij}-\bar\varepsilon_{i\cdot}$ del grupo $i$, y las observaciones de los otros grupos. Las desviaciones no tienen $a_i$ y son incorrelacionadas con $\bar\varepsilon_{i\cdot}$ (en la normal, independientes, por el teorema de Fisher); los otros grupos no tienen ni $a_i$ ni $\varepsilon_{ij}$. Así, el par $(a_i,\bar y_{i\cdot})$ es independiente de los otros dos bloques, y $E(a_i\mid y)=E(a_i\mid\bar y_{i\cdot})$. El par es normal bivariante con $\operatorname{Cov}(a_i,\bar y_{i\cdot})=\sigma_a^2$ y $\operatorname{Var}\bar y_{i\cdot}=\sigma_a^2+\sigma^2/n_i$, y para una normal bivariante con medias $0$ y $\mu$, $E(a\mid\bar y)=\frac{\operatorname{Cov}}{\operatorname{Var}\bar y}(\bar y-\mu)$ y $\operatorname{Var}(a\mid\bar y)=\operatorname{Var}a-\frac{\operatorname{Cov}^2}{\operatorname{Var}\bar y}$ ([Probabilidad, cap. 14](https://aaramirez.github.io/mate-probabilidad/14-normal-multivariante.html)). Eso da $\lambda_i$ y $\sigma_a^2-\lambda_i\sigma_a^2=(1-\lambda_i)\sigma_a^2$. Como $1-\lambda_i=\frac{\sigma^2/n_i}{\sigma_a^2+\sigma^2/n_i}$, se tiene $(1-\lambda_i)\sigma_a^2=\lambda_i\sigma^2/n_i<\sigma^2/n_i$, y $\sigma^2/n_i=\operatorname{Var}(\bar\varepsilon_{i\cdot})$ es el error cuadrático medio de $\bar y_{i\cdot}-\mu$ como predictor de $a_i$.
 
 ∎
 
@@ -6141,7 +6141,7 @@ Toda la teoría de los capítulos anteriores vale sin cambios: $\hat\beta=(X^\to
 
 La idea: un vector del núcleo de $X$ son los coeficientes de un polinomio de grado $\le g$ que se anula en todos los $x_i$, y un polinomio no nulo de grado $\le g$ tiene a lo sumo $g$ raíces.
 
-**Demostración · [Proposición 13.3](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-vandermonde).** Si $Xc=0$ con $c=(c_0,\dots,c_g)^\top$, el polinomio $q(t)=\sum_kc_kt^k$ cumple $q(x_i)=0$ para todo $i$. Si hay $g+1$ valores distintos, $q$ tiene $g+1$ raíces distintas con grado $\le g$, así que es el polinomio nulo y $c=0$: el núcleo es trivial y el rango es $g+1$. Si solo hay $r\le g$ valores distintos $t_1,\dots,t_r$, el polinomio $q(t)=\prod_{l=1}^r(t-t_l)$ tiene grado $r\le g$, no es nulo y se anula en todos los $x_i$; sus coeficientes son un vector no nulo del núcleo, y el rango es menor que $g+1$. $\blacksquare$
+**Demostración · [Proposición 13.3](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-vandermonde).** Si $Xc=0$ con $c=(c_0,\dots,c_g)^\top$, el polinomio $q(t)=\sum_kc_kt^k$ cumple $q(x_i)=0$ para todo $i$. Si hay $g+1$ valores distintos, $q$ tiene $g+1$ raíces distintas con grado $\le g$, así que es el polinomio nulo y $c=0$: el núcleo es trivial y el rango es $g+1$. Si solo hay $r\le g$ valores distintos $t_1,\dots,t_r$, el polinomio $q(t)=\prod_{l=1}^r(t-t_l)$ tiene grado $r\le g$, no es nulo y se anula en todos los $x_i$; sus coeficientes son un vector no nulo del núcleo, y el rango es menor que $g+1$.
 
 ∎
 
@@ -6217,7 +6217,7 @@ $$
 
 donde se usó $x_s^\top Bz=z^\top Bx_s$ porque $B$ es simétrica. Como $2Bx_s=-b$, el término $2z^\top Bx_s=-z^\top b$ cancela a $b^\top z$, y lo que no depende de $z$ es $\beta_0+b^\top x_s+x_s^\top Bx_s=\hat y_s$. Queda $\hat y=\hat y_s+z^\top Bz$.
 
-**Rotación.** Por el teorema espectral ([Álgebra lineal avanzada, cap. 9](https://aaramirez.github.io/mate-algebra-lineal-avanzada/09-teorema-espectral.html)), la matriz simétrica $B$ se escribe $P\Lambda P^\top$ con $P$ ortogonal. Con $w=P^\top z$, $z=Pw$ y $z^\top Bz=w^\top P^\top P\Lambda P^\top Pw=w^\top\Lambda w=\sum_i\lambda_iw_i^2$. Como $P$ es ortogonal, el cambio $z\mapsto w$ conserva distancias y ángulos: los ejes de las $w_i$ son perpendiculares y son las direcciones de los vectores propios. $\blacksquare$
+**Rotación.** Por el teorema espectral ([Álgebra lineal avanzada, cap. 9](https://aaramirez.github.io/mate-algebra-lineal-avanzada/09-teorema-espectral.html)), la matriz simétrica $B$ se escribe $P\Lambda P^\top$ con $P$ ortogonal. Con $w=P^\top z$, $z=Pw$ y $z^\top Bz=w^\top P^\top P\Lambda P^\top Pw=w^\top\Lambda w=\sum_i\lambda_iw_i^2$. Como $P$ es ortogonal, el cambio $z\mapsto w$ conserva distancias y ángulos: los ejes de las $w_i$ son perpendiculares y son las direcciones de los vectores propios.
 
 ∎
 
@@ -6227,7 +6227,7 @@ De [(13.4)](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-
 
 **Corolario 13.7** (naturaleza del punto estacionario). Con $B$ invertible: si todos los $\lambda_i<0$, $x_s$ es el **máximo** global de $\hat y$; si todos son $>0$, el **mínimo** global; si hay de los dos signos, es un **punto de silla** (*saddle point*): $\hat y$ sube desde $x_s$ a lo largo de los ejes con $\lambda_i>0$ y baja a lo largo de los ejes con $\lambda_i<0$. Si algún $\lambda_i=0$ ($B$ singular), no hay punto estacionario único: hay una **cresta** (*ridge*), una recta o un plano de puntos estacionarios, o ninguno.
 
-**Demostración · [Corolario 13.7](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-naturaleza).** Si todos los $\lambda_i<0$, $\sum\lambda_iw_i^2\le0$ con igualdad solo en $w=0$, así que $\hat y(x)\le\hat y_s$ con igualdad solo en $x=x_s$: es el máximo global y es único. El caso positivo es igual con la desigualdad al revés. Si $\lambda_1<0<\lambda_2$, sobre el eje $w=(t,0,\dots,0)$ es $\hat y=\hat y_s+\lambda_1t^2<\hat y_s$ para $t\ne0$, y sobre $w=(0,t,0,\dots,0)$ es $\hat y_s+\lambda_2t^2>\hat y_s$: en todo entorno de $x_s$ hay valores mayores y menores, y $x_s$ no es máximo ni mínimo. Si $B$ es singular, $b+2Bx=0$ tiene un conjunto afín de soluciones de dimensión $\dim\ker B$, cuando $b\in\operatorname{col}(B)$, o ninguna, cuando no. $\blacksquare$
+**Demostración · [Corolario 13.7](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-naturaleza).** Si todos los $\lambda_i<0$, $\sum\lambda_iw_i^2\le0$ con igualdad solo en $w=0$, así que $\hat y(x)\le\hat y_s$ con igualdad solo en $x=x_s$: es el máximo global y es único. El caso positivo es igual con la desigualdad al revés. Si $\lambda_1<0<\lambda_2$, sobre el eje $w=(t,0,\dots,0)$ es $\hat y=\hat y_s+\lambda_1t^2<\hat y_s$ para $t\ne0$, y sobre $w=(0,t,0,\dots,0)$ es $\hat y_s+\lambda_2t^2>\hat y_s$: en todo entorno de $x_s$ hay valores mayores y menores, y $x_s$ no es máximo ni mínimo. Si $B$ es singular, $b+2Bx=0$ tiene un conjunto afín de soluciones de dimensión $\dim\ker B$, cuando $b\in\operatorname{col}(B)$, o ninguna, cuando no.
 
 ∎
 
@@ -6237,7 +6237,7 @@ Hay una sutileza: los valores propios dependen de las unidades. Si el área se m
 
 **Proposición 13.8** (los signos no dependen de las unidades). Si $x=c+Du$ con $D$ invertible (un cambio de origen y de unidades, o cualquier cambio lineal), la superficie en $u$ tiene matriz de segundo orden $B_u=D^\top BD$, y $B_u$ tiene tantos valores propios positivos, negativos y nulos como $B$.
 
-**Demostración · [Proposición 13.8](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-inercia).** Al sustituir, $x^\top Bx=(c+Du)^\top B(c+Du)=u^\top D^\top BDu+(\text{términos de grado}\le1\text{ en }u)$, así que $B_u=D^\top BD$. Que $D^\top BD$ y $B$ tengan la misma cantidad de valores propios de cada signo es la ley de inercia de Sylvester ([Álgebra lineal avanzada, cap. 11](https://aaramirez.github.io/mate-algebra-lineal-avanzada/11-formas-cuadraticas.html)); se ve así: el número de valores propios positivos de una matriz simétrica $M$ es la mayor dimensión de un subespacio donde $u^\top Mu>0$ para todo $u\ne0$, y $u\mapsto Du$ manda los subespacios de un tipo en subespacios de la misma dimensión del otro. Lo mismo vale para los negativos, y los nulos son el resto. $\blacksquare$
+**Demostración · [Proposición 13.8](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-inercia).** Al sustituir, $x^\top Bx=(c+Du)^\top B(c+Du)=u^\top D^\top BDu+(\text{términos de grado}\le1\text{ en }u)$, así que $B_u=D^\top BD$. Que $D^\top BD$ y $B$ tengan la misma cantidad de valores propios de cada signo es la ley de inercia de Sylvester ([Álgebra lineal avanzada, cap. 11](https://aaramirez.github.io/mate-algebra-lineal-avanzada/11-formas-cuadraticas.html)); se ve así: el número de valores propios positivos de una matriz simétrica $M$ es la mayor dimensión de un subespacio donde $u^\top Mu>0$ para todo $u\ne0$, y $u\mapsto Du$ manda los subespacios de un tipo en subespacios de la misma dimensión del otro. Lo mismo vale para los negativos, y los nulos son el resto.
 
 ∎
 
@@ -6376,7 +6376,7 @@ $$
 T=\begin{pmatrix}1&-c&c^2\\0&1&-2c\\0&0&1\end{pmatrix},
 $$
 
-triangular con unos en la diagonal, invertible. Entonces $\operatorname{col}(X_c)=\operatorname{col}(X)$, la proyección $H$ es la misma (depende solo del subespacio, [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)) y también $\hat Y=HY$ y $e=(I-H)Y$. Como $X\hat\beta=\hat Y=X_c\hat\gamma=XT\hat\gamma$ y $X$ tiene rango completo, $\hat\beta=T\hat\gamma$, es decir $\hat\gamma=T^{-1}\hat\beta$; al desarrollar $\beta_0+\beta_1x+\beta_2x^2$ en potencias de $x-c$ salen las fórmulas [(13.5)](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#eq:glm13-centrar). Que $\gamma_1$ sea la pendiente en $c$: la derivada de $\gamma_0+\gamma_1(x-c)+\gamma_2(x-c)^2$ en $x=c$ es $\gamma_1$. $\blacksquare$
+triangular con unos en la diagonal, invertible. Entonces $\operatorname{col}(X_c)=\operatorname{col}(X)$, la proyección $H$ es la misma (depende solo del subespacio, [cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)) y también $\hat Y=HY$ y $e=(I-H)Y$. Como $X\hat\beta=\hat Y=X_c\hat\gamma=XT\hat\gamma$ y $X$ tiene rango completo, $\hat\beta=T\hat\gamma$, es decir $\hat\gamma=T^{-1}\hat\beta$; al desarrollar $\beta_0+\beta_1x+\beta_2x^2$ en potencias de $x-c$ salen las fórmulas [(13.5)](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#eq:glm13-centrar). Que $\gamma_1$ sea la pendiente en $c$: la derivada de $\gamma_0+\gamma_1(x-c)+\gamma_2(x-c)^2$ en $x=c$ es $\gamma_1$.
 
 ∎
 
@@ -6394,7 +6394,7 @@ Centrar resuelve el grado 2. Para grados más altos, la solución completa es un
 
 **Proposición 13.13** (coeficientes estables y sumas de cuadrados separadas). Si $Q_g=[q_0,\dots,q_g]$ es una base ortonormal de $\operatorname{col}(X_g)$, con $X_g=[\mathbf 1,x,\dots,x^g]$, entonces $\hat Y=\sum_{k=0}^g(q_k^\top Y)\,q_k$: el coeficiente de $q_k$ es $\alpha_k=q_k^\top Y$, no cambia al subir el grado, y la suma de cuadrados que agrega el grado $k$ es $\alpha_k^2$. Bajo el modelo con errores $N(0,\sigma^2)$, los $\hat\alpha_k$ son independientes con varianza $\sigma^2$.
 
-**Demostración · [Proposición 13.13](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-base-ortogonal).** Gram-Schmidt construye $q_0,\dots,q_k$ como base ortonormal de $\operatorname{span}(\mathbf 1,\dots,x^k)$ para cada $k$, así que $\operatorname{col}(Q_g)=\operatorname{col}(X_g)$. La proyección sobre un subespacio con base ortonormal es $Q_gQ_g^\top$, luego $\hat Y=Q_gQ_g^\top Y=\sum_k(q_k^\top Y)q_k$, y cada coeficiente depende solo de su $q_k$, no de cuántos haya. Al pasar de grado $k-1$ a $k$, $\hat Y$ gana el término $\alpha_kq_k$, ortogonal a lo anterior, y por Pitágoras $\|\hat Y_k\|^2=\|\hat Y_{k-1}\|^2+\alpha_k^2$; como $\text{SCE}=\|Y\|^2-\|\hat Y\|^2$, el grado $k$ le quita $\alpha_k^2$. Por último, $\hat\alpha=Q_g^\top Y$ tiene covarianza $Q_g^\top(\sigma^2I)Q_g=\sigma^2I$, y siendo normal, sus coordenadas son independientes. $\blacksquare$
+**Demostración · [Proposición 13.13](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-base-ortogonal).** Gram-Schmidt construye $q_0,\dots,q_k$ como base ortonormal de $\operatorname{span}(\mathbf 1,\dots,x^k)$ para cada $k$, así que $\operatorname{col}(Q_g)=\operatorname{col}(X_g)$. La proyección sobre un subespacio con base ortonormal es $Q_gQ_g^\top$, luego $\hat Y=Q_gQ_g^\top Y=\sum_k(q_k^\top Y)q_k$, y cada coeficiente depende solo de su $q_k$, no de cuántos haya. Al pasar de grado $k-1$ a $k$, $\hat Y$ gana el término $\alpha_kq_k$, ortogonal a lo anterior, y por Pitágoras $\|\hat Y_k\|^2=\|\hat Y_{k-1}\|^2+\alpha_k^2$; como $\text{SCE}=\|Y\|^2-\|\hat Y\|^2$, el grado $k$ le quita $\alpha_k^2$. Por último, $\hat\alpha=Q_g^\top Y$ tiene covarianza $Q_g^\top(\sigma^2I)Q_g=\sigma^2I$, y siendo normal, sus coordenadas son independientes.
 
 ∎
 
@@ -6420,7 +6420,7 @@ Subir el grado nunca empeora el ajuste en los datos usados: es un hecho geométr
 
 **Proposición 13.15** (la SCE no sube al subir el grado). Si $\operatorname{col}(X_0)\subseteq\operatorname{col}(X_1)$, entonces $\text{SCE}_1\le\text{SCE}_0$. En particular, con $n$ valores distintos de $x$, el polinomio de grado $n-1$ pasa por todos los puntos y $\text{SCE}=0$.
 
-**Demostración · [Proposición 13.15](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-monotona).** $\hat Y_1$ es el punto de $\operatorname{col}(X_1)$ más cercano a $Y$, y $\hat Y_0$ es un punto de $\operatorname{col}(X_0)\subseteq\operatorname{col}(X_1)$, así que $\text{SCE}_1=\|Y-\hat Y_1\|^2\le\|Y-\hat Y_0\|^2=\text{SCE}_0$. Con grado $n-1$ y $n$ valores distintos, la [Proposición 13.3](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-vandermonde) dice que $X$ es $n\times n$ de rango $n$: $\operatorname{col}(X)=\mathbb R^n$, $\hat Y=Y$ y $\text{SCE}=0$. $\blacksquare$
+**Demostración · [Proposición 13.15](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-monotona).** $\hat Y_1$ es el punto de $\operatorname{col}(X_1)$ más cercano a $Y$, y $\hat Y_0$ es un punto de $\operatorname{col}(X_0)\subseteq\operatorname{col}(X_1)$, así que $\text{SCE}_1=\|Y-\hat Y_1\|^2\le\|Y-\hat Y_0\|^2=\text{SCE}_0$. Con grado $n-1$ y $n$ valores distintos, la [Proposición 13.3](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-vandermonde) dice que $X$ es $n\times n$ de rango $n$: $\operatorname{col}(X)=\mathbb R^n$, $\hat Y=Y$ y $\text{SCE}=0$.
 
 ∎
 
@@ -6434,7 +6434,7 @@ $$
 
 El error en los datos de ajuste subestima el de datos nuevos en $2p\sigma^2/n$, que crece con cada parámetro.
 
-**Demostración · [Proposición 13.16](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-optimismo).** La primera es $E\,\text{SCE}=(n-p)\sigma^2$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). Para la segunda, $Y^*-\hat Y=(Y^*-X\beta)-(\hat Y-X\beta)=\varepsilon^*-H\varepsilon$, porque $\hat Y=HY=X\beta+H\varepsilon$. Entonces $\|Y^*-\hat Y\|^2=\|\varepsilon^*\|^2-2\varepsilon^{*\top}H\varepsilon+\|H\varepsilon\|^2$. El primer término tiene esperanza $n\sigma^2$; el segundo, $0$, porque $\varepsilon^*$ es independiente de $\varepsilon$ y tiene media cero; el tercero, $E\,\varepsilon^\top H^\top H\varepsilon=E\,\varepsilon^\top H\varepsilon=\sigma^2\operatorname{tr}H=p\sigma^2$, porque $H$ es simétrica, idempotente y de traza $p$ ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)). Sumando, $(n+p)\sigma^2$. $\blacksquare$
+**Demostración · [Proposición 13.16](https://aaramirez.github.io/mate-modelos-lineales/13-superficies-de-regresion.html#glm13-optimismo).** La primera es $E\,\text{SCE}=(n-p)\sigma^2$ ([cap. 4](https://aaramirez.github.io/mate-modelos-lineales/04-gauss-markov.html)). Para la segunda, $Y^*-\hat Y=(Y^*-X\beta)-(\hat Y-X\beta)=\varepsilon^*-H\varepsilon$, porque $\hat Y=HY=X\beta+H\varepsilon$. Entonces $\|Y^*-\hat Y\|^2=\|\varepsilon^*\|^2-2\varepsilon^{*\top}H\varepsilon+\|H\varepsilon\|^2$. El primer término tiene esperanza $n\sigma^2$; el segundo, $0$, porque $\varepsilon^*$ es independiente de $\varepsilon$ y tiene media cero; el tercero, $E\,\varepsilon^\top H^\top H\varepsilon=E\,\varepsilon^\top H\varepsilon=\sigma^2\operatorname{tr}H=p\sigma^2$, porque $H$ es simétrica, idempotente y de traza $p$ ([cap. 2](https://aaramirez.github.io/mate-modelos-lineales/02-modelo-lineal-como-proyeccion.html)). Sumando, $(n+p)\sigma^2$.
 
 ∎
 
@@ -6632,7 +6632,7 @@ $$
 
 porque la densidad de la fila $i$ tiene exponente $-\frac12\varepsilon_i^\top\Sigma^{-1}\varepsilon_i$ y $\sum_i\varepsilon_i^\top\Sigma^{-1}\varepsilon_i=\operatorname{tr}(\Sigma^{-1}\mathcal E^\top\mathcal E)$. Por el punto 1, $\operatorname{tr}(\Sigma^{-1}(E+D^\top X^\top XD))=\operatorname{tr}(\Sigma^{-1}E)+\operatorname{tr}(\Sigma^{-1}D^\top X^\top XD)$, y el segundo sumando es $\ge0$ (traza del producto de dos semidefinidas): para cada $\Sigma$, el máximo en $B$ está en $\hat B$. Falta maximizar $g(\Sigma)=-n\log|\Sigma|-\operatorname{tr}(\Sigma^{-1}E)$. Con $E$ definida positiva, sean $\ell_1,\dots,\ell_m>0$ los valores propios de $E^{1/2}\Sigma^{-1}E^{1/2}$; entonces $\operatorname{tr}(\Sigma^{-1}E)=\sum\ell_i$ y $|\Sigma|^{-1}=\prod\ell_i/|E|$, así que $g=-n\log|E|+\sum_i(n\log\ell_i-\ell_i)$. Cada sumando $n\log\ell-\ell$ tiene su máximo en $\ell=n$, y todos los $\ell_i=n$ significa $E^{1/2}\Sigma^{-1}E^{1/2}=nI$, es decir $\Sigma=E/n$.
 
-**3.** $\hat B=(X^\top X)^{-1}X^\top(XB+\mathcal E)=B+(X^\top X)^{-1}X^\top\mathcal E$, de media $B$. Para las columnas $j$ y $k$, $\operatorname{Cov}(\hat\beta_{(j)},\hat\beta_{(k)})=(X^\top X)^{-1}X^\top(\sigma_{jk}I)X(X^\top X)^{-1}=\sigma_{jk}(X^\top X)^{-1}$, que es el bloque $(j,k)$ de $\Sigma\otimes(X^\top X)^{-1}$. El insesgamiento de $E/(n-p)$ sale del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e): $E\sim W_m(\Sigma,n-p)$ y la media de una Wishart es los grados de libertad por $\Sigma$. $\blacksquare$
+**3.** $\hat B=(X^\top X)^{-1}X^\top(XB+\mathcal E)=B+(X^\top X)^{-1}X^\top\mathcal E$, de media $B$. Para las columnas $j$ y $k$, $\operatorname{Cov}(\hat\beta_{(j)},\hat\beta_{(k)})=(X^\top X)^{-1}X^\top(\sigma_{jk}I)X(X^\top X)^{-1}=\sigma_{jk}(X^\top X)^{-1}$, que es el bloque $(j,k)$ de $\Sigma\otimes(X^\top X)^{-1}$. El insesgamiento de $E/(n-p)$ sale del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e): $E\sim W_m(\Sigma,n-p)$ y la media de una Wishart es los grados de libertad por $\Sigma$.
 
 ∎
 
@@ -6687,7 +6687,7 @@ John Wishart la obtuvo en 1928 como la distribución de la matriz de sumas de cu
 3. Si $W_1\sim W_m(\Sigma,k_1)$ y $W_2\sim W_m(\Sigma,k_2)$ son independientes, $W_1+W_2\sim W_m(\Sigma,k_1+k_2)$.
 4. Si $k\ge m$ y $\Sigma$ es definida positiva, $W$ es invertible con probabilidad 1.
 
-**Demostración · [Proposición 14.6](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-prop).** **1.** $E\,z_iz_i^\top=\operatorname{Var}z_i=\Sigma$, porque la media es cero; se suman $k$. **2.** $AWA^\top=\sum(Az_i)(Az_i)^\top$, y los $Az_i$ son independientes $N_q(0,A\Sigma A^\top)$. Con $A=a^\top$, $a^\top Wa=\sum(a^\top z_i)^2$ con $a^\top z_i\sim N(0,a^\top\Sigma a)$ independientes: $(a^\top\Sigma a)\chi^2_k$. **3.** Se concatenan las dos listas de vectores. **4.** $W=Z^\top Z$ con $Z$ de $k\times m$ de filas $z_i^\top$, y $W$ es invertible si y solo si $Z$ tiene rango $m$. Las filas $z_1,\dots,z_m$ son linealmente dependientes solo si alguna cae en el subespacio que generan las otras, que tiene dimensión $\le m-1$ y medida cero para la normal con $\Sigma$ definida positiva; así que con probabilidad 1 hay $m$ filas independientes. $\blacksquare$
+**Demostración · [Proposición 14.6](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-prop).** **1.** $E\,z_iz_i^\top=\operatorname{Var}z_i=\Sigma$, porque la media es cero; se suman $k$. **2.** $AWA^\top=\sum(Az_i)(Az_i)^\top$, y los $Az_i$ son independientes $N_q(0,A\Sigma A^\top)$. Con $A=a^\top$, $a^\top Wa=\sum(a^\top z_i)^2$ con $a^\top z_i\sim N(0,a^\top\Sigma a)$ independientes: $(a^\top\Sigma a)\chi^2_k$. **3.** Se concatenan las dos listas de vectores. **4.** $W=Z^\top Z$ con $Z$ de $k\times m$ de filas $z_i^\top$, y $W$ es invertible si y solo si $Z$ tiene rango $m$. Las filas $z_1,\dots,z_m$ son linealmente dependientes solo si alguna cae en el subespacio que generan las otras, que tiene dimensión $\le m-1$ y medida cero para la normal con $\Sigma$ definida positiva; así que con probabilidad 1 hay $m$ filas independientes.
 
 ∎
 
@@ -6709,7 +6709,7 @@ $$
 E=\mathcal E^\top(I-H)\mathcal E=\sum_{j>p}\mathcal E^\top u_ju_j^\top\mathcal E=\sum_{j>p}Z_jZ_j^\top\sim W_m(\Sigma,n-p).
 $$
 
-Por otro lado, $\hat B-B=(X^\top X)^{-1}X^\top\mathcal E=(X^\top X)^{-1}X^\top H\mathcal E$ y $H\mathcal E=\sum_{j\le p}u_jZ_j^\top$ depende solo de $Z_1,\dots,Z_p$. Como $E$ depende solo de $Z_{p+1},\dots,Z_n$, son independientes. $\blacksquare$
+Por otro lado, $\hat B-B=(X^\top X)^{-1}X^\top\mathcal E=(X^\top X)^{-1}X^\top H\mathcal E$ y $H\mathcal E=\sum_{j\le p}u_jZ_j^\top$ depende solo de $Z_1,\dots,Z_p$. Como $E$ depende solo de $Z_{p+1},\dots,Z_n$, son independientes.
 
 ∎
 
@@ -6749,7 +6749,7 @@ $$
 \frac1{[W^{-1}]_{11}}=z_1^\top z_1-z_1^\top Z_2(Z_2^\top Z_2)^{-1}Z_2^\top z_1=z_1^\top(I-P_{Z_2})z_1=\|(I-P_{Z_2})z_1\|^2,
 $$
 
-el cuadrado del residuo de proyectar $z_1$ sobre $\operatorname{col}(Z_2)$. Condicionado a $Z_2$, $z_1\sim N_k(0,I)$ (es independiente de $Z_2$) y $I-P_{Z_2}$ es la proyección sobre un subespacio fijo de dimensión $k-m+1$; por el teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), $\|(I-P_{Z_2})z_1\|^2\sim\chi^2_{k-m+1}$. Como esa ley condicional no depende de $Z_2$, es también la ley sin condicionar. $\blacksquare$
+el cuadrado del residuo de proyectar $z_1$ sobre $\operatorname{col}(Z_2)$. Condicionado a $Z_2$, $z_1\sim N_k(0,I)$ (es independiente de $Z_2$) y $I-P_{Z_2}$ es la proyección sobre un subespacio fijo de dimensión $k-m+1$; por el teorema de Cochran del [cap. 3](https://aaramirez.github.io/mate-modelos-lineales/03-normal-en-rn-y-cochran.html), $\|(I-P_{Z_2})z_1\|^2\sim\chi^2_{k-m+1}$. Como esa ley condicional no depende de $Z_2$, es también la ley sin condicionar.
 
 ∎
 
@@ -6769,7 +6769,7 @@ La idea: girar el espacio para que $d$ apunte al primer eje; entonces $d^\top W^
 
 **El lema.** Condicionado a $y$, $\|y\|^2/(y^\top V^{-1}y)=1/[(QVQ^\top)^{-1}]_{11}\sim\chi^2_{k-m+1}$ por el [Lema 14.9](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-schur). Como esa ley no depende de $y$, la variable $U=\|y\|^2/(y^\top V^{-1}y)$ es $\chi^2_{k-m+1}$ e independiente de $y$, y por lo tanto de $\|y\|^2\sim\chi^2_m$.
 
-**Cociente.** $d^\top W^{-1}d=\|y\|^2/U$, y $\frac{k-m+1}{m}\cdot\frac{\|y\|^2}U=\frac{\|y\|^2/m}{U/(k-m+1)}\sim F_{m,k-m+1}$. Para una muestra, $d=\sqrt n(\bar X-\mu_0)$ y $W=(n-1)S\sim W_m(\Sigma,n-1)$, independiente de $\bar X$ por el [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $X=\mathbf 1$; entonces $T^2=k\,d^\top W^{-1}d$ con $k=n-1$, y $k-m+1=n-m$. Para dos, $d=\sqrt{n_1n_2/(n_1+n_2)}(\bar X_1-\bar X_2)$ y $k=n_1+n_2-2$. $\blacksquare$
+**Cociente.** $d^\top W^{-1}d=\|y\|^2/U$, y $\frac{k-m+1}{m}\cdot\frac{\|y\|^2}U=\frac{\|y\|^2/m}{U/(k-m+1)}\sim F_{m,k-m+1}$. Para una muestra, $d=\sqrt n(\bar X-\mu_0)$ y $W=(n-1)S\sim W_m(\Sigma,n-1)$, independiente de $\bar X$ por el [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $X=\mathbf 1$; entonces $T^2=k\,d^\top W^{-1}d$ con $k=n-1$, y $k-m+1=n-m$. Para dos, $d=\sqrt{n_1n_2/(n_1+n_2)}(\bar X_1-\bar X_2)$ y $k=n_1+n_2-2$.
 
 ∎
 
@@ -6779,7 +6779,7 @@ La T² tiene otra lectura, que explica para qué sirve: es la peor prueba $t$ de
 
 **Proposición 14.11** (la T² como unión de pruebas t). Para $a\in\mathbb R^m$, $a\ne0$, sea $t(a)=\sqrt n\,a^\top(\bar X-\mu_0)/\sqrt{a^\top Sa}$ la prueba $t$ de la combinación $a^\top X$. Entonces $T^2=\max_{a\ne0}t(a)^2$, y el máximo se alcanza en $a\propto S^{-1}(\bar X-\mu_0)$.
 
-**Demostración · [Proposición 14.11](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-union).** Con $v=\bar X-\mu_0$ y $b=S^{1/2}a$, $t(a)^2=n(b^\top S^{-1/2}v)^2/(b^\top b)\le n\|S^{-1/2}v\|^2=nv^\top S^{-1}v=T^2$ por Cauchy-Schwarz, con igualdad si $b\propto S^{-1/2}v$, es decir $a\propto S^{-1}v$. $\blacksquare$
+**Demostración · [Proposición 14.11](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-union).** Con $v=\bar X-\mu_0$ y $b=S^{1/2}a$, $t(a)^2=n(b^\top S^{-1/2}v)^2/(b^\top b)\le n\|S^{-1/2}v\|^2=nv^\top S^{-1}v=T^2$ por Cauchy-Schwarz, con igualdad si $b\propto S^{-1/2}v$, es decir $a\propto S^{-1}v$.
 
 ∎
 
@@ -6811,7 +6811,7 @@ Con más de dos grupos, o con covariables, la pregunta es una hipótesis lineal 
 
 **Teorema 14.14** (H y E bajo la hipótesis nula). Si $XB\in\operatorname{col}(X_0)$ columna por columna (la hipótesis nula), entonces $H\sim W_m(\Sigma,q)$, $E\sim W_m(\Sigma,n-p)$, y $H$ y $E$ son independientes.
 
-**Demostración · [Teorema 14.14](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-h-wishart).** Toma la base ortonormal del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $u_1,\dots,u_{p-q}$ base de $\operatorname{col}(X_0)$ y $u_1,\dots,u_p$ base de $\operatorname{col}(X)$. Entonces $P_X-P_0=\sum_{p-q<j\le p}u_ju_j^\top$ e $I-P_X=\sum_{j>p}u_ju_j^\top$. Bajo $H_0$, $(P_X-P_0)XB=0$, así que $(P_X-P_0)Y=(P_X-P_0)\mathcal E$ y $H=\sum_{p-q<j\le p}Z_jZ_j^\top$; y $E=\sum_{j>p}Z_jZ_j^\top$. Las $Z_j$ son independientes $N_m(0,\Sigma)$, y las dos sumas usan índices disjuntos. $\blacksquare$
+**Demostración · [Teorema 14.14](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-h-wishart).** Toma la base ortonormal del [Teorema 14.7](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wishart-e) con $u_1,\dots,u_{p-q}$ base de $\operatorname{col}(X_0)$ y $u_1,\dots,u_p$ base de $\operatorname{col}(X)$. Entonces $P_X-P_0=\sum_{p-q<j\le p}u_ju_j^\top$ e $I-P_X=\sum_{j>p}u_ju_j^\top$. Bajo $H_0$, $(P_X-P_0)XB=0$, así que $(P_X-P_0)Y=(P_X-P_0)\mathcal E$ y $H=\sum_{p-q<j\le p}Z_jZ_j^\top$; y $E=\sum_{j>p}Z_jZ_j^\top$. Las $Z_j$ son independientes $N_m(0,\Sigma)$, y las dos sumas usan índices disjuntos.
 
 ∎
 
@@ -6835,7 +6835,7 @@ Las igualdades con los valores propios salen de que $|E+H|/|E|=|I+E^{-1}H|=\prod
 
 **Proposición 14.16** (la lambda de Wilks es la razón de verosimilitudes). La razón de verosimilitudes generalizada para $H_0$ es $\Lambda^{n/2}$.
 
-**Demostración · [Proposición 14.16](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wilks-rv).** Por el [Teorema 14.3](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-estimacion), el máximo de la log-verosimilitud del modelo completo se alcanza en $\hat\Sigma_{\text{MV}}=E/n$ y vale $-\frac n2\log|E/n|-\frac12\operatorname{tr}(nI_m)+c=-\frac n2\log|E/n|-\frac{nm}2+c$. El modelo reducido es otro modelo lineal multivariante, con $X_0$, y su máximo es el mismo con $E_0=E+H$. La razón de los dos máximos es $\exp\bigl(-\frac n2\log|E_0/n|+\frac n2\log|E/n|\bigr)=(|E|/|E+H|)^{n/2}$. $\blacksquare$
+**Demostración · [Proposición 14.16](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-wilks-rv).** Por el [Teorema 14.3](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-estimacion), el máximo de la log-verosimilitud del modelo completo se alcanza en $\hat\Sigma_{\text{MV}}=E/n$ y vale $-\frac n2\log|E/n|-\frac12\operatorname{tr}(nI_m)+c=-\frac n2\log|E/n|-\frac{nm}2+c$. El modelo reducido es otro modelo lineal multivariante, con $X_0$, y su máximo es el mismo con $E_0=E+H$. La razón de los dos máximos es $\exp\bigl(-\frac n2\log|E_0/n|+\frac n2\log|E/n|\bigr)=(|E|/|E+H|)^{n/2}$.
 
 ∎
 
@@ -6843,7 +6843,7 @@ Por el teorema de Wilks de [Inferencia estadística](https://aaramirez.github.io
 
 **Proposición 14.17** (con un solo grado de libertad, las cuatro coinciden). Si $q=1$, $H$ tiene rango 1, hay un solo $\lambda_1$ no nulo, y $\Lambda=1/(1+\lambda_1)$, $V=\lambda_1/(1+\lambda_1)$, $U=\theta=\lambda_1$. Bajo $H_0$, $\frac{n-p-m+1}m\lambda_1\sim F_{m,n-p-m+1}$ exactamente.
 
-**Demostración · [Proposición 14.17](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-s1).** Con $q=1$, $H=Z_pZ_p^\top$ con $Z_p\sim N_m(0,\Sigma)$ independiente de $E\sim W_m(\Sigma,n-p)$. El único valor propio no nulo de $E^{-1}Z_pZ_p^\top$ es $Z_p^\top E^{-1}Z_p$ (con vector propio $E^{-1}Z_p$), y las cuatro fórmulas dan funciones crecientes de él (decreciente, la de Wilks). Por el [Teorema 14.10](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-t2-f) con $d=Z_p$, $W=E$ y $k=n-p$, $\frac{k-m+1}m\lambda_1\sim F_{m,k-m+1}$. $\blacksquare$
+**Demostración · [Proposición 14.17](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-s1).** Con $q=1$, $H=Z_pZ_p^\top$ con $Z_p\sim N_m(0,\Sigma)$ independiente de $E\sim W_m(\Sigma,n-p)$. El único valor propio no nulo de $E^{-1}Z_pZ_p^\top$ es $Z_p^\top E^{-1}Z_p$ (con vector propio $E^{-1}Z_p$), y las cuatro fórmulas dan funciones crecientes de él (decreciente, la de Wilks). Por el [Teorema 14.10](https://aaramirez.github.io/mate-modelos-lineales/14-modelo-lineal-multivariante.html#glm14-t2-f) con $d=Z_p$, $W=E$ y $k=n-p$, $\frac{k-m+1}m\lambda_1\sim F_{m,k-m+1}$.
 
 ∎
 
